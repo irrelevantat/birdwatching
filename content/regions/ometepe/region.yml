@@ -51,6 +51,7 @@ birds:
     group: wald
     local: Urraca
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Das Wahrzeichen der Insel und im Tiefland fast überall zu sehen: am Strand von
       Santo Domingo, in Charco Verde, auf dem Peña-Inculta-Pfad und an den unteren
@@ -59,6 +60,7 @@ birds:
     group: wald
     local: Lora nuca amarilla
     status: ganzjährig
+    abundance: häufig
     text: >-
       Ometepe trägt eine der größten verbliebenen Populationen der Art. Zählungen von
       2025 und 2026 nennen je nach Methode und Gebiet rund 1.700 bis 3.700 Tiere. Die
@@ -70,6 +72,7 @@ birds:
     group: wald
     local: Perico frentinaranja
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Trockenwald, Gärten und Obstbäumen. Bei den Papageienzählungen auf der Insel
       wurden auch große Schwärme des größeren, ganz grünen Mexikosittichs (Pacific
@@ -79,6 +82,7 @@ birds:
     group: wald
     local: Guardabarranco
     status: ganzjährig
+    abundance: gelegentlich
     chips:
       - Nationalvogel Nicaraguas
     text: >-
@@ -90,6 +94,7 @@ birds:
     group: wald
     local: Trogón cabecinegro
     status: ganzjährig
+    abundance: häufig
     text: >-
       Ein typischer Vogel des Trockenwalds am Fuß der Vulkane. Suche ihn in Waldstücken
       wie Peña Inculta oder Charco Verde und an den unteren Hängen des Maderas.
@@ -97,6 +102,7 @@ birds:
     group: wald
     local: Carpintero nuquiamarillo
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Gärten, an Unterkünften und in lichten Wäldern rund um beide Vulkane. Der
       Vulkan Maderas ist unter anderem für diese Art als Important Bird Area
@@ -105,6 +111,7 @@ birds:
     group: wald
     local: Colibrí canela
     status: ganzjährig
+    abundance: häufig
     text: >-
       Der Kolibri der trockenen Tieflagen und Gärten. Im Nebelwald des Maderas löst ihn
       die Purpurkehlnymphe (Purple-throated Mountain-gem) ab.
@@ -112,6 +119,7 @@ birds:
     group: wald
     local: Güis
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Häufig in Dörfern, Gärten und am Seeufer. Verwechslungsgefahr besteht mit dem
       kleineren Rotscheitel-Maskentyrann (Güis chico) und dem dickschnäbligen
@@ -120,11 +128,13 @@ birds:
     group: wald
     local: Pijul
     status: ganzjährig
+    abundance: sehr häufig
     text: Auf Weiden, an Zäunen und Straßenrändern, oft direkt neben der Fahrbahn.
   - id: dohlengrackel
     group: wald
     local: Zanate
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       In jedem Dorf, am Hafen von Moyogalpa und an den Stränden: eine der am häufigsten
       gemeldeten Arten der Insel. Am Seeufer lebt auch die kleinere Nicaraguagrackel
@@ -133,6 +143,7 @@ birds:
     group: wald
     local: Tirano tropical
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Auf Leitungen und Zäunen überall im offenen Tiefland. Vom Güis unterscheidet ihn
       der graue Kopf ohne weißen Überaugenstreif.
@@ -140,6 +151,7 @@ birds:
     group: wald
     local: Reinita amarilla
     status: Wintergast
+    abundance: sehr häufig
     months: 9-4
     text: >-
       Der häufigste Wintergast der Insel, etwa von September bis April in Gärten, Hecken
@@ -148,6 +160,7 @@ birds:
     group: wald
     local: Chocoyo barbinaranja
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       In Gärten, Mangobäumen und an Waldrändern im ganzen Tiefland, auch mitten in den
       Dörfern.
@@ -155,6 +168,7 @@ birds:
     group: wald
     local: Charralero fajeado
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Der Charaktervogel des Trockenwalds und einer der am häufigsten gemeldeten Vögel
       der Insel. Sein Gesang begleitet dich auf jedem Pfad, etwa in Peña Inculta und
@@ -164,6 +178,7 @@ birds:
     group: wald
     local: Paloma piquirroja
     status: ganzjährig
+    abundance: häufig
     text: >-
       Die große Taube der Insel: in Trockenwald, Pflanzungen und auf hohen Bäumen in den
       Dörfern, oft im Überflug.
@@ -171,11 +186,13 @@ birds:
     group: wald
     local: Tortolita colilarga
     status: ganzjährig
+    abundance: sehr häufig
     text: In Dörfern, Gärten und auf Wegen im Tiefland, oft direkt vor deinen Füßen.
   - id: braunschopftyrann
     group: wald
     local: Güis crestipardo mayor
     status: ganzjährig
+    abundance: häufig
     text: >-
       Häufig im Trockenwald und in Gärten. Im Nordwinter kommt der sehr ähnliche
       Gelbbauch-Schopftyrann dazu, der kleinere Schwarzkappen-Schopftyrann lebt
@@ -184,6 +201,7 @@ birds:
     group: wald
     local: Tórtola aliblanca
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Häufig im trockenen Tiefland, auf Feldern und in Ortschaften. Im Nordwinter kommen
       Zugvögel aus dem Norden dazu.
@@ -191,6 +209,7 @@ birds:
     group: wald
     local: Paloma coliblanca
     status: ganzjährig
+    abundance: häufig
     text: >-
       Am Boden von Trockenwald, Pflanzungen und schattigen Gärten, oft nur als Ruf aus
       dem Unterholz.
@@ -198,6 +217,7 @@ birds:
     group: wald
     local: Loro frentirrojo
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       An den bewaldeten Hängen und in großen Fruchtbäumen, vor allem auf der
       Maderas-Seite. Von der Gelbnackenamazone unterscheiden sie die rote Stirn und die
@@ -206,6 +226,7 @@ birds:
     group: wald
     local: Gavilán chapulinero
     status: ganzjährig
+    abundance: häufig
     text: >-
       Der häufigste kleine Greifvogel der Insel: an Straßen, Feldern und Waldrändern
       rund um beide Vulkane.
@@ -213,6 +234,7 @@ birds:
     group: wald
     local: Perico gorgirrojo
     status: ganzjährig
+    abundance: häufig
     text: >-
       In großen Schwärmen über dem Tiefland und an den Vulkanhängen, vor allem morgens
       und abends. Größer und langschwänziger als der Elfenbeinsittich, ohne Orange an
@@ -221,6 +243,7 @@ birds:
     group: wald
     local: Güis picudo
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       In Waldstücken und großen Bäumen, etwa in Charco Verde und an den Hängen des
       Maderas.
@@ -228,6 +251,7 @@ birds:
     group: wald
     local: Loro frentiblanco
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Trupps im Trockenwald und in Pflanzungen des Tieflands, oft gemeinsam mit
       Sittichen.
@@ -235,6 +259,7 @@ birds:
     group: wald
     local: Tortolita común
     status: ganzjährig
+    abundance: häufig
     text: >-
       Auf Wegen, Feldern und sandigen Flächen im trockenen Tiefland. Das ähnliche
       Rosttäubchen (Ruddy Ground Dove) ist ungeschuppt, sein Männchen zimtrot mit grauem
@@ -243,6 +268,7 @@ birds:
     group: wald
     local: Parula tropical
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       Im feuchten Wald und Nebelwald des Maderas, etwa am Weg ab Finca Magdalena. Im
       Nordwinter kann unten auch der ähnliche Meisenwaldsänger auftauchen (weißer
@@ -251,6 +277,7 @@ birds:
     group: wald
     local: Vireo pechiamarillo
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April im Trockenwald und in Schattenbäumen, zum Beispiel in
@@ -259,6 +286,7 @@ birds:
     group: wald
     local: Chichiltote norteño
     status: Wintergast
+    abundance: häufig
     months: 10-4
     text: >-
       Etwa von Oktober bis April in Gärten, Schattenbäumen und an Waldrändern. Achte auf
@@ -268,6 +296,7 @@ birds:
     group: wald
     local: Güis chico
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Gärten, an Waldrändern und am Wasser. Kleiner als der Güis, mit deutlich
       kürzerem Schnabel.
@@ -275,6 +304,7 @@ birds:
     group: wald
     local: Tijereta rosada
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April auf Weiden und Feldern, vor allem auf dem flachen
@@ -283,6 +313,7 @@ birds:
     group: wald
     local: Cenzontle
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       In Gärten, Pflanzungen und an Waldrändern. Auf Ometepe wird sie deutlich seltener
       gemeldet als auf dem Festland.
@@ -290,6 +321,7 @@ birds:
     group: wald
     local: Tángara azulada
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Gärten, Obstbäumen und an Waldrändern, vor allem auf der feuchteren
       Maderas-Seite.
@@ -297,6 +329,7 @@ birds:
     group: wald
     local: Tángara veranera
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April einzeln in den Baumkronen von Trockenwald, Gärten und
@@ -304,6 +337,7 @@ birds:
   - id: rostbauchguan
     group: wald
     status: ganzjährig
+    abundance: selten
     text: >-
       In den höheren Wäldern des Maderas. Am ehesten früh morgens am Aufstieg ab Finca
       Magdalena oder bei San Ramón zu hören.
@@ -311,6 +345,7 @@ birds:
     group: wald
     local: Cuclillo enmascarado
     status: ganzjährig
+    abundance: selten
     text: >-
       Heimlich in Trockenwald und Ufergehölz, etwa in Charco Verde, wo er erstmals für
       die Insel gemeldet wurde. Leichter zu hören als zu sehen.
@@ -318,6 +353,7 @@ birds:
     group: wald
     local: Azulito multicolor
     status: Wintergast, selten gemeldet
+    abundance: selten
     months: 10-4
     text: >-
       Wintergast aus dem Süden der USA. Von der Insel gibt es bisher nur wenige
@@ -326,17 +362,20 @@ birds:
   - id: purpurkehlnymphe
     group: wald
     status: ganzjährig, nur Nebelwald
+    abundance: gelegentlich
     text: >-
       Nur im Nebelwald im oberen Teil des Maderas; für sie musst du weit hinauf. Unten
       im Trockenwald ersetzt sie die Zimtbauchamazilie.
   - id: nordanden-olivtyrann
     group: wald
     status: ganzjährig, nur Nebelwald
+    abundance: gelegentlich
     text: Im Nebelwald und an Lichtungen im oberen Teil des Maderas.
   - id: nacktkehlreiher
     group: wasser
     local: Garza tigre
     status: ganzjährig
+    abundance: häufig
     text: >-
       An ruhigen, bewachsenen Ufern: an der Lagune von Charco Verde und im Feuchtgebiet
       des Río Istián.
@@ -344,6 +383,7 @@ birds:
     group: wasser
     local: Garzón grande
     status: ganzjährig, im Nordwinter mehr
+    abundance: sehr häufig
     text: >-
       Weiße Reiher stehen rund um die Insel am Ufer, besonders zahlreich im Feuchtgebiet
       des Río Istián.
@@ -351,6 +391,7 @@ birds:
     group: wasser
     local: Martín pescador collarejo
     status: ganzjährig
+    abundance: häufig
     text: >-
       An Lagunen, Flussmündungen und am Seeufer. Vom Kajak aus im Río Istián kommst du
       ihm am nächsten.
@@ -358,16 +399,19 @@ birds:
     group: wasser
     local: Jacana
     status: ganzjährig
+    abundance: häufig
     text: Im Feuchtgebiet des Río Istián und an bewachsenen Lagunenufern.
   - id: herbstpfeifgans
     group: wasser
     local: Piche
     status: ganzjährig
+    abundance: gelegentlich
     text: In Feuchtgebieten und an flachen, ruhigen Buchten des Sees.
   - id: gruenreiher
     group: wasser
     local: Garcilla capiverde
     status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
     text: >-
       An bewachsenen Ufern rund um die Insel, an der Lagune von Charco Verde und am Río
       Istián. Klein und gut getarnt: Suche die Uferkante ab.
@@ -375,6 +419,7 @@ birds:
     group: wasser
     local: Cormorán neotropical
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Auf Pfählen, Booten und Felsen rund um die Insel, in großer Zahl an
       Flussmündungen.
@@ -382,6 +427,7 @@ birds:
     group: wasser
     local: Garceta azul
     status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
     text: >-
       An flachen Ufern rund um die Insel und im Feuchtgebiet des Río Istián, oft
       zwischen weißen Reihern.
@@ -389,6 +435,7 @@ birds:
     group: wasser
     local: Andarríos maculado
     status: Wintergast
+    abundance: häufig
     months: 8-5
     text: >-
       Etwa von August bis Mai an fast jedem Ufer: an Stränden, Bootsanlegern und
@@ -397,6 +444,7 @@ birds:
     group: wasser
     local: Garzón azul
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April einzeln am Seeufer, an Lagunen und am Río Istián. Mit
@@ -405,17 +453,20 @@ birds:
     group: wasser
     local: Golondrina rabiblanca
     status: ganzjährig
+    abundance: sehr häufig
     text: Über dem Seeufer, an Bootsstegen und an der Mündung des Río Istián.
   - id: dreifarbenreiher
     group: wasser
     local: Garceta tricolor
     status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
     text: >-
       Im Flachwasser am Seeufer und am Río Istián. Der einzige dunkle Reiher der Insel
       mit weißem Bauch.
   - id: nachtreiher
     group: wasser
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       In Bäumen an Lagunen und Flussarmen, etwa in Charco Verde und am Río Istián. Am
       besten in der Dämmerung.
@@ -423,10 +474,12 @@ birds:
     group: wasser
     local: Cárao
     status: ganzjährig
+    abundance: gelegentlich
     text: In den Sümpfen des Río Istián und an verkrauteten Lagunenufern.
   - id: zwergsultanshuhn
     group: wasser
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       In den verkrauteten Wasserarmen des Río Istián und an Lagunen mit Schwimmpflanzen,
       oft neben dem Blatthühnchen.
@@ -434,6 +487,7 @@ birds:
     group: wasser
     local: Reinita acuática norteña
     status: Wintergast
+    abundance: gelegentlich
     months: 9-4
     text: >-
       Etwa von September bis April an schattigen Ufern, Bächen und Tümpeln, zum Beispiel
@@ -442,10 +496,12 @@ birds:
     group: wasser
     local: Ibis blanco
     status: ganzjährig
+    abundance: gelegentlich
     text: In Trupps im Feuchtgebiet des Río Istián und an flachen, schlammigen Ufern.
   - id: amazonasfischer
     group: wasser
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       An größeren, offenen Wasserflächen: am Seeufer, an Flussmündungen und am Río
       Istián. Deutlich größer als der Grünfischer, kleiner als der Rotbrustfischer.
@@ -453,6 +509,7 @@ birds:
     group: wasser
     local: Pato real
     status: ganzjährig
+    abundance: selten
     text: >-
       Wilde Moschusenten leben in den Sümpfen des Río Istián und an ruhigen Buchten.
       Schwarz-weiß gescheckte Tiere in den Dörfern sind Hausenten.
@@ -460,6 +517,7 @@ birds:
     group: wasser
     local: Cerceta aliazul
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April in flachen Lagunen und Feuchtgebieten wie am Río
@@ -467,6 +525,7 @@ birds:
   - id: schwarznacken-stelzenlaeufer
     group: wasser
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       Im Flachwasser des Río Istián und an überschwemmten Wiesen und Lagunenrändern. Im
       November bisher selten gemeldet.
@@ -474,6 +533,7 @@ birds:
     group: wasser
     local: Pato aguja
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       An ruhigen Lagunen und Flussarmen, vor allem in Charco Verde und am Río Istián.
       Deutlich seltener als die Humboldtscharbe.
@@ -481,6 +541,7 @@ birds:
     group: wasser
     local: Cigüeña americana
     status: ganzjährig, umherstreifend
+    abundance: selten
     text: >-
       Einzeln oder in kleinen Gruppen in flachen Feuchtgebieten wie am Río Istián, öfter
       hoch am Himmel kreisend. Im November bisher selten gemeldet.
@@ -488,11 +549,13 @@ birds:
     group: wasser
     local: Martín pescador verde
     status: ganzjährig
+    abundance: häufig
     text: An schattigen Ufern, Bächen und Lagunen, in Charco Verde und am Río Istián.
   - id: schopfkarakara
     group: himmel
     local: Caracara crestado
     status: ganzjährig
+    abundance: häufig
     text: >-
       Über Weiden, Feldern und den Vulkanhängen, oft im Überflug. In älteren Büchern
       steht die Art als Caracara cheriway.
@@ -500,6 +563,7 @@ birds:
     group: [himmel, wasser]
     local: Águila pescadora
     status: Wintergast
+    abundance: häufig
     months: 9-4
     text: >-
       Zugvogel aus Nordamerika, der vor allem in den Monaten des Nordwinters über dem
@@ -508,11 +572,13 @@ birds:
     group: himmel
     local: Zopilote negro, Zopilote cabecirrojo
     status: ganzjährig
+    abundance: sehr häufig
     text: Täglich über Dörfern, Stränden und Vulkanhängen.
   - id: prachtfregattvogel
     group: himmel
     local: Rabihorcado magno
     status: Gast vom Pazifik, ganzjährig
+    abundance: gelegentlich
     text: >-
       Meeresvogel, der vom Pazifik über die schmale Landenge von Rivas zum See fliegt.
       Über Ometepe kreisen regelmäßig einzelne Vögel oder kleine Gruppen, auch im
@@ -521,6 +587,7 @@ birds:
     group: himmel
     local: Golondrina común
     status: Durchzügler und Wintergast
+    abundance: häufig
     months: 8-5
     text: >-
       Etwa von August bis Mai über Feldern, Stränden und dem See, im Herbst in großen
@@ -529,6 +596,7 @@ birds:
     group: himmel
     local: Gavilán gris
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       An Waldrändern und über dem Trockenwald beider Vulkane. Der Wegebussard hat
       dagegen ein helles Auge und einen rostbraun gebänderten Bauch.
@@ -536,6 +604,7 @@ birds:
     group: himmel
     local: Halcón murcielaguero
     status: ganzjährig, selten gemeldet
+    abundance: selten
     text: >-
       Erstmals am Hotel Charco Verde für die Insel gemeldet und seither immer wieder
       beobachtet. Achte in der Dämmerung auf hohe, kahle Äste.
@@ -543,6 +612,7 @@ birds:
     group: nacht
     local: Cocoroca
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       Im Trockenwald und in baumreichen Gärten. Auch für sie ist der Vulkan Maderas als
       Important Bird Area ausgewiesen. Frag deinen Guide nach bekannten Tageseinständen.
@@ -550,6 +620,7 @@ birds:
     group: nacht
     local: Alcaraván
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       Auf Viehweiden und brachen Feldern, vor allem auf dem Isthmus und im flachen
       Norden. Tagsüber leicht zu übersehen, nachts gut zu hören. In älteren Büchern
@@ -558,6 +629,7 @@ birds:
     group: nacht
     local: Pocoyo
     status: ganzjährig
+    abundance: häufig
     text: >-
       Nachts auf unbefestigten Wegen und an Waldrändern überall im Tiefland. Fahre und
       gehe in der Dämmerung langsam: Die Vögel fliegen erst im letzten Moment auf.
