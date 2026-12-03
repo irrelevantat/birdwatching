@@ -85,13 +85,17 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .kinds a[aria-current] b{color:inherit;opacity:.75}
 .bar{border-top:1px solid var(--line)}
 .bar-in{display:flex;align-items:center;gap:16px;min-height:var(--bar-h)}
-.brand-region{white-space:nowrap;font:800 1.15rem var(--font-display);color:var(--ink);text-decoration:none}
+.brand-region{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:800 1.15rem var(--font-display);color:var(--ink);text-decoration:none}
 .brand-region:hover{color:var(--accent)}
+.region-id{display:flex;align-items:center;gap:12px;min-width:0}
+.region-switch{flex:none;padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);text-decoration:none;font:700 .8rem var(--font-display);white-space:nowrap}
+.region-switch::after{content:" →"}
+.region-switch:hover{border-color:var(--accent);color:var(--accent)}
 .regnav a{text-decoration:none}
 .regnav .ic{flex:none}
 @media (min-width:760px){
   .head{position:sticky;top:calc(-1 * var(--site-h) - 1px)}
-  .regnav{display:flex;align-items:center;gap:2px;margin-left:auto}
+  .regnav{flex:none;display:flex;align-items:center;gap:2px;margin-left:auto}
   .regnav a{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:999px;font:700 .9rem var(--font-display);color:var(--ink);white-space:nowrap}
   .regnav a:hover{background:var(--chip)}
   .regnav a.on{background:var(--chip)}
@@ -101,6 +105,8 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 }
 @media (min-width:760px) and (max-width:1019px){
   .regnav a:not(.nav-find) .ic{display:none}
+  .region-switch span{display:none}
+  .region-switch::first-letter{text-transform:uppercase}
   .regnav a{padding:8px 10px}
 }
 @media (max-width:759px){
@@ -110,9 +116,12 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   .has-kinds .bt-long{display:none}
   .has-kinds .bt-short{display:inline}
   .kinds{flex:0 1 auto}
-  .bar{border:0}
+  .bar:not(:has(.region-id.multi)){border:0}
   .bar-in{min-height:0}
-  .brand-region{display:none}
+  .region-id:not(.multi){display:none}
+  .region-id.multi{flex:1;justify-content:space-between;min-height:44px}
+  .brand-region{font-size:1rem}
+  .region-switch{padding:7px 13px}
   .has-nav{padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom))}
   .regnav{position:fixed;z-index:40;left:0;right:0;bottom:0;display:grid;grid-auto-flow:column;grid-template-columns:minmax(0,1.3fr);grid-auto-columns:minmax(0,1fr);gap:0;
     padding:4px max(2px,env(safe-area-inset-left)) calc(4px + env(safe-area-inset-bottom)) max(2px,env(safe-area-inset-right));
@@ -443,7 +452,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .sub{margin-top:22px;font-size:1.1rem;font-weight:800}
 
 @media print{
-  .regnav,.kinds,.skip,.finder,.pager,.tabs,.tnav,.tdots{display:none!important}
+  .regnav,.region-switch,.kinds,.skip,.finder,.pager,.tabs,.tnav,.tdots{display:none!important}
   .head{position:static}
   .has-nav{padding-bottom:0}
 }
