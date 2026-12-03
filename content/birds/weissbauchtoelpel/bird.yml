@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Weißbauchtölpel
+english: Brown Booby
+scientific: Sula leucogaster
+size: Spannweite ca. 130–150 cm
+length: 64-85
+colors: [braun, weiß, gelb]
+marks:
+  - Kräftiger, spitzer, heller Schnabel
+  - Scharfe Grenze zwischen dunkelbrauner Brust und weißem Bauch
+  - Gelbe Füße
+  - Oberseite einfarbig dunkelbraun, Flügel lang und spitz
+behavior: >-
+  Fliegt mit kräftigen Schlägen und Gleitstrecken niedrig über dem Meer und stößt schräg
+  ins Wasser. Rastet auf Bojen, Felsen und Schiffsmasten. Jungvögel sind am Bauch braun
+  gefleckt.
+lookalikes: >-
+  Der Prachtfregattvogel hat einen tief gegabelten Schwanz und schlägt kaum mit den
+  Flügeln. Der Braunpelikan ist viel größer und hat einen langen Schnabel mit Kehlsack.
+photo:
+  url: https://www.inaturalist.org/photos/446646742
+  source: iNaturalist
+  caption: Weißbauchtölpel im Flug
+  author: Dean Hester
+  license: CC BY 4.0

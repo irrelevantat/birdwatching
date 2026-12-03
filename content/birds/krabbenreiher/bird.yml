@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Krabbenreiher
+english: Yellow-crowned Night Heron
+scientific: Nyctanassa violacea
+length: 55-70
+colors: [grau, schwarz, weiß]
+marks:
+  - Cremefarbener Scheitel, im Brutkleid mit langen Schmuckfedern
+  - Schwarzer Kopf mit weißem Wangenstreif, kräftiger schwarzer Schnabel
+  - Körper blaugrau, Flügelfedern dunkel mit hellen Säumen
+  - Gelbe Beine, die im Flug über den Schwanz hinausragen
+behavior: >-
+  Jagt vor allem in der Dämmerung und nachts Krabben, steht aber auch tagsüber offen am
+  Ufer, auf Felsen und Bootsstegen. Jungvögel sind braun mit feinen hellen Tupfen.
+lookalikes: >-
+  Der Nachtreiher hat einen schwarzen Rücken, eine weiße Unterseite und kürzere Beine;
+  sein Jungvogel ist gröber getupft und hat einen teils gelblichen Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/184267223
+  source: iNaturalist
+  caption: Krabbenreiher in Panama-Stadt
+  author: Anthony Batista
+  license: CC BY 4.0

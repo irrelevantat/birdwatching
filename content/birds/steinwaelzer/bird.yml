@@ -1,0 +1,23 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Steinwälzer
+english: Ruddy Turnstone
+scientific: Arenaria interpres
+length: 21-26
+colors: [braun, weiß, schwarz, orange]
+iucn: NT
+marks:
+  - Kurzer, keilförmiger, leicht aufgeworfener Schnabel
+  - Dunkler Brustlatz, im Brutkleid schwarz-weißes Kopfmuster
+  - Oberseite braun gescheckt, im Brutkleid leuchtend rostrot
+  - Kurze, orangefarbene Beine
+behavior: >-
+  Dreht mit dem Schnabel Steine, Muscheln und Tang um und frisst, was darunter sitzt.
+  Wenig scheu: läuft auch über Stege, Hafenmauern und zwischen Fischerbooten umher. Im
+  Flug fällt das bunt gescheckte Rückenmuster auf.
+photo:
+  url: https://www.inaturalist.org/photos/225859781
+  source: iNaturalist
+  caption: Steinwälzer bei Arraiján, Panama
+  author: Anthony Batista
+  license: CC BY 4.0

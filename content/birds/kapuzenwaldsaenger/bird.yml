@@ -1,0 +1,21 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Kapuzenwaldsänger
+english: Hooded Warbler
+scientific: Setophaga citrina
+length: 13
+colors: [gelb, schwarz, grün]
+marks:
+  - Leuchtend gelbes Gesicht
+  - Schwarze Kapuze über Scheitel und Nacken
+  - Schwarze Kehle; beim Weibchen fehlt das Schwarz ganz oder teilweise
+  - Weiße Schwanzfelder, die er ständig aufblitzen lässt
+behavior: >-
+  Hält sich im schattigen Unterholz auf und fächert beim Suchen immer wieder kurz den
+  Schwanz. Ruft metallisch „tschink“.
+photo:
+  url: https://www.inaturalist.org/photos/763560714
+  source: iNaturalist
+  caption: Kapuzenwaldsänger bei Puerto Morelos, Mexiko
+  author: K Schneider
+  license: CC BY 4.0

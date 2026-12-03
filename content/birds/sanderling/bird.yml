@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Sanderling
+english: Sanderling
+scientific: Calidris alba
+length: 18-20
+colors: [weiß, grau, schwarz]
+marks:
+  - >-
+    Im Winterkleid sehr hell: oben hellgrau, unten reinweiß
+  - Gerader schwarzer Schnabel
+  - Dunkler Fleck am Flügelbug
+  - Schwarze Beine, im Flug ein breiter weißer Flügelstreif
+behavior: >-
+  Rennt wie aufgezogen der ablaufenden Welle hinterher und vor der nächsten wieder davon.
+  Meist in kleinen Trupps direkt an der Wasserkante von Sandstränden.
+lookalikes: >-
+  Der Wiesenstrandläufer ist kleiner und brauner und hat gelbgrüne Beine.
+photo:
+  url: https://www.inaturalist.org/photos/354473041
+  source: iNaturalist
+  caption: Sanderling bei Puerto Morelos, Mexiko
+  author: Dan Riley
+  license: CC BY 4.0

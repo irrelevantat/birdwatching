@@ -1,0 +1,23 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Gürtelfischer
+english: Belted Kingfisher
+scientific: Megaceryle alcyon
+length: 28-35
+colors: [blau, grau, weiß, rotbraun]
+marks:
+  - Großer Kopf mit struppiger Doppelhaube
+  - Breites weißes Halsband
+  - Blaugraues Brustband auf weißer Unterseite
+  - Weibchen zusätzlich mit rostbraunem Bauchband und rostbraunen Flanken
+behavior: >-
+  Sitzt auf Leitungen, Masten und Ästen über dem Wasser, rüttelt und stößt kopfüber nach
+  Fischen. Fliegt mit lautem, hartem Rattern ab. Jagt auch am Meer und an Hafenbecken.
+lookalikes: >-
+  Der Rotbrustfischer (Ringed Kingfisher) ist größer und am ganzen Bauch rostrot.
+photo:
+  url: https://www.inaturalist.org/photos/197022344
+  source: iNaturalist
+  caption: Gürtelfischer in Belize
+  author: Annette Herz
+  license: CC BY 4.0

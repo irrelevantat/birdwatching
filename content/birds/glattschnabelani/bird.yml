@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Glattschnabelani
+english: Smooth-billed Ani
+scientific: Crotophaga ani
+length: 30-36
+colors: [schwarz]
+marks:
+  - Hoher, seitlich zusammengedrückter Schnabel mit glattem Höcker auf dem First
+  - Ganz schwarz, an Kopf und Hals geschuppt
+  - Langer, lose wirkender Schwanz
+behavior: >-
+  Lebt in lärmenden Gruppen, die gemeinsam ein Nest bauen und bebrüten. Fliegt
+  schwerfällig mit kurzen Schlägen und langen Gleitstrecken und sonnt sich morgens mit
+  hängenden Flügeln. Ruft ansteigend und klagend „u-iik“.
+lookalikes: >-
+  Der Riefenschnabelani des Festlands hat Längsrillen am Schnabel und keinen Höcker; er
+  ruft trocken „pi-jul“. Die Dohlengrackel hat ein gelbes Auge und einen schlanken
+  Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/255428979
+  source: iNaturalist
+  caption: Glattschnabelani in Colón, Panama
+  author: Anthony Batista
+  license: CC BY 4.0

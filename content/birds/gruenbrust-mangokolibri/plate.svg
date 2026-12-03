@@ -1,0 +1,56 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Grünbrust-Mangokolibri, Männchen" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#e6ecd8"/>
+  <path d="M18 214 C30 160 34 124 46 102" stroke="#5c8a3c" stroke-width="3" fill="none"/>
+  <path d="M30 168 C44 150 50 136 60 124" stroke="#5c8a3c" stroke-width="2.4" fill="none"/>
+  <ellipse cx="22" cy="184" rx="13" ry="5" transform="rotate(60 22 184)" fill="#6f9a4a"/>
+  <ellipse cx="40" cy="176" rx="12" ry="5" transform="rotate(-40 40 176)" fill="#6f9a4a"/>
+  <path d="M40 106 C42 92 54 86 62 90 C56 96 56 106 50 114 Z" fill="#e2572b" stroke="#1d2823" stroke-width="1"/>
+  <path d="M56 128 C58 118 66 114 72 117 C68 122 68 128 64 134 Z" fill="#e2572b" stroke="#1d2823" stroke-width="1"/>
+  <path d="M158 102 C150 60 170 34 196 22 C196 56 186 86 174 108 Z" fill="#59666c" opacity=".3"/>
+  <path d="M162 104 C172 62 204 42 234 40 C220 66 198 92 178 112 Z" fill="#59666c" opacity=".6" stroke="#1d2823" stroke-width="1"/>
+  <path d="M204 30 q14 -4 24 0 M214 22 q10 -3 18 0" stroke="#59666c" stroke-width="1.2" fill="none" opacity=".7"/>
+  <clipPath id="c-mango"><path d="M114 90 C116 76 138 74 146 88 C164 96 190 112 204 130 L242 160 L226 174 L196 150 C176 152 146 140 128 120 C118 110 114 100 114 96 Z"/></clipPath>
+  <g clip-path="url(#c-mango)">
+    <path d="M114 90 C116 76 138 74 146 88 C164 96 190 112 204 130 L242 160 L226 174 L196 150 C176 152 146 140 128 120 C118 110 114 100 114 96 Z" fill="#4f9a4a"/>
+    <path d="M110 96 Q126 122 150 136 Q174 150 200 154 L196 136 Q168 128 146 112 Q128 100 118 92 Z" fill="#2f7fa0"/>
+    <path d="M110 100 Q126 126 150 140 Q174 154 200 158 L198 146 Q170 140 148 124 Q128 108 114 96 Z" fill="#15181d"/>
+    <path d="M196 128 L252 160 L226 184 L190 150 Z" fill="#a8327a"/>
+    <path d="M232 150 L252 160 L226 184 L218 168 Z" fill="#2a1a3a"/>
+  </g>
+  <path d="M114 90 C116 76 138 74 146 88 C164 96 190 112 204 130 L242 160 L226 174 L196 150 C176 152 146 140 128 120 C118 110 114 100 114 96 Z" fill="none" stroke="#1d2823" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M115 89.4 Q86 86 62 95 Q88 92 115 95.4 Z" fill="#1b1f22" stroke="#1d2823" stroke-width=".8"/>
+  <circle cx="127" cy="89" r="2.6" fill="#111417"/>
+  <circle cx="126.2" cy="88.1" r="0.8" fill="#ffffff"/>
+  <g class="mk">
+    <line x1="96" y1="40" x2="84" y2="89.6" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="96" y1="40" x2="84" y2="89.6" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="84" cy="89.6" r="3.6" fill="#ffffff"/>
+    <circle cx="84" cy="89.6" r="2.2" fill="#1d2823"/>
+    <circle cx="96" cy="40" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="96" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="110" y1="180" x2="152" y2="138" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="110" y1="180" x2="152" y2="138" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="152" cy="138" r="3.6" fill="#ffffff"/>
+    <circle cx="152" cy="138" r="2.2" fill="#1d2823"/>
+    <circle cx="110" cy="180" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="110" y="184" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="286" y1="124" x2="226" y2="160" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="286" y1="124" x2="226" y2="160" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="226" cy="160" r="3.6" fill="#ffffff"/>
+    <circle cx="226" cy="160" r="2.2" fill="#1d2823"/>
+    <circle cx="286" cy="124" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="286" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="272" y1="86" x2="176" y2="110" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="272" y1="86" x2="176" y2="110" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="176" cy="110" r="3.6" fill="#ffffff"/>
+    <circle cx="176" cy="110" r="2.2" fill="#1d2823"/>
+    <circle cx="272" cy="86" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="272" y="90" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

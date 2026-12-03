@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Purpurschwalbe
+english: Purple Martin
+scientific: Progne subis
+length: 19-20
+colors: [blau, schwarz, grau]
+marks:
+  - Männchen ganz dunkel, blauviolett glänzend
+  - >-
+    Breite, lange Flügel: die größte Schwalbe der Inseln
+  - Schwanz nur flach gegabelt
+  - Weibchen unten grau geschuppt, mit grauer Stirn und grauem Halsband
+behavior: >-
+  Zieht in Trupps hoch über die Inseln und rastet auf Leitungen und kahlen Ästen. Segelt
+  mehr als andere Schwalben und ruft tief und gurgelnd.
+lookalikes: >-
+  Die Rauchschwalbe ist kleiner, unten hell und hat lange Schwanzspieße.
+photo:
+  url: https://www.inaturalist.org/photos/153957776
+  source: iNaturalist
+  caption: Purpurschwalbe auf den Kaimaninseln
+  author: caymanmatt
+  license: CC BY 4.0

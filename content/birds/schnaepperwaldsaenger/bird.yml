@@ -1,0 +1,21 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Schnäpperwaldsänger
+english: American Redstart
+scientific: Setophaga ruticilla
+length: 11-13
+colors: [schwarz, orange, weiß, gelb]
+marks:
+  - Orange Flecken an den Brustseiten
+  - Oranges Feld im Flügel
+  - Orange Schwanzbasis, der Schwanz wird ständig gefächert
+behavior: >-
+  Tanzt mit hängenden Flügeln und gefächertem Schwanz durchs Geäst und schnappt
+  aufgescheuchte Insekten im Flug. Weibchen und Jungvögel sind oben olivgrau, unten weiß,
+  und haben gelbe statt orange Flecken.
+photo:
+  url: https://www.inaturalist.org/photos/104991361
+  source: iNaturalist
+  caption: Schnäpperwaldsänger in Alajuela, Costa Rica
+  author: Malo Ramírez
+  license: CC0

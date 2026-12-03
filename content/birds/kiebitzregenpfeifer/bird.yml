@@ -1,0 +1,22 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Kiebitzregenpfeifer
+english: Black-bellied Plover
+scientific: Pluvialis squatarola
+length: 27-31
+colors: [grau, weiß, schwarz]
+iucn: VU
+marks:
+  - Kräftiger schwarzer Schnabel
+  - Oberseite grau, hell und dunkel gesprenkelt; im Brutkleid Gesicht und Bauch schwarz
+  - Großer Kopf mit großem, dunklem Auge
+  - Dunkelgraue Beine; im Flug schwarze Achselfedern unter dem Flügel
+behavior: >-
+  Der größte Regenpfeifer am Strand: steht oft einzeln und aufrecht da, läuft kurz und
+  pickt. Wachsam und scheuer als die kleinen Watvögel. Ruft wehmütig dreisilbig „tli-u-i“.
+photo:
+  url: https://www.inaturalist.org/photos/620357031
+  source: iNaturalist
+  caption: Kiebitzregenpfeifer in Los Santos, Panama
+  author: Anthony Batista
+  license: CC BY 4.0

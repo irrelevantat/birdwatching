@@ -1,0 +1,45 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Glattschnabelani" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#e6ecd8"/>
+  <path d="M22 176 C90 168 150 172 232 162" stroke="#7a5a3c" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="38" cy="160" rx="11" ry="4.5" transform="rotate(-25 38 160)" fill="#6f9a4a"/>
+  <ellipse cx="52" cy="168" rx="11" ry="4.5" transform="rotate(20 52 168)" fill="#6f9a4a"/>
+  <clipPath id="c-ani"><path d="M84 84 C86 62 116 56 128 74 C146 86 170 104 184 126 L286 202 L264 226 L174 152 C152 162 120 158 104 140 C92 126 86 110 84 100 Z"/></clipPath>
+  <g clip-path="url(#c-ani)">
+    <path d="M84 84 C86 62 116 56 128 74 C146 86 170 104 184 126 L286 202 L264 226 L174 152 C152 162 120 158 104 140 C92 126 86 110 84 100 Z" fill="#1e2126"/>
+    <path d="M124 100 Q156 104 188 140 Q162 148 140 132 Q126 118 124 100 Z" fill="#2f3740"/>
+    <g stroke="#6a5f4a" stroke-width="1.3" fill="none">
+      <path d="M98 104 q5 4 10 0 M111 98 q5 4 10 0 M102 118 q5 4 10 0 M115 112 q5 4 10 0 M109 131 q5 4 10 0 M96 91 q5 4 10 0 M122 126 q5 4 10 0"/>
+    </g>
+    <path d="M188 134 L278 210 M182 144 L270 218" stroke="#414b55" stroke-width="1.3"/>
+  </g>
+  <path d="M84 84 C86 62 116 56 128 74 C146 86 170 104 184 126 L286 202 L264 226 L174 152 C152 162 120 158 104 140 C92 126 86 110 84 100 Z" fill="none" stroke="#1d2823" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M87 82 Q84 50 68 62 Q58 78 61 99 Q74 101 87 99 Z" fill="#2a2c30" stroke="#1d2823" stroke-width="1"/>
+  <path d="M62 91 Q74 88 86 91" stroke="#4a4d52" stroke-width="1" fill="none"/>
+  <circle cx="99" cy="82" r="3" fill="#0c0d0f" stroke="#8a9098" stroke-width="1"/>
+  <circle cx="98" cy="81" r="0.9" fill="#fff"/>
+  <path d="M128 156 v14 M146 158 v12" stroke="#1b1f22" stroke-width="2.6" stroke-linecap="round"/>
+  <g class="mk">
+    <line x1="44" y1="36" x2="73" y2="62" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="44" y1="36" x2="73" y2="62" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="73" cy="62" r="3.6" fill="#ffffff"/>
+    <circle cx="73" cy="62" r="2.2" fill="#1d2823"/>
+    <circle cx="44" cy="36" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="44" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="216" y1="70" x2="152" y2="118" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="216" y1="70" x2="152" y2="118" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="152" cy="118" r="3.6" fill="#ffffff"/>
+    <circle cx="152" cy="118" r="2.2" fill="#1d2823"/>
+    <circle cx="216" cy="70" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="216" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="290" y1="150" x2="240" y2="180" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="290" y1="150" x2="240" y2="180" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="240" cy="180" r="3.6" fill="#ffffff"/>
+    <circle cx="240" cy="180" r="2.2" fill="#1d2823"/>
+    <circle cx="290" cy="150" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="290" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+</svg>

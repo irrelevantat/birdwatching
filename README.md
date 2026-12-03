@@ -7,7 +7,8 @@ gemischt wird nicht. Im Mittelpunkt jeder Region steht **„Vogel gesehen?“** 
 Lebensraum, Ort und Monat an, und die passendsten Arten rücken nach oben. Jede Art hat
 einen Steckbrief mit Bestimmungszeichnung; dazu kommen Seiten für Karte und
 Beobachtungsorte, Jahreslauf und Tipps, weitere Arten und Quellen. Die erste Region
-ist **Ometepe** (Nicaraguasee) mit 72 Vogel- und 18 Schmetterlingsarten.
+ist **Ometepe** (Nicaraguasee) mit 72 Vogel- und 18 Schmetterlingsarten, die zweite sind
+die **Corn Islands** (Big Corn und Little Corn in der Karibik) mit 46 Vogelarten.
 
 Alle Inhalte sind einfache Textdateien (YAML) und Zeichnungen (SVG). Daraus baut
 ein kleines Node.js-Skript die Seiten. Neue Arten und Regionen brauchen keinen
