@@ -1,5 +1,5 @@
 // Grundlagen für „Vogel gesehen?“ (und „Schmetterling gesehen?“) auf den Regionsseiten:
-// Farben, Größenklassen, Längen und angrenzende Orte. Die Bewertung selbst rechnet assets/guide.js
+// Farben, Größenklassen, Längen, Häufigkeiten und angrenzende Orte. Die Bewertung selbst rechnet assets/guide.js
 // im Browser; hier entstehen nur die Daten, die dafür in die Seite geschrieben werden.
 
 import { slugify, suggest } from './text.mjs';
@@ -25,6 +25,29 @@ const COLOR_IDS = COLORS.map((c) => c.id);
 
 // Größenklassen je Tiergruppe stehen in kinds.mjs; SIZE_CLASSES sind die der Vögel.
 export { BIRD_SIZES as SIZE_CLASSES } from './kinds.mjs';
+
+/**
+ * Häufigkeit einer Art in einer Region (Feld `abundance` in der Regionsdatei), von häufig
+ * nach selten. Benachbarte Stufen zählen bei der Sortierung halb. `hint` erklärt die Stufe
+ * (Tooltip auf der Seite, Fehlermeldungen).
+ */
+export const ABUNDANCES = [
+  { id: 'sehr-haeufig', label: 'sehr häufig', hint: 'kaum zu übersehen, viele am Tag' },
+  { id: 'haeufig', label: 'häufig', hint: 'im passenden Lebensraum an den meisten Tagen' },
+  { id: 'gelegentlich', label: 'gelegentlich', hint: 'nicht jeden Tag, alle paar Tage oder mit etwas Suchen' },
+  { id: 'selten', label: 'selten', hint: 'ein Glücksfall' },
+];
+
+const ABUNDANCE_IDS = ABUNDANCES.map((a) => a.id);
+
+/** „sehr häufig“, „Häufig“, „sehr haeufig“ → id der Stufe. Wirft bei unbekannten Werten einen Fehler mit Vorschlag. */
+export function parseAbundance(value) {
+  const id = slugify(String(value ?? ''));
+  if (ABUNDANCE_IDS.includes(id)) return id;
+  const s = suggest(id, ABUNDANCE_IDS);
+  const label = (aid) => ABUNDANCES.find((a) => a.id === aid).label;
+  throw new Error(`„${value}“ ist keine der Häufigkeiten.` + (s ? ` Meintest du „${label(s)}“?` : '') + ` Erlaubt: ${ABUNDANCES.map((a) => a.label).join(', ')}`);
+}
 
 export const MONTH_SHORT = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
 
