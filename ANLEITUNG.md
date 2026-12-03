@@ -122,7 +122,8 @@ im Zwischenspeicher und Abgleich von
    `colors` braucht die Sortierung „Vogel gesehen?“). Die Beispieltexte der
    Vorlage (z. B. „Erstes Merkmal“) müssen ersetzt oder gelöscht werden; solange
    sie dastehen, meldet der Build einen Fehler.
-3. In der `region.yml` beim neuen Eintrag `local`, `status` und `text` ergänzen.
+3. In der `region.yml` beim neuen Eintrag `local`, `status`, `abundance` (Häufigkeit)
+   und `text` ergänzen.
 4. Zeichnung als `plate.svg` in den Ordner der Art legen
    ([Zeichnungen](#zeichnungen-platesvg)). Bis dahin zeigt die Seite einen Platzhalter.
 5. Optional ein Foto angeben ([Fotos](#fotos)).
@@ -154,8 +155,9 @@ Gibt es die Art schon, trägt derselbe Befehl sie nur in die Region ein:
 npm run neue-art -- fischadler --region neusiedler-see --group wasser
 ```
 
-Danach in der `region.yml` der Region `local`, `status` und `text` anpassen. Für
-Schmetterlinge wieder mit `--type schmetterlinge` (Eintrag in `butterflies.yml`).
+Danach in der `region.yml` der Region `local`, `status`, `abundance` und `text`
+anpassen. Für Schmetterlinge wieder mit `--type schmetterlinge` (Eintrag in
+`butterflies.yml`).
 
 ## Eine neue Region hinzufügen
 
@@ -283,6 +285,7 @@ Arten und Lebensräume (Hauptseite und Steckbriefe):
 | `birds[].group` | Lebensraum: id einer Gruppe oder Liste von ids, z. B. `group: [himmel, wasser]`. Die erste bestimmt die Überschrift in der Artenliste; alle zählen bei „Vogel gesehen?“ und stehen als Kärtchen im Steckbrief. Pflicht, wenn es Gruppen gibt. |
 | `birds[].local` | Name vor Ort, erscheint in der Artenliste und im Steckbrief („vor Ort: …“). |
 | `birds[].status` | z. B. `ganzjährig`, `Wintergast`, `Durchzügler` (Kärtchen im Steckbrief). |
+| `birds[].abundance` | Häufigkeit der Art in dieser Region, als Schätzung: `sehr häufig` (kaum zu übersehen, etwa zehn und mehr am Tag), `häufig` (im passenden Lebensraum an den meisten Tagen), `gelegentlich` (nicht jeden Tag; alle paar Tage oder mit etwas Suchen) oder `selten` (ein Glücksfall). Erscheint in der Artenliste und als Kärtchen im Steckbrief und zählt bei „Vogel gesehen?“. Andere Werte meldet der Build als Fehler. |
 | `birds[].chips` | Weitere Kärtchen, z. B. `[Nationalvogel Nicaraguas]`. |
 | `birds[].text` | Absatz unter `local_heading`: wo und wann man die Art in dieser Region findet. |
 | `birds[].months` | Monate, in denen die Art in der Region ist, z. B. `9-4` für einen Wintergast (Schreibweise wie bei `season.rows[].months`). Ohne Angabe gilt: ganzjährig. Zählt bei „Vogel gesehen?“ und erscheint im Steckbrief als „Wann hier“. |
@@ -349,8 +352,9 @@ Angabe gelten die Standards, denn `title` oben ist der Name der ganzen Website.
 Die Hauptseite jeder Region beginnt mit dem Feld **„Vogel gesehen?“** (auf großen
 Bildschirmen als mitlaufende Spalte neben der Artenliste). Wer einen Vogel gesehen
 hat, tippt an, was er weiß: **Farben** (mehrere möglich), **Größe** (im Vergleich zu
-Kolibri, Spatz, Amsel, Taube, Krähe oder Gans), **Lebensraum**, **Ort** und
-**Monat**. Alles ist freiwillig, und alle Angaben gelten zusammen.
+Kolibri, Spatz, Amsel, Taube, Krähe oder Gans), **Lebensraum**, **Ort**, **Monat**
+und **Häufigkeit** (wie oft man die Art gesehen hat). Alles ist freiwillig, und alle
+Angaben gelten zusammen.
 
 Es wird nichts ausgeblendet, sondern sortiert: Oben stehen die Arten, die zu allen
 Angaben passen („Passt gut“), darunter „Passt teilweise“ und „Passt kaum“. Jede Art
@@ -364,6 +368,10 @@ dabei. Teilweise zählen:
 | Lebensraum | Art gehört zum Lebensraum | – (sonst deutlich weiter hinten) | `groups` und `group` in der Regionsdatei |
 | Ort | Art steht beim Ort unter `birds` bzw. `butterflies` | Art ist typisch für einen angrenzenden Ort; Arten ohne festen Ort liegen in der Mitte | `places.sites` und `near` in der Regionsdatei |
 | Monat | Art ist in dem Monat da | der Monat direkt davor oder danach | `months` in der Regionsdatei (ohne Angabe ganzjährig) |
+| Häufigkeit | Art hat in der Region diese Häufigkeit | die Stufe direkt daneben (z. B. „häufig“ statt „sehr häufig“); Arten ohne Angabe liegen in der Mitte | `abundance` in der Regionsdatei |
+
+Die Angabe „Häufigkeit“ erscheint nur, wenn mindestens eine Art der Region ein
+`abundance` hat.
 
 Auf der Seite „Orte“ übernimmt „Hier einen Vogel gesehen?“ bei jedem Ort den Ort
 direkt in das Feld. Die Auswahl steht in der Adresse (z. B.
@@ -371,9 +379,10 @@ direkt in das Feld. Die Auswahl steht in der Adresse (z. B.
 teilen. Beim Wechsel zwischen den Seiten der Region bleibt sie erhalten.
 
 Damit die Sortierung gut funktioniert, sollte jede Art `length` und `colors` haben,
-Zugvögel `months`, Arten mehrerer Lebensräume alle passenden `group`s und die Orte
-eine Liste typischer Arten. Fehlt die Größe oder `colors`, meldet der Build einen
-Hinweis.
+Zugvögel `months`, Arten mehrerer Lebensräume alle passenden `group`s, jede Art der
+Region ein `abundance` und die Orte eine Liste typischer Arten. Fehlt die Größe oder
+`colors`, meldet der Build einen Hinweis; fehlt `abundance`, gibt es einen Hinweis je
+Region mit den betroffenen Arten (nicht bei Entwürfen).
 
 Bei den Schmetterlingen heißt das Feld **„Schmetterling gesehen?“** (im Menü „Falter
 gesehen?“). Statt der Körperlänge zählt die Spannweite (`wingspan`), verglichen mit

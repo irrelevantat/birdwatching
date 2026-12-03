@@ -1,5 +1,5 @@
 // „Vogel gesehen?“: Daten (Farben, Längen, Nachbarorte) und die Bewertung aus assets/guide.js
-// (Farben, Größe, Lebensraum, Ort, Monat).
+// (Farben, Größe, Lebensraum, Ort, Monat, Häufigkeit).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -7,7 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
 import YAML from 'yaml';
-import { parseColor, parseLength, lengthLabel, siteNeighbours, siteSlugs, COLORS, SIZE_CLASSES } from '../scripts/lib/finder.mjs';
+import { parseColor, parseLength, parseAbundance, lengthLabel, siteNeighbours, siteSlugs, COLORS, ABUNDANCES, SIZE_CLASSES } from '../scripts/lib/finder.mjs';
 import { BUTTERFLY_SIZES } from '../scripts/lib/kinds.mjs';
 import { build } from '../scripts/build.mjs';
 
@@ -24,6 +24,8 @@ const VF = scoring();
 const plainData = (v) => JSON.parse(JSON.stringify(v));
 const palette = Object.fromEntries(COLORS.map((c) => [c.id, { label: c.label, near: c.near }]));
 const size = (id) => SIZE_CLASSES.find((c) => c.id === id);
+// Stufen der Häufigkeit, wie guide.js sie aus den Knöpfen der Seite liest
+const levels = ABUNDANCES.map((a) => ({ id: a.id, label: a.label }));
 
 test('colours accept umlauts, ß and ASCII spellings and suggest corrections', () => {
   assert.equal(parseColor('Weiß'), 'weiss');
@@ -32,6 +34,17 @@ test('colours accept umlauts, ß and ASCII spellings and suggest corrections', (
   assert.equal(parseColor('Rotbraun'), 'rotbraun');
   assert.throws(() => parseColor('gruen-blau'), /keine der Farben/);
   assert.throws(() => parseColor('gelp'), /Meintest du „gelb“/);
+});
+
+test('abundances accept umlauts, capitals and ASCII spellings and suggest corrections', () => {
+  assert.deepEqual(ABUNDANCES.map((a) => a.label), ['sehr häufig', 'häufig', 'gelegentlich', 'selten']);
+  for (const a of ABUNDANCES) assert.equal(parseAbundance(a.label), a.id);
+  assert.equal(parseAbundance('Sehr häufig'), 'sehr-haeufig');
+  assert.equal(parseAbundance('sehr haeufig'), 'sehr-haeufig');
+  assert.equal(parseAbundance(' Selten '), 'selten');
+  assert.throws(() => parseAbundance('oft'), /keine der Häufigkeiten\. Erlaubt: sehr häufig, häufig, gelegentlich, selten/);
+  assert.throws(() => parseAbundance('seltn'), /Meintest du „selten“/);
+  assert.throws(() => parseAbundance('haufig'), /Meintest du „häufig“/);
 });
 
 test('colour neighbours are mutual', () => {
@@ -138,6 +151,57 @@ test('habitat: listed, elsewhere or unknown', () => {
   }
   // Eine Gruppe ohne Beschriftung erscheint mit ihrer id
   assert.equal(VF.habitatPart(['nacht'], 'wald', habitats).text, 'eher „nacht“');
+});
+
+test('abundance: same level, neighbouring level, far off or unknown', () => {
+  const same = VF.abundancePart('haeufig', 'haeufig', levels);
+  assert.equal(same.level, 'ja');
+  assert.equal(same.score, 1);
+  assert.equal(same.text, 'hier häufig');
+  // Die Stufe daneben zählt halb, in beide Richtungen
+  for (const next of ['sehr-haeufig', 'gelegentlich']) {
+    const p = VF.abundancePart(next, 'haeufig', levels);
+    assert.equal(p.level, 'nah', next);
+    assert.equal(p.score, 0.5, next);
+  }
+  assert.equal(VF.abundancePart('gelegentlich', 'haeufig', levels).text, 'hier gelegentlich');
+  // Zwei Stufen daneben passt nicht, drei noch weniger; die Art bleibt aber in der Liste
+  const two = VF.abundancePart('selten', 'haeufig', levels);
+  const three = VF.abundancePart('selten', 'sehr-haeufig', levels);
+  assert.equal(two.level, 'nein');
+  assert.equal(two.text, 'hier selten');
+  assert.equal(three.level, 'nein');
+  assert.ok(two.score > three.score && three.score > 0);
+  // Ohne Angabe ist die Häufigkeit offen: zwischen Treffer und Fehlgriff, wie bei Größe und Lebensraum
+  for (const none of [null, undefined, 'oft']) {
+    const open = VF.abundancePart(none, 'haeufig', levels);
+    assert.equal(open.level, 'offen');
+    assert.equal(open.text, 'Häufigkeit unbekannt');
+    assert.equal(open.score, VF.sizePart(null, size('amsel')).score);
+    assert.ok(open.score < same.score && open.score > two.score);
+  }
+});
+
+test('the abundance counts like the other answers and comes last', () => {
+  const ctx = { places: [{ name: 'A', near: [] }], colors: palette, habitats: { wald: { label: 'Wald' } }, abundances: levels };
+  const bird = { months: null, len: [43, 56], colors: ['blau'], groups: ['wald'], sites: [0], abundance: 'sehr-haeufig' };
+  const q = { abundance: 'sehr-haeufig', month: 3, site: 0, habitat: 'wald', size: size('kraehe'), colors: ['blau'] };
+  const r = VF.rate(bird, q, ctx);
+  assert.equal(r.tier, 0);
+  assert.deepEqual(plainData(r.parts.map((p) => p.text)), ['Blau', 'Größe passt (43–56 cm)', 'Wald', 'typisch für A', 'im März', 'hier sehr häufig']);
+  // Stufe daneben: „Passt teilweise“; weit daneben: „Passt kaum“; ohne Angabe: teilweise
+  assert.equal(VF.rate({ ...bird, abundance: 'haeufig' }, q, ctx).tier, 1);
+  assert.equal(VF.rate({ ...bird, abundance: 'selten' }, q, ctx).tier, 2);
+  const unknown = VF.rate({ ...bird, abundance: null }, q, ctx);
+  assert.equal(unknown.tier, 1);
+  assert.equal(unknown.parts.at(-1).level, 'offen');
+  // Nur die Häufigkeit: sortiert nach Abstand der Stufe
+  const only = (abundance) => VF.rate({ ...bird, abundance }, { abundance: 'selten' }, ctx).score;
+  assert.ok(only('selten') > only('gelegentlich') && only('gelegentlich') > only('haeufig') && only('haeufig') > only('sehr-haeufig'));
+  // Eine Stufe, die die Seite nicht anbietet (oder eine Seite ohne Häufigkeit), zählt nicht
+  assert.equal(VF.rate(bird, { abundance: 'oft' }, ctx).parts.length, 0);
+  assert.equal(VF.rate(bird, { abundance: 'selten' }, { ...ctx, abundances: undefined }).parts.length, 0);
+  assert.equal(VF.rate(bird, { abundance: 'selten' }, { ...ctx, abundances: [] }).parts.length, 0);
 });
 
 test('colours: exact, similar and missing', () => {

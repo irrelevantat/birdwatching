@@ -413,6 +413,7 @@ function loadGuide(kind, id, dir, species, others, problems, broken, locators) {
   const seen = new Set();
   const brokenHere = new Set();
   const brokenGroups = new Set();
+  const noAbundance = [];
   region.entries = [];
   (region[key] || []).forEach((entry, i) => {
     if (!entry || !entry.id) return;
@@ -484,7 +485,9 @@ function loadGuide(kind, id, dir, species, others, problems, broken, locators) {
     }
     // Häufigkeit in dieser Region (für „… gesehen?“ und als Kärtchen)
     let abundance = null;
-    if (entry.abundance !== undefined) {
+    if (entry.abundance === undefined) {
+      noAbundance.push(entry.id);
+    } else {
       try {
         abundance = parseAbundance(entry.abundance);
       } catch (e) {
@@ -494,9 +497,8 @@ function loadGuide(kind, id, dir, species, others, problems, broken, locators) {
     region.entries.push({ ...entry, group: groupList[0], groups: groupList, species: bird, monthSet, abundance });
   });
   // Fehlende Häufigkeit: ein Hinweis je Region (nicht je Art), Entwürfe bleiben ohne
-  const noAbundance = region.entries.filter((e) => e.abundance === null && e[`abundance`] === undefined);
   if (noAbundance.length && !region.draft) {
-    const ids = noAbundance.map((e) => e.id);
+    const ids = noAbundance;
     const shown = ids.slice(0, 8).join(', ') + (ids.length > 8 ? ` und ${ids.length - 8} weitere` : '');
     problems.warnings.push({
       file,

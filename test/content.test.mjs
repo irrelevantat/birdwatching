@@ -641,3 +641,81 @@ test('wingspan errors and hints name the wingspan', () => {
   assert.match(messages(r.errors), /wingspan: „groß“ ist keine Länge \(Spannweite in cm/);
   assert.match(messages(r.warnings), /wingspan: Spannweite fehlt \(z\. B\. wingspan: 7-9,5\); bei „Schmetterling gesehen\?“/);
 });
+
+const ABUNDANCE_REGION = (lines, head = '') =>
+  `name: See\ntitle: T\n${head}birds:\n  - id: fischadler\n${lines}  - id: amsel\n`;
+const AMSEL = { 'content/birds/amsel/bird.yml': 'name: Amsel\nenglish: Blackbird\nscientific: Turdus merula\nmarks: [A]\n' };
+
+test('abundance is read per region entry in any spelling of the four levels', () => {
+  for (const [text, id] of [['sehr häufig', 'sehr-haeufig'], ['Häufig', 'haeufig'], ['"gelegentlich"', 'gelegentlich'], ['selten', 'selten']]) {
+    const r = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION(`    abundance: ${text}\n`) }));
+    assert.equal(r.errors.length, 0, messages(r.errors));
+    assert.equal(r.regions[0].entries[0].abundance, id);
+    assert.equal(r.regions[0].entries[1].abundance, null);
+  }
+});
+
+test('an unknown abundance is an error with a suggestion', () => {
+  const r = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundance: seltn\n') }));
+  const e = r.errors.find((x) => x.path === 'birds[0].abundance');
+  assert.ok(e, messages(r.errors));
+  assert.match(e.message, /Art „fischadler“: „seltn“ ist keine der Häufigkeiten\. Meintest du „selten“\? Erlaubt: sehr häufig, häufig, gelegentlich, selten/);
+  assert.equal(e.line, 5);
+  const none = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundance: oft\n') }));
+  assert.match(messages(none.errors), /birds\[0\]\.abundance: Art „fischadler“: „oft“ ist keine der Häufigkeiten\. Erlaubt:/);
+  // Ein Tippfehler im Feldnamen fällt wie bei allen Feldern auf
+  const typo = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundanz: selten\n') }));
+  assert.match(messages(typo.errors), /birds\[0\]\.abundanz: Unbekanntes Feld „abundanz“\. Meintest du „abundance“/);
+});
+
+test('missing abundance is one hint per region, not for drafts, and never an error', () => {
+  const partly = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundance: selten\n') }));
+  assert.equal(partly.errors.length, 0, messages(partly.errors));
+  const hints = partly.warnings.filter((w) => /Häufigkeit fehlt/.test(w.message));
+  assert.equal(hints.length, 1);
+  assert.equal(hints[0].path, 'birds');
+  assert.match(hints[0].message, /Häufigkeit fehlt bei 1 von 2 Arten \(z\. B\. abundance: häufig\): amsel; bei „Vogel gesehen\?“ zählt die Häufigkeit dann nicht/);
+  // Ein leeres Feld (abundance:) gilt wie alle leeren Felder als nicht angegeben
+  const empty = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundance:\n') }));
+  assert.equal(empty.errors.length, 0, messages(empty.errors));
+  assert.match(messages(empty.warnings), /Häufigkeit fehlt bei 2 von 2 Arten.*: fischadler, amsel;/);
+  // Vollständig: kein Hinweis
+  const full = loadContent(fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundance: selten\n') + '    abundance: sehr häufig\n' }));
+  assert.equal(full.errors.length, 0, messages(full.errors));
+  assert.doesNotMatch(messages(full.warnings), /Häufigkeit/);
+  // Entwürfe: kein Hinweis, auch nicht in der Vorschau
+  for (const drafts of [false, true]) {
+    const draft = loadContent(fixture({
+      ...AMSEL,
+      'content/regions/see/region.yml': ABUNDANCE_REGION('', 'draft: true\n'),
+      'content/regions/teich/region.yml': 'name: Teich\ntitle: T\nbirds:\n  - id: fischadler\n    abundance: selten\n',
+    }), { drafts });
+    assert.equal(draft.errors.length, 0, messages(draft.errors));
+    assert.doesNotMatch(messages(draft.warnings), /Häufigkeit/);
+  }
+});
+
+test('abundance shows as a tag in the list and the profile, and the finder asks for it only when a species has one', () => {
+  const page = (dir, rel) => fs.readFileSync(path.join(dir, '_site', rel), 'utf8');
+  const withData = fixture({ ...AMSEL, 'content/regions/see/region.yml': ABUNDANCE_REGION('    abundance: sehr häufig\n') });
+  assert.ok(build({ root: withData, out: path.join(withData, '_site') }).ok);
+  const home = page(withData, 'see/index.html');
+  const tag = '<span class="vh">Häufigkeit: </span>sehr häufig';
+  assert.match(home, /<legend>Häufigkeit <small>wie oft gesehen\?<\/small><\/legend><div class="opts o-abundances">/);
+  assert.deepEqual([...home.matchAll(/<button type="button" data-h="([a-z-]+)" aria-pressed="false" title="[^"]+">([^<]+)<\/button>/g)].map((m) => [m[1], m[2]]), [
+    ['sehr-haeufig', 'Sehr häufig'],
+    ['haeufig', 'Häufig'],
+    ['gelegentlich', 'Gelegentlich'],
+    ['selten', 'Selten'],
+  ]);
+  const card = (id) => new RegExp(`<article class="bird" id="${id}"[^>]*>[\\s\\S]*?</article>`).exec(home)[0];
+  assert.match(card('fischadler'), /^<article class="bird" id="fischadler"[^>]* data-abundance="sehr-haeufig">/);
+  assert.ok(card('fischadler').includes(`<span class="abund a-sehr-haeufig" title="Häufigkeit hier: kaum zu übersehen, viele am Tag">${tag}</span>`));
+  assert.doesNotMatch(card('amsel'), /abund/);
+  assert.ok(page(withData, 'see/arten/fischadler/index.html').includes(`<li class="abund a-sehr-haeufig" title="Häufigkeit hier: kaum zu übersehen, viele am Tag">${tag}</li>`));
+  assert.doesNotMatch(page(withData, 'see/arten/amsel/index.html'), /abund/);
+  // Ohne Angaben: keine Frage, keine Kärtchen
+  const without = fixture({});
+  assert.ok(build({ root: without, out: path.join(without, '_site') }).ok);
+  assert.doesNotMatch(page(without, 'see/index.html'), /data-h=|o-abundances|abund/);
+});

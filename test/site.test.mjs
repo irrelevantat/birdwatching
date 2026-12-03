@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { build } from '../scripts/build.mjs';
-import { COLORS } from '../scripts/lib/finder.mjs';
+import { COLORS, ABUNDANCES } from '../scripts/lib/finder.mjs';
 import { esc } from '../scripts/lib/text.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -214,7 +214,7 @@ test('sitemap, 404 and assets are written', () => {
 test('links into „… gesehen?“ only use parameters that guide.js reads', () => {
   const guide = fs.readFileSync(path.join(ROOT, 'assets', 'guide.js'), 'utf8');
   const known = new Set([...guide.matchAll(/p\.get\('([a-z]+)'\)/g)].map((m) => m[1]));
-  assert.deepEqual([...known].sort(), ['farben', 'groesse', 'lebensraum', 'monat', 'ort']);
+  assert.deepEqual([...known].sort(), ['farben', 'groesse', 'haeufigkeit', 'lebensraum', 'monat', 'ort']);
   let found = 0;
   for (const rel of pages) {
     for (const ref of refs(read(rel))) {
@@ -291,6 +291,8 @@ for (const region of result.regions || []) {
     : entries;
   // Lebensräume in „… gesehen?“: jede Gruppe mit mindestens einer Art (auch als zweite Gruppe)
   const habitats = region.groups.filter((g) => entries.some((e) => e.groups.includes(g.id)));
+  // Häufigkeit ist freiwillig; „… gesehen?“ fragt nur danach, wenn eine Art sie hat
+  const anyAbundance = entries.some((e) => e.abundance);
 
   const cardTags = [...home.matchAll(/<article class="bird"[^>]*>/g)].map((m) => m[0]);
   const cards = [...home.matchAll(/<article class="bird"[^>]*>[\s\S]*?<\/article>/g)].map((m) => m[0]);
@@ -362,6 +364,11 @@ for (const region of result.regions || []) {
       assert.match(html, /<article class="sp">/, e.id);
       assert.ok(html.includes(`<i>${esc(sp.scientific)}</i>`), e.id);
       if (e.status) assert.ok(html.includes(`<li>${esc(e.status)}</li>`), `${e.id}: status`);
+      // Häufigkeit als Kärtchen im Steckbrief und als Angabe auf der Karte der Artenliste
+      const a = ABUNDANCES.find((x) => x.id === e.abundance);
+      const tags = (text, tag) => [...text.matchAll(new RegExp(`<${tag} class="abund a-([a-z-]+)" title="[^"]+"><span class="vh">Häufigkeit: </span>([^<]+)</${tag}>`, 'g'))].map((m) => [m[1], m[2]]);
+      assert.deepEqual(tags(html, 'li'), a ? [[a.id, a.label]] : [], `${e.id}: abundance`);
+      assert.deepEqual(tags(cards[i], 'span'), a ? [[a.id, a.label]] : [], `${e.id}: abundance in der Liste`);
       // Texte und Links der Tiergruppe (Verhalten, Raupenfutter …; xeno-canto bzw. iNaturalist)
       for (const [field, label] of kind.texts) {
         assert.equal(html.includes(`<h2 class="k">${esc(label)}</h2>`), !!sp[field], `${e.id}: ${field}`);
@@ -386,12 +393,12 @@ for (const region of result.regions || []) {
     });
   });
 
-  test(`${R}: the finder asks for colours, size, habitat, site and month, and cards carry its data`, () => {
+  test(`${R}: the finder asks for colours, size, habitat, site, month and abundance, and cards carry its data`, () => {
     assert.match(home, /<section class="finder" id="finder" aria-labelledby="finder-h" hidden>/);
     assert.ok(home.includes(`<h2 id="finder-h" tabindex="-1">${esc(kind.one)} gesehen?</h2>`));
     // Reihenfolge der Fragen
     const rows = [...home.matchAll(/<div class="opts (o-[a-z]+)[^"]*">/g)].map((m) => m[1]);
-    assert.deepEqual(rows, ['o-colors', 'o-sizes', habitats.length ? 'o-habitats' : null, region.sites.length ? 'o-sites' : null, 'o-months'].filter(Boolean));
+    assert.deepEqual(rows, ['o-colors', 'o-sizes', habitats.length ? 'o-habitats' : null, region.sites.length ? 'o-sites' : null, 'o-months', anyAbundance ? 'o-abundances' : null].filter(Boolean));
     assert.equal((home.match(/<button type="button" data-c="/g) || []).length, COLORS.length);
     // Größenklassen der Tiergruppe (Körperlänge bzw. Spannweite)
     const classes = kind.size.classes;
@@ -406,6 +413,9 @@ for (const region of result.regions || []) {
     // Lebensraum: ein Knopf je Gruppe mit Arten, beschriftet wie die Gruppe
     const habitatBtns = [...home.matchAll(/<button type="button" data-l="([^"]+)" aria-pressed="false">([^<]+)<\/button>/g)].map((m) => [m[1], unescape(m[2])]);
     assert.deepEqual(habitatBtns, habitats.map((g) => [g.id, g.label]));
+    // Häufigkeit: vier Stufen von häufig nach selten, nur wenn die Region sie angibt
+    const abundanceBtns = [...home.matchAll(/<button type="button" data-h="([a-z-]+)" aria-pressed="false" title="([^"]+)">([^<]+)<\/button>/g)].map((m) => [m[1], unescape(m[2]), m[3].toLowerCase()]);
+    assert.deepEqual(abundanceBtns, anyAbundance ? ABUNDANCES.map((a) => [a.id, a.hint, a.label]) : []);
     // Teile, auf die guide.js angewiesen ist
     for (const part of ['class="finder-status"', 'class="finder-reset"', '<section class="species" id="arten"', '<div class="grid">']) assert.ok(home.includes(part), part);
     // Daten jeder Artkarte
@@ -418,6 +428,7 @@ for (const region of result.regions || []) {
       assert.equal(attr(tag, 'data-sites'), region.sites.length ? (e.siteIdx || []).join(' ') : undefined, e.id);
       const partial = e.monthSet && e.monthSet.size < 12;
       assert.equal(attr(tag, 'data-months'), partial ? [...e.monthSet].sort((a, b) => a - b).join(' ') : undefined, e.id);
+      assert.equal(attr(tag, 'data-abundance'), e.abundance || undefined, e.id);
     });
     // Im echten Inhalt hat jede Art eine Größe und Farben
     for (const t of cardTags) assert.match(t, /data-len="[\d. ]+" data-colors="[a-z ]+"/, t);

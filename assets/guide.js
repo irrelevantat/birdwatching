@@ -114,8 +114,21 @@
   }
 
   /**
-   * bird: { colors, len, groups, sites, months }; q: { colors, size, habitat, site, month };
-   * ctx: { colors, habitats, places }. Liefert { score, tier (0 gut, 1 teilweise, 2 kaum), parts }.
+   * abundance: Häufigkeit der Art in der Region (id) oder null; id: gewählte Stufe;
+   * levels: Stufen von häufig nach selten, je { id, label }. Die Stufe daneben zählt halb.
+   */
+  function abundancePart(abundance, id, levels) {
+    var ids = levels.map(function (l) { return l.id; });
+    var own = ids.indexOf(abundance);
+    if (own < 0) return part(0.5, 'Häufigkeit unbekannt', 'offen');
+    var d = Math.abs(own - ids.indexOf(id));
+    return part(d === 0 ? 1 : d === 1 ? 0.5 : d === 2 ? 0.2 : 0, 'hier ' + levels[own].label);
+  }
+
+  /**
+   * bird: { colors, len, groups, sites, months, abundance };
+   * q: { colors, size, habitat, site, month, abundance };
+   * ctx: { colors, habitats, places, abundances }. Liefert { score, tier (0 gut, 1 teilweise, 2 kaum), parts }.
    * Die Reihenfolge der Teile folgt der Reihenfolge der Fragen auf der Seite.
    */
   function rate(bird, q, ctx) {
@@ -134,6 +147,9 @@
     if (q.habitat && ctx.habitats && ctx.habitats[q.habitat]) use(habitatPart(bird.groups, q.habitat, ctx.habitats));
     if (q.site != null && ctx.places[q.site]) use(placePart(bird.sites || [], q.site, ctx.places));
     if (q.month) use(monthPart(bird.months, q.month));
+    if (q.abundance && ctx.abundances && ctx.abundances.some(function (l) { return l.id === q.abundance; })) {
+      use(abundancePart(bird.abundance, q.abundance, ctx.abundances));
+    }
     return { score: score, tier: score >= TIER_GOOD ? 0 : score >= TIER_SOME ? 1 : 2, parts: parts };
   }
 
@@ -144,6 +160,7 @@
     habitatPart: habitatPart,
     placePart: placePart,
     colorParts: colorParts,
+    abundancePart: abundancePart,
   };
   if (typeof document === 'undefined') return;
 
@@ -408,8 +425,8 @@
   if (home) initFinder();
 
   function initFinder() {
-    var q = { colors: [], size: null, habitat: null, site: null, month: null };
-    var ctx = { colors: Object.create(null), habitats: Object.create(null), places: [] };
+    var q = { colors: [], size: null, habitat: null, site: null, month: null, abundance: null };
+    var ctx = { colors: Object.create(null), habitats: Object.create(null), places: [], abundances: [] };
     var status = finder.querySelector('.finder-status');
     var reset = finder.querySelector('.finder-reset');
     var colorBtns = all('[data-c]', finder);
@@ -417,6 +434,7 @@
     var habitatBtns = all('[data-l]', finder);
     var siteBtns = all('[data-o]', finder);
     var monthBtns = all('[data-m]', finder);
+    var abundanceBtns = all('[data-h]', finder);
     var TIERS = ['Passt gut', 'Passt teilweise', 'Passt kaum'];
     var ICON = { ja: '✓', nah: '≈', nein: '✗', offen: '–' };
     var SAY = { ja: 'passt: ', nah: 'teilweise: ', nein: 'passt nicht: ', offen: 'offen: ' };
@@ -434,6 +452,9 @@
         slug: b.dataset.o,
         near: nums(b.dataset.near) || [],
       };
+    });
+    abundanceBtns.forEach(function (b) {
+      ctx.abundances.push({ id: b.dataset.h, label: b.textContent.trim().toLowerCase() });
     });
     var now = monthBtns[new Date().getMonth()];
     if (now) {
@@ -460,6 +481,7 @@
         colors: words(c.dataset.colors),
         groups: words(c.dataset.groups),
         sites: nums(c.dataset.sites) || [],
+        abundance: c.dataset.abundance || null,
         match: match,
       };
     });
@@ -470,7 +492,7 @@
     });
 
     function active() {
-      return !!(q.colors.length || q.size || q.habitat || q.site != null || q.month);
+      return !!(q.colors.length || q.size || q.habitat || q.site != null || q.month || q.abundance);
     }
 
     function sync() {
@@ -479,6 +501,7 @@
       habitatBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(q.habitat === b.dataset.l)); });
       siteBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(Number(b.dataset.i) === q.site)); });
       monthBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(Number(b.dataset.m) === q.month)); });
+      abundanceBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.h === q.abundance)); });
       reset.disabled = !active();
       finder.classList.toggle('on', active());
       document.body.classList.toggle('finding', active());
@@ -568,12 +591,13 @@
     function save() {
       if (!window.history || !history.replaceState || !window.URLSearchParams) return;
       var p = new URLSearchParams(location.search);
-      ['farben', 'groesse', 'lebensraum', 'ort', 'monat'].forEach(function (k) { p.delete(k); });
+      ['farben', 'groesse', 'lebensraum', 'ort', 'monat', 'haeufigkeit'].forEach(function (k) { p.delete(k); });
       if (q.colors.length) p.set('farben', q.colors.join(' '));
       if (q.size) p.set('groesse', q.size.id);
       if (q.habitat) p.set('lebensraum', q.habitat);
       if (q.site != null) p.set('ort', ctx.places[q.site].slug);
       if (q.month) p.set('monat', String(q.month));
+      if (q.abundance) p.set('haeufigkeit', q.abundance);
       var s = p.toString();
       history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '') + location.hash);
       store(location.pathname, s ? '?' + s : '');
@@ -598,6 +622,8 @@
       });
       var m = Number(p.get('monat'));
       if (m >= 1 && m <= 12) q.month = m;
+      var h = p.get('haeufigkeit');
+      if (ctx.abundances.some(function (l) { return l.id === h; })) q.abundance = h;
     }
 
     finder.addEventListener('click', function (e) {
@@ -617,8 +643,10 @@
       } else if (b.dataset.m) {
         var m = Number(b.dataset.m);
         q.month = q.month === m ? null : m;
+      } else if (b.dataset.h) {
+        q.abundance = q.abundance === b.dataset.h ? null : b.dataset.h;
       } else if (b === reset) {
-        q = { colors: [], size: null, habitat: null, site: null, month: null };
+        q = { colors: [], size: null, habitat: null, site: null, month: null, abundance: null };
       } else {
         return;
       }

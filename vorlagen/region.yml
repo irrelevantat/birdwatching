@@ -53,6 +53,7 @@ birds: []
 #    group: wasser        # oder mehrere: [wasser, wald]
 #    local: Name der Art vor Ort
 #    status: Wintergast
+#    abundance: häufig    # sehr häufig, häufig, gelegentlich oder selten (in dieser Region)
 #    months: 9-4          # nur wenn nicht ganzjährig (für „Vogel gesehen?“)
 #    chips: [Nationalvogel]
 #    text: >-

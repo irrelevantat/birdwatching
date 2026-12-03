@@ -4,7 +4,7 @@ Regionale Naturführer als statische Website für GitHub Pages. Oben auf jeder S
 wählt man die **Tiergruppe** (Vögel oder Schmetterlinge); jede hat eigene Seiten,
 gemischt wird nicht. Im Mittelpunkt jeder Region steht **„Vogel gesehen?“** bzw.
 **„Schmetterling gesehen?“**: Wer ein Tier gesehen hat, tippt Farben, Größe,
-Lebensraum, Ort und Monat an, und die passendsten Arten rücken nach oben. Jede Art hat
+Lebensraum, Ort, Monat und Häufigkeit an, und die passendsten Arten rücken nach oben. Jede Art hat
 einen Steckbrief mit Bestimmungszeichnung; dazu kommen Seiten für Karte und
 Beobachtungsorte, Jahreslauf und Tipps, weitere Arten und Quellen. Die erste Region
 ist **Ometepe** (Nicaraguasee) mit 72 Vogel- und 18 Schmetterlingsarten, die zweite sind
@@ -58,7 +58,7 @@ test/                               Tests
 
 Eine Art wird einmal unter `content/birds/` bzw. `content/butterflies/` beschrieben
 und kann in beliebig vielen Regionen vorkommen. Was nur für eine Region gilt (Name vor
-Ort, Status, Lebensraum, wo man sie findet), steht in der Regionsdatei.
+Ort, Status, Häufigkeit, Lebensraum, wo man sie findet), steht in der Regionsdatei.
 
 Daraus entstehen je Region und Tiergruppe diese Seiten, mit `<region>` = z. B.
 `ometepe/` (Vögel) oder `schmetterlinge/ometepe/`:

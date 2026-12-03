@@ -247,6 +247,11 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .bird:hover .bird-name a{color:var(--accent)}
 .bird-sub{display:flex;flex-wrap:wrap;gap:0 8px;font:500 .8rem/1.35 var(--font-display);color:var(--muted)}
 .bird-sub .local{color:var(--accent);font-weight:700}
+.abund::before{content:"";display:inline-block;width:14px;height:.7em;margin-right:5px;background:linear-gradient(var(--b1),var(--b1)) 0 100%/2px 40% no-repeat,linear-gradient(var(--b2),var(--b2)) 4px 100%/2px 60% no-repeat,linear-gradient(var(--b3),var(--b3)) 8px 100%/2px 80% no-repeat,linear-gradient(var(--b4),var(--b4)) 12px 100%/2px 100% no-repeat}
+.abund{--b0:rgba(128,128,128,.35);--b1:currentColor;--b2:var(--b0);--b3:var(--b0);--b4:var(--b0);white-space:nowrap}
+.a-gelegentlich{--b2:currentColor}
+.a-haeufig{--b2:currentColor;--b3:currentColor}
+.a-sehr-haeufig{--b2:currentColor;--b3:currentColor;--b4:currentColor}
 .flag{font:700 .7rem var(--font-display);background:var(--warn-bg);color:var(--warn);border-radius:6px;padding:2px 7px}
 .match{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:2px 0 0;padding:0}
 .match[hidden]{display:none}
