@@ -1,0 +1,23 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Goldkehl-Waldsänger
+english: Yellow-throated Warbler
+scientific: Setophaga dominica
+length: 13-14
+colors: [grau, gelb, schwarz, weiß]
+marks:
+  - Leuchtend gelbe Kehle
+  - Weißer Überaugenstreif
+  - Schwarze Maske mit weißem Halsfleck dahinter
+  - Schwarze Strichel an den Flanken, zwei weiße Flügelbinden
+behavior: >-
+  Klettert bedächtig an Ästen, Palmwedeln und Kokospalmen entlang und stochert mit dem
+  langen Schnabel in Ritzen und Blattachseln.
+lookalikes: >-
+  Der Kletterwaldsänger ist überall schwarz-weiß gestreift und hat nichts Gelbes.
+photo:
+  url: https://www.inaturalist.org/photos/496748771
+  source: iNaturalist
+  caption: Goldkehl-Waldsänger in Quintana Roo, Mexiko
+  author: Blake Ross
+  license: CC BY 4.0

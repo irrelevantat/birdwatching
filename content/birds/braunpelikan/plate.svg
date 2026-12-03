@@ -1,0 +1,55 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Braunpelikan auf einem Pfahl, Brutkleid" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#dfeaf2"/>
+  <path d="M0 208 H320 V240 H0 Z" fill="#a5cfce"/>
+  <path d="M16 222 h40 M100 232 h50 M210 220 h40 M260 234 h44" stroke="#ffffff" stroke-width="1.4" opacity=".7"/>
+  <rect x="160" y="170" width="24" height="70" fill="#7a5a3c" stroke="#1d2823" stroke-width="1.2"/>
+  <path d="M164 172 l-4 6 M172 172 v8 M180 172 l4 6" stroke="#3a3f42" stroke-width="3" stroke-linecap="round"/>
+  <path d="M119 56 L82 150 Q100 150 112 128 Q124 100 130 70 Z" fill="#8a8f98" stroke="#1d2823" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M119 56 L82 150" stroke="#c9ccc6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M82 150 l2 -7 l3 6 Z" fill="#e8a82a"/>
+  <path d="M214 126 L262 146 L222 162 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="176" cy="136" rx="56" ry="34" transform="rotate(12 176 136)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M150 130 C128 116 150 84 133 62" fill="none" stroke="#1d2823" stroke-width="17.2" stroke-linecap="round"/>
+  <circle cx="130" cy="58" r="14.5" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M214 126 L262 146 L222 162 Z" fill="#5a5148"/>
+  <ellipse cx="176" cy="136" rx="56" ry="34" transform="rotate(12 176 136)" fill="#8a8278"/>
+  <path d="M150 130 C128 116 150 84 133 62" fill="none" stroke="#7a3a26" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="130" cy="58" r="14.5" fill="#f6efd6"/>
+  <clipPath id="c1"><path d="M214 126 L262 146 L222 162 Z"/><ellipse cx="176" cy="136" rx="56" ry="34" transform="rotate(12 176 136)"/><circle cx="130" cy="58" r="14.5"/></clipPath>
+  <g clip-path="url(#c1)"><ellipse cx="190" cy="128" rx="46" ry="20" transform="rotate(14 190 128)" fill="#9a958c"/><path d="M160 116 L226 136 M158 126 L224 148 M166 138 L222 158" stroke="#6a635a" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="158" cy="160" rx="44" ry="14" transform="rotate(10 158 160)" fill="#4f463e"/></g>
+  <path d="M128 70 C140 88 126 106 140 124" stroke="#f6efd6" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M120 50 Q130 40 142 50" stroke="#f1d98a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="127" cy="57" r="3.2" fill="#f6efd6" stroke="#c9434a" stroke-width="1"/><circle cx="127" cy="57" r="1.3" fill="#111417"/>
+  <g class="mk">
+    <line x1="52" y1="80" x2="100" y2="106" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="52" y1="80" x2="100" y2="106" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="100" cy="106" r="3.6" fill="#ffffff"/>
+    <circle cx="100" cy="106" r="2.2" fill="#1d2823"/>
+    <circle cx="52" cy="80" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="52" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="220" y1="40" x2="138" y2="47" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="220" y1="40" x2="138" y2="47" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="138" cy="47" r="3.6" fill="#ffffff"/>
+    <circle cx="138" cy="47" r="2.2" fill="#1d2823"/>
+    <circle cx="220" cy="40" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="220" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="236" y1="84" x2="142" y2="96" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="236" y1="84" x2="142" y2="96" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="142" cy="96" r="3.6" fill="#ffffff"/>
+    <circle cx="142" cy="96" r="2.2" fill="#1d2823"/>
+    <circle cx="236" cy="84" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="236" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="270" y1="120" x2="196" y2="132" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="270" y1="120" x2="196" y2="132" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="196" cy="132" r="3.6" fill="#ffffff"/>
+    <circle cx="196" cy="132" r="2.2" fill="#1d2823"/>
+    <circle cx="270" cy="120" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="270" y="124" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

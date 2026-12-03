@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Weißkappentaube
+english: White-crowned Pigeon
+scientific: Patagioenas leucocephala
+length: 29-35
+colors: [grau, schwarz, weiß]
+iucn: NT
+marks:
+  - Leuchtend weiße Kappe (bei Weibchen und Jungvögeln grauer)
+  - Grün schillernder Nacken mit feiner Schuppenzeichnung
+  - Sonst einfarbig schiefergrau bis schwarz, ohne Weiß im Flügel
+  - Roter Schnabel mit heller Spitze, helles Auge
+behavior: >-
+  Fliegt schnell und geradlinig über die Baumkronen, oft weit übers Meer von Insel zu
+  Insel. Frisst Früchte und Beeren in den Kronen und brütet in Mangroven und Küstenwald.
+  Ruft tief und gurrend, meist aus der Deckung.
+lookalikes: >-
+  Die Straßentaube ist heller und hat Flügelbinden. Die Weißflügeltaube ist sandbraun mit
+  weißem Flügelrand.
+photo:
+  url: https://www.inaturalist.org/photos/604897729
+  source: iNaturalist
+  caption: Weißkappentaube auf Guanaja, Honduras
+  author: Isis I. Castro Alberto
+  license: CC BY 4.0

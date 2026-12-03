@@ -1,0 +1,23 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Brauenwaldsänger
+english: Tennessee Warbler
+scientific: Leiothlypis peregrina
+length: 11-12
+colors: [grün, gelb, weiß]
+marks:
+  - Heller Überaugenstreif und dunkler Augenstrich
+  - Oberseite schlicht olivgrün, ohne deutliche Flügelbinden
+  - Weiße Unterschwanzdecken
+behavior: >-
+  Turnt flink durch blühende Bäume und Sträucher, trinkt Nektar und sucht Insekten. Oft in
+  kleinen Trupps, mit feinem, spitzem Schnabel.
+lookalikes: >-
+  Der Goldwaldsänger ist kräftiger gelb, hat ein schlichtes Gesicht und gelbe
+  Schwanzfelder.
+photo:
+  url: https://www.inaturalist.org/photos/4909812
+  source: iNaturalist
+  caption: Brauenwaldsänger in Carazo, Nicaragua
+  author: Desiree L. Narango
+  license: CC BY 4.0

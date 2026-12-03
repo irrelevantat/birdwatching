@@ -1,0 +1,22 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Braunpelikan
+english: Brown Pelican
+scientific: Pelecanus occidentalis
+size: Spannweite ca. 200 cm
+length: 100-137
+colors: [braun, grau, weiß]
+marks:
+  - Sehr langer Schnabel mit dehnbarem Kehlsack
+  - Kopf weiß bis hellgelb
+  - Hinterhals im Brutkleid kastanienbraun, sonst weiß
+  - Körper graubraun; Jungvögel ganz braun mit hellem Bauch
+behavior: >-
+  Fliegt in Ketten dicht über den Wellen und stürzt sich aus mehreren Metern Höhe kopfüber
+  ins Wasser. Rastet auf Pfählen, Booten und Felsen.
+photo:
+  url: https://www.inaturalist.org/photos/229039987
+  source: iNaturalist
+  caption: Braunpelikan im Flug bei San Juan del Sur, Nicaragua
+  author: Paul Hoekman
+  license: CC BY 4.0

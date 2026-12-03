@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Amerika-Sandregenpfeifer
+english: Semipalmated Plover
+scientific: Charadrius semipalmatus
+length: 17-19
+colors: [braun, weiß, schwarz, orange]
+marks:
+  - Kurzer Stummelschnabel, orange mit schwarzer Spitze (im Winter fast ganz dunkel)
+  - Ein einzelnes dunkles Brustband
+  - Weiße Stirn, dunkle Maske
+  - Orangegelbe Beine
+behavior: >-
+  Läuft ein paar Schritte, bleibt abrupt stehen und pickt: der typische Stop-and-go der
+  Regenpfeifer. Rastet an Sandstränden und auf Schlickflächen, oft mit Strandläufern. Ruft
+  ansteigend „tschu-wit“.
+lookalikes: >-
+  Der Keilschwanz-Regenpfeifer (Killdeer) ist größer und hat zwei Brustbänder.
+photo:
+  url: https://www.inaturalist.org/photos/487685376
+  source: iNaturalist
+  caption: Amerika-Sandregenpfeifer bei Tola, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

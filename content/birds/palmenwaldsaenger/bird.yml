@@ -1,0 +1,23 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Palmenwaldsänger
+english: Palm Warbler
+scientific: Setophaga palmarum
+length: 12-14
+colors: [braun, gelb]
+marks:
+  - Heller Überaugenstreif; die rostbraune Kappe ist im Winter blass
+  - Gelbe Unterschwanzdecken, auch im schlichten Winterkleid
+  - Wippt ständig mit dem Schwanz
+behavior: >-
+  Sucht meist am Boden und in niedrigen Büschen nach Insekten: auf Rasen, Wegen, an
+  Strandrändern. Das ständige Schwanzwippen verrät ihn schon von Weitem.
+lookalikes: >-
+  Der Kronwaldsänger hat einen gelben Bürzel und wippt nicht. Der Drosselwaldsänger wippt
+  auch, ist aber unten kräftig gestreift und lebt am Wasser.
+photo:
+  url: https://www.inaturalist.org/photos/480509132
+  source: iNaturalist
+  caption: Palmenwaldsänger auf den Kaimaninseln
+  author: Dan Schofield
+  license: CC BY 4.0

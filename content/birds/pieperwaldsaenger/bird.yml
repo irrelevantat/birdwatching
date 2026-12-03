@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Pieperwaldsänger
+english: Ovenbird
+scientific: Seiurus aurocapilla
+length: 14-16
+colors: [braun, weiß, orange]
+marks:
+  - Orangefarbener Scheitelstreif mit schwarzen Rändern
+  - Weißer Augenring
+  - Weiße Unterseite mit kräftigen schwarzen Strichen
+  - >-
+    Rosa Beine: läuft, statt zu hüpfen
+behavior: >-
+  Schreitet mit wippendem Kopf und gestelztem Schwanz über den schattigen Waldboden und
+  wendet Laub. Heimlich; oft sieht man ihn erst, wenn er vom Weg auffliegt.
+lookalikes: >-
+  Der Drosselwaldsänger hat einen hellen Überaugenstreif, keinen Augenring, und wippt mit
+  dem Hinterkörper.
+photo:
+  url: https://www.inaturalist.org/photos/177111295
+  source: iNaturalist
+  caption: Pieperwaldsänger in Chiapas, Mexiko
+  author: Daniel Pineda Vera
+  license: CC BY 4.0

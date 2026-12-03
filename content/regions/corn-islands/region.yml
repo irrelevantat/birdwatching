@@ -1,0 +1,697 @@
+# Region Corn Islands (Big Corn und Little Corn). Alle Felder sind in ANLEITUNG.md erklärt.
+# Texte dürfen *kursiv*, **fett** und [Links](https://example.org) enthalten.
+#
+# Beide Inseln stehen in einer Region: Die häufigsten Arten sind auf beiden dieselben
+# (59 der 125 bei GBIF gemeldeten Arten kommen auf beiden vor). Die Unterschiede
+# (Teiche und Reiher auf Big Corn, mehr Waldsänger auf Little Corn) stehen bei den
+# Orten und in den Texten der Arten.
+
+name: Corn Islands
+title: Vögel auf den Corn Islands
+local_heading: Auf den Corn Islands
+eyebrow: Big Corn & Little Corn · Karibik, Nicaragua
+summary: >-
+  Zwei kleine Karibikinseln 70 km vor Nicaraguas Küste: Seevögel, Watvögel am Strand,
+  Weißkappentauben in den Gärten und im Nordwinter viele Waldsänger. {arten} Arten mit
+  Bestimmungszeichnungen für Big Corn und Little Corn.
+lead: >-
+  Big Corn (rund 10 km²) und Little Corn (rund 3 km²) liegen etwa 70 km vor der
+  Karibikküste Nicaraguas und 13 km voneinander entfernt. Wald wie auf dem Festland gibt
+  es kaum, dafür Strände, Riffe, Kokoshaine, Gärten, Mangroven und auf Big Corn einige
+  Teiche und Sümpfe. Dieser Führer zeigt {arten} Arten, die auf den Inseln regelmäßig
+  gemeldet werden: Seevögel, Reiher und Watvögel, die karibische Weißkappentaube und die
+  Zugvögel aus Nordamerika, für die die Inseln Rastplatz und Winterquartier sind.
+updated: Dezember 2026
+order: 2
+
+facts:
+  - value: "125"
+    label: Vogelarten bei GBIF gemeldet (beide Inseln)
+  - value: "59"
+    label: davon auf beiden Inseln
+  - value: 13 km
+    label: zwischen Big Corn und Little Corn
+  - value: 113 m
+    label: höchster Punkt (Mount Pleasant)
+
+groups:
+  - id: garten
+    label: Gärten, Kokoshaine & Wald
+  - id: strand
+    label: Strand, Riff & Hafen
+  - id: sumpf
+    label: Teiche, Sümpfe & Mangroven
+  - id: himmel
+    label: Am Himmel & über dem Meer
+
+# months = Monate, in denen die Art hier gemeldet wird (fehlt die Angabe: ganzjährig).
+# Lokale Namen (local) fehlen: Auf den Inseln spricht man vor allem Kreol-Englisch, und
+# für die dortigen Vogelnamen gibt es keine verlässliche Quelle.
+birds:
+  - id: dohlengrackel
+    group: [garten, strand]
+    status: ganzjährig
+    text: >-
+      Der am häufigsten gemeldete Vogel beider Inseln: am Hafen von Brig Bay, in jedem
+      Garten, an den Strandbars und im Dorf von Little Corn. Du siehst sie am ersten
+      Tag, meist in den ersten Minuten.
+  - id: weisskappentaube
+    group: garten
+    status: ganzjährig
+    chips:
+      - Karibische Spezialität
+    text: >-
+      Die Art, für die sich die Inseln besonders lohnen: Die Weißkappentaube lebt rund
+      um die Karibik und fehlt im Binnenland Nicaraguas. Auf beiden Inseln ist sie nach
+      Grackel und Fregattvogel der am häufigsten gemeldete Vogel, in fast allen Monaten.
+      Achte auf dunkle Tauben, die schnell über die Baumkronen fliegen, und suche in
+      fruchtenden Bäumen, auf Little Corn etwa an den Wegen im Norden der Insel.
+  - id: glattschnabelani
+    group: garten
+    status: ganzjährig
+    text: >-
+      In Trupps auf Wiesen, in Gärten, an Zäunen und Wegrändern beider Inseln. Auf den
+      Inseln ist er der übliche Ani; der Riefenschnabelani des Festlands wurde auf Big
+      Corn nur zweimal gemeldet.
+  - id: weissfluegeltaube
+    group: garten
+    status: ganzjährig
+    text: >-
+      In Gärten, auf Leitungen und in Kokoshainen beider Inseln. Daneben leben in den
+      Orten verwilderte Straßentauben.
+  - id: gruenbrust-mangokolibri
+    group: garten
+    status: ganzjährig möglich, selten gemeldet
+    text: >-
+      Der einzige Kolibri mit mehreren Nachweisen, alle von Little Corn (Februar bis
+      April und September). Suche an blühenden Bäumen und Hibiskushecken rund um das
+      Dorf und die Unterkünfte.
+  - id: mangrovekuckuck
+    group: [garten, sumpf]
+    status: ganzjährig möglich, selten gemeldet
+    text: >-
+      Bisher drei Nachweise von Little Corn (März, April, September). Heimlich in
+      dichtem Gebüsch und Mangroven; leichter zu hören als zu sehen. Im Herbst zieht
+      auch der ähnliche Gelbschnabelkuckuck durch (unten weiß, ohne Maske).
+  - id: kronwaldsaenger
+    group: garten
+    status: Wintergast
+    months: 11-3
+    text: >-
+      Von November bis März der am häufigsten gemeldete Waldsänger, besonders auf Little
+      Corn: in Gärten, an Wegrändern und im Strandgebüsch, oft in kleinen Trupps.
+  - id: palmenwaldsaenger
+    group: garten
+    status: Wintergast
+    months: 10-4
+    text: >-
+      Etwa von Oktober bis April am Boden unterwegs: auf Rasenflächen, Sandwegen und am
+      oberen Strandrand beider Inseln. Am Schwanzwippen sofort zu erkennen.
+  - id: brauenwaldsaenger
+    group: garten
+    status: Wintergast und Durchzügler
+    months: 10-4
+    text: >-
+      Etwa von Oktober bis April in blühenden Bäumen, fast alle Meldungen stammen von
+      Little Corn.
+  - id: goldwaldsaenger
+    group: [garten, sumpf]
+    status: Wintergast und Durchzügler
+    months: 9-4
+    text: >-
+      Etwa von September bis April in Gärten, Ufergebüsch und Mangroven beider Inseln.
+      Im September ziehen auf Big Corn auch kleine Trupps durch.
+  - id: pieperwaldsaenger
+    group: garten
+    status: Wintergast
+    months: 10-4
+    text: >-
+      Etwa von Oktober bis April am schattigen Boden unter Bäumen und dichtem Gebüsch,
+      fast nur von Little Corn gemeldet. Geh die Waldwege im Inselinneren langsam ab.
+  - id: kletterwaldsaenger
+    group: garten
+    status: Wintergast
+    months: 10-4
+    text: >-
+      Etwa von Oktober bis April an Stämmen und dicken Ästen, vor allem auf Little Corn.
+  - id: kapuzenwaldsaenger
+    group: garten
+    status: Wintergast
+    months: 11-4
+    text: >-
+      Etwa von November bis April im schattigen Unterholz von Little Corn; von Big Corn
+      gibt es bisher nur einen Nachweis.
+  - id: schnaepperwaldsaenger
+    group: garten
+    status: Wintergast und Durchzügler
+    months: 9-4
+    text: >-
+      Bisher nur von Little Corn gemeldet (September, November, März, April). Sucht in
+      halbhohen Bäumen an Wegen und Waldrändern.
+  - id: goldkehl-waldsaenger
+    group: garten
+    status: Wintergast
+    months: 11-3
+    text: >-
+      Bisher im November und Dezember gemeldet, auf beiden Inseln. Schau in die Kronen
+      der Kokospalmen: Dort klettert er an den Wedeln entlang.
+  - id: drosseluferlaeufer
+    group: [strand, sumpf]
+    status: Wintergast
+    months: 7-5
+    text: >-
+      Etwa von Juli bis Mai der häufigste Watvogel beider Inseln: einzeln an Stränden,
+      Felsen, Bootsstegen und an den Teichen von Big Corn.
+  - id: steinwaelzer
+    group: strand
+    status: Wintergast, einzelne ganzjährig
+    text: >-
+      In fast allen Monaten gemeldet, auf Little Corn noch öfter als auf Big Corn. Läuft
+      an Felsküsten, auf angespültem Tang und zwischen den Fischerbooten umher und ist
+      dabei kaum scheu.
+  - id: amerika-sandregenpfeifer
+    group: strand
+    status: Wintergast
+    months: 7-5
+    text: >-
+      Etwa von Juli bis Mai an Sandstränden und auf Schlickflächen beider Inseln, meist
+      einzeln oder zu wenigen.
+  - id: kiebitzregenpfeifer
+    group: strand
+    status: Wintergast
+    months: 8-4
+    text: >-
+      Etwa von August bis April an Stränden und Riffkanten, vor allem auf Big Corn. Steht
+      oft einzeln und abseits der kleineren Watvögel.
+  - id: sanderling
+    group: strand
+    status: Wintergast
+    months: 7-5
+    text: >-
+      Etwa von Juli bis Mai an den Sandstränden beider Inseln, immer direkt an der
+      Wasserkante.
+  - id: wiesenstrandlaeufer
+    group: [strand, sumpf]
+    status: Durchzügler und Wintergast
+    months: 7-12
+    text: >-
+      Bisher von Juli bis Dezember gemeldet, auf beiden Inseln: an Pfützen, Teichrändern
+      und auf angespültem Tang.
+  - id: koenigsseeschwalbe
+    group: strand
+    status: ganzjährig
+    text: >-
+      Die übliche Seeschwalbe der Inseln und in fast allen Monaten gemeldet: auf
+      Pfählen, Bojen und Stegen, etwa am Hafen von Brig Bay und vor dem Dorf von Little
+      Corn. Brandseeschwalbe und Flussseeschwalbe werden auf Big Corn gelegentlich
+      daneben gemeldet.
+  - id: aztekenmoewe
+    group: strand
+    status: ganzjährig
+    text: >-
+      Die einzige regelmäßige Möwe, auf Big Corn deutlich häufiger als auf Little Corn:
+      am Hafen, an den Fischanlandestellen und über den Booten.
+  - id: braunpelikan
+    group: [strand, himmel]
+    status: ganzjährig
+    text: >-
+      Vor allem rund um Big Corn: auf Pfählen und Booten am Hafen und in Ketten dicht
+      über den Wellen. Von Little Corn gibt es nur wenige Meldungen.
+  - id: krabbenreiher
+    group: [strand, sumpf]
+    status: ganzjährig
+    text: >-
+      Der typische Reiher der Inselküsten und in fast allen Monaten gemeldet: an
+      Felsufern, in Mangroven, an Teichen und abends auch auf Wegen und Stegen.
+  - id: guertelfischer
+    group: [strand, sumpf]
+    status: Wintergast
+    months: 9-3
+    text: >-
+      Etwa von September bis März auf Leitungen, Masten und Ästen über dem Wasser, auf
+      beiden Inseln. Der viel größere Rotbrustfischer wird nur gelegentlich gemeldet.
+  - id: blaureiher
+    group: [sumpf, strand]
+    status: ganzjährig, im Nordwinter mehr
+    text: >-
+      Der am häufigsten gemeldete Reiher beider Inseln: im Flachwasser am Riff, an
+      Felsufern und an den Teichen. Jungvögel sind im ersten Jahr ganz weiß.
+  - id: silberreiher
+    group: sumpf
+    status: ganzjährig, im Nordwinter mehr
+    text: >-
+      Vor allem auf Big Corn, an Teichen, Sümpfen und in den Mangroven. Die beiden
+      Doppelgänger auf der Zeichnung kommen ebenfalls vor: Schmuckreiher fast nur auf Big
+      Corn, Kuhreiher auf den Wiesen beider Inseln.
+  - id: dreifarbenreiher
+    group: sumpf
+    status: ganzjährig
+    text: >-
+      Regelmäßig an den Teichen und Sümpfen von Big Corn; von Little Corn gibt es nur
+      zwei Nachweise.
+  - id: gruenreiher
+    group: sumpf
+    status: ganzjährig, im Nordwinter mehr
+    text: >-
+      An bewachsenen Teichufern und Gräben auf Big Corn, selten auf Little Corn. Klein
+      und gut getarnt: Suche die Uferkante ab.
+  - id: kanadareiher
+    group: sumpf
+    status: Wintergast
+    months: 9-4
+    text: >-
+      Etwa von September bis April einzeln an Teichen und Ufern von Big Corn. Von Little
+      Corn bisher nicht gemeldet.
+  - id: nachtreiher
+    group: sumpf
+    status: selten gemeldet
+    text: >-
+      Nur wenige Nachweise (September auf Big Corn, März auf Little Corn). Der übliche
+      Nachtreiher der Inseln ist der Krabbenreiher.
+  - id: schneesichler
+    group: sumpf
+    status: umherstreifend
+    text: >-
+      Einzelne Vögel oder kleine Trupps an den Teichen und Sümpfen von Big Corn, in
+      verschiedenen Monaten des Jahres.
+  - id: blaufluegelente
+    group: sumpf
+    status: Wintergast
+    months: 9-4
+    text: >-
+      Die einzige regelmäßige Ente: etwa von September bis April auf den Teichen von Big
+      Corn. Von Little Corn bisher nicht gemeldet.
+  - id: amerikanisches-blaesshuhn
+    group: sumpf
+    status: Wintergast
+    months: 10-5
+    text: >-
+      Etwa von Oktober bis Mai auf den Teichen von Big Corn. Auf Little Corn fehlen
+      passende Gewässer.
+  - id: zwergsultanshuhn
+    group: sumpf
+    status: selten gemeldet
+    text: >-
+      Einzelne Nachweise im Herbst und Frühjahr an verkrauteten Teichen von Big Corn,
+      einer von Little Corn. Vermutlich Durchzügler.
+  - id: humboldtscharbe
+    group: [sumpf, strand]
+    status: gelegentlich
+    text: >-
+      Nur auf Big Corn gemeldet, einzeln und in verschiedenen Monaten: auf Pfählen und
+      an Teichen.
+  - id: drosselwaldsaenger
+    group: sumpf
+    status: Wintergast
+    months: 8-4
+    text: >-
+      Etwa von August bis April an schattigen Pfützen, Gräben und Mangrovenrändern
+      beider Inseln, immer am Boden und nah am Wasser.
+  - id: zitronenwaldsaenger
+    group: [sumpf, garten]
+    status: Durchzügler
+    months: 2-4, 10
+    text: >-
+      Vor allem auf dem Frühjahrszug von Februar bis April auf Little Corn, einzelne im
+      Oktober. Suche niedrig in Mangroven und feuchtem Ufergebüsch.
+  - id: prachtfregattvogel
+    group: himmel
+    status: ganzjährig
+    text: >-
+      Über beiden Inseln in jedem Monat und zu jeder Tageszeit: segelnd über Stränden,
+      Hafen und Riff. Nach der Grackel der am häufigsten gemeldete Vogel.
+  - id: weissbauchtoelpel
+    group: [himmel, strand]
+    status: ganzjährig
+    text: >-
+      Über dem offenen Meer rund um die Inseln, öfter vor Big Corn. Gute Chancen hast du
+      vom Boot zwischen den Inseln und an Bojen und Riffkanten. Der Rotfußtölpel wurde
+      erst zweimal gemeldet.
+  - id: fischadler
+    group: [himmel, strand]
+    status: Wintergast, einzelne ganzjährig
+    text: >-
+      In fast allen Monaten gemeldet, am häufigsten im Nordwinter: jagt über dem flachen
+      Wasser am Riff und sitzt auf kahlen Bäumen und Masten, vor allem auf Big Corn.
+  - id: wanderfalke
+    group: himmel
+    status: Wintergast
+    months: 10-4
+    text: >-
+      Etwa von Oktober bis April, vor allem auf Big Corn: auf Funkmasten und hohen
+      Bäumen. Jagt die Watvögel und Tauben der Insel.
+  - id: rauchschwalbe
+    group: himmel
+    status: Durchzügler
+    months: 3-5, 7-12
+    text: >-
+      Auf dem Zug über beiden Inseln, im Herbst oft in großer Zahl: niedrig über
+      Stränden, dem Flugplatz von Big Corn und den Wiesen. Dazwischen einzelne
+      Uferschwalben und Fahlstirnschwalben.
+  - id: purpurschwalbe
+    group: himmel
+    status: Durchzügler
+    months: 2-3, 8-9
+    text: >-
+      Zieht früh im Jahr: im Februar und März nach Norden, im August und September
+      zurück. Dann in Trupps über beiden Inseln und auf Leitungen.
+  - id: mangroveschwalbe
+    group: [himmel, sumpf]
+    status: selten gemeldet
+    text: >-
+      Wenige Nachweise (September auf Big Corn, März auf Little Corn), dicht über dem
+      Wasser von Teichen und Buchten.
+
+places:
+  intro: >-
+    Jede Insel ist ein Ort: Die meisten Beobachtungen sind nur der Insel zugeordnet,
+    nicht einzelnen Stränden oder Teichen. Zwischen den Inseln fährt mehrmals täglich
+    ein Boot; auf der Überfahrt lohnt der Blick nach Tölpeln und Seeschwalben.
+  map_label: Schematische Karte der Corn Islands
+  map_caption: >-
+    Schematische Karte. Beide Inseln im selben Maßstab, der Abstand dazwischen (ca.
+    13 km) ist verkürzt. Umrisse nach OpenStreetMap, vereinfacht.
+  sites:
+    - name: Big Corn
+      tagline: Die große Insel mit Hafen, Flugplatz, Teichen und Sümpfen
+      text: >-
+        Rund 10 km², mit dem Hafen und Ort Brig Bay im Westen und dem 113 m hohen Mount
+        Pleasant. Eine etwa 12 km lange Straße führt um die Insel, ein Bus und Taxis
+        fahren sie ab. Big Corn hat, was Little Corn fehlt: Teiche, Sümpfe und
+        Mangroven. Reiher, Blauflügelente, Blässhuhn und Scharbe werden deshalb fast nur
+        hier gemeldet, ebenso die meisten Pelikane und Möwen am Hafen. An den Stränden
+        von South West Bay, Long Bay und Sally Peachie rasten Watvögel. Gemeldet sind 96
+        Arten.
+      pin: [128, 216]
+      near: [Little Corn]
+      birds:
+        - dohlengrackel
+        - weisskappentaube
+        - glattschnabelani
+        - weissfluegeltaube
+        - kronwaldsaenger
+        - palmenwaldsaenger
+        - goldwaldsaenger
+        - goldkehl-waldsaenger
+        - drosseluferlaeufer
+        - steinwaelzer
+        - amerika-sandregenpfeifer
+        - kiebitzregenpfeifer
+        - sanderling
+        - wiesenstrandlaeufer
+        - koenigsseeschwalbe
+        - aztekenmoewe
+        - braunpelikan
+        - krabbenreiher
+        - guertelfischer
+        - blaureiher
+        - silberreiher
+        - dreifarbenreiher
+        - gruenreiher
+        - kanadareiher
+        - nachtreiher
+        - schneesichler
+        - blaufluegelente
+        - amerikanisches-blaesshuhn
+        - zwergsultanshuhn
+        - humboldtscharbe
+        - drosselwaldsaenger
+        - prachtfregattvogel
+        - weissbauchtoelpel
+        - fischadler
+        - wanderfalke
+        - rauchschwalbe
+        - purpurschwalbe
+        - mangroveschwalbe
+    - name: Little Corn
+      tagline: Die kleine, autofreie Insel mit Wald, Gärten und Stränden
+      text: >-
+        Rund 3 km² und ohne Autos: Alles liegt in Gehweite, vom Dorf im Südwesten über
+        die Waldwege im Inselinneren und den Leuchtturm bis zu den Stränden im Norden und
+        Osten. Hier werden deutlich mehr Waldsänger gemeldet als auf Big Corn, darunter
+        Pieper-, Kletter-, Kapuzen- und Schnäpperwaldsänger, dazu der
+        Grünbrust-Mangokolibri und der Mangrovekuckuck. Teiche fehlen, Reiher stehen am
+        Riff und an den Felsufern. Gemeldet sind 88 Arten.
+      pin: [352, 62]
+      near: [Big Corn]
+      birds:
+        - dohlengrackel
+        - weisskappentaube
+        - glattschnabelani
+        - weissfluegeltaube
+        - gruenbrust-mangokolibri
+        - mangrovekuckuck
+        - kronwaldsaenger
+        - palmenwaldsaenger
+        - brauenwaldsaenger
+        - goldwaldsaenger
+        - pieperwaldsaenger
+        - kletterwaldsaenger
+        - kapuzenwaldsaenger
+        - schnaepperwaldsaenger
+        - goldkehl-waldsaenger
+        - drosseluferlaeufer
+        - steinwaelzer
+        - amerika-sandregenpfeifer
+        - kiebitzregenpfeifer
+        - sanderling
+        - wiesenstrandlaeufer
+        - koenigsseeschwalbe
+        - aztekenmoewe
+        - braunpelikan
+        - krabbenreiher
+        - guertelfischer
+        - blaureiher
+        - silberreiher
+        - drosselwaldsaenger
+        - zitronenwaldsaenger
+        - prachtfregattvogel
+        - weissbauchtoelpel
+        - fischadler
+        - rauchschwalbe
+        - purpurschwalbe
+
+season:
+  title: Das Vogeljahr
+  rows:
+    - label: Trockenere Zeit
+      detail: Dezember bis April
+      months: 12-4
+    - label: Regenzeit
+      detail: Mai bis November
+      months: 5-11
+    - label: Wintergäste aus Nordamerika
+      detail: etwa Oktober bis April
+      months: 10-4
+    - label: Herbstzug (Watvögel, Schwalben, Waldsänger)
+      detail: August bis Oktober
+      months: 8-10
+    - label: Frühjahrszug
+      detail: Februar bis April
+      months: 2-4
+  note: >-
+    Wirklich trocken wird es nie: Im Jahr fallen über 4.000 mm Regen, am meisten im Juli,
+    am wenigsten im März. Für Vögel sind die Zugzeiten und der Nordwinter am
+    ergiebigsten. Von Juni bis August ist es am ruhigsten, dann bleiben Seevögel,
+    Tauben, Reiher und einzelne übersommernde Watvögel. Zwischen Juni und November sind
+    Stürme möglich, und die Bootsfahrt zwischen den Inseln kann ausfallen.
+tips:
+  title: So siehst du mehr
+  items:
+    - title: Früh raus.
+      text: >-
+        Die erste Stunde nach Sonnenaufgang bringt die meisten Landvögel, vor allem
+        Tauben und Waldsänger. Mittags lohnt eher der Blick aufs Meer.
+    - title: Bei Ebbe an den Strand.
+      text: >-
+        Watvögel suchen auf freigelegten Riffplatten, Schlick und angespültem Tang
+        nach Futter. Bei Flut rasten sie auf Felsen und Stegen.
+    - title: Nach Zugwetter schauen.
+      text: >-
+        Nach Regenfronten und Nordwind im Herbst und Frühjahr rasten oft plötzlich
+        Waldsänger, Kuckucke und Schwalben auf den Inseln. Dann lohnt jeder Garten.
+    - title: Die Überfahrt nutzen.
+      text: >-
+        Auf dem Boot zwischen den Inseln siehst du Tölpel, Seeschwalben und Fregattvögel
+        aus der Nähe. Fernglas wasserdicht verpacken: Die Fahrt kann nass werden.
+    - title: Ausrüstung.
+      text: >-
+        Fernglas (8×42 ist ein guter Kompromiss), Sonnenschutz, Wasser und ein
+        Bestimmungsbuch, etwa „Birds of Central America“ von Vallely und Dyer.
+    - title: Melden hilft.
+      text: >-
+        Von den Inseln gibt es nur wenige hundert Beobachtungslisten. Jede Meldung bei
+        eBird oder iNaturalist verbessert das Bild, gerade von Juni bis August.
+
+more:
+  intro: >-
+    Ohne Zeichnung. Deutscher Name, soweit gebräuchlich, sonst englischer und
+    wissenschaftlicher Name.
+  groups:
+    - title: Regelmäßig gemeldet
+      note: >-
+        Arten mit Nachweisen von mindestens fünf verschiedenen Tagen bei GBIF (eBird,
+        iNaturalist), beide Inseln zusammen.
+      species:
+        - name: Straßentaube
+          en: Rock Pigeon
+          sci: Columba livia
+        - name: Kuhreiher
+          en: Cattle Egret
+          sci: Bubulcus ibis
+        - name: Schmuckreiher
+          en: Snowy Egret
+          sci: Egretta thula
+        - name: Flussseeschwalbe
+          en: Common Tern
+          sci: Sterna hirundo
+        - name: Brandseeschwalbe
+          en: Sandwich Tern
+          sci: Thalasseus sandvicensis
+        - name: Noddi
+          en: Brown Noddy
+          sci: Anous stolidus
+        - en: Southern Rough-winged Swallow
+          sci: Stelgidopteryx ruficollis
+        - name: Gelbschnabelkuckuck
+          en: Yellow-billed Cuckoo
+          sci: Coccyzus americanus
+        - name: Meisenwaldsänger
+          en: Northern Parula
+          sci: Setophaga americana
+        - name: Magnolienwaldsänger
+          en: Magnolia Warbler
+          sci: Setophaga magnolia
+    - title: Gelegentlich gemeldet
+      note: >-
+        Arten mit Nachweisen von zwei bis vier Tagen. Viele sind Durchzügler, die nur
+        kurz rasten.
+      species:
+        - name: Rotbrustfischer
+          en: Ringed Kingfisher
+          sci: Megaceryle torquata
+        - name: Rabengeier
+          en: Black Vulture
+          sci: Coragyps atratus
+        - name: Großer Gelbschenkel
+          en: Greater Yellowlegs
+          sci: Tringa melanoleuca
+        - name: Kleiner Gelbschenkel
+          en: Lesser Yellowlegs
+          sci: Tringa flavipes
+        - en: Solitary Sandpiper
+          sci: Tringa solitaria
+        - en: Short-billed Dowitcher
+          sci: Limnodromus griseus
+        - en: Semipalmated Sandpiper
+          sci: Calidris pusilla
+        - name: Keilschwanz-Regenpfeifer
+          en: Killdeer
+          sci: Charadrius vociferus
+        - name: Teichhuhn
+          en: Common Gallinule
+          sci: Gallinula galeata
+        - name: Rotfußtölpel
+          en: Red-footed Booby
+          sci: Sula sula
+        - name: Mittelsäger
+          en: Red-breasted Merganser
+          sci: Mergus serrator
+        - name: Uferschwalbe
+          en: Bank Swallow
+          sci: Riparia riparia
+        - name: Fahlstirnschwalbe
+          en: Cliff Swallow
+          sci: Petrochelidon pyrrhonota
+        - name: Graubrustschwalbe
+          en: Gray-breasted Martin
+          sci: Progne chalybea
+        - en: Gray Kingbird
+          sci: Tyrannus dominicensis
+        - en: Loggerhead Kingbird
+          sci: Tyrannus caudifasciatus
+        - name: Schwefelmaskentyrann
+          en: Great Kiskadee
+          sci: Pitangus sulphuratus
+        - en: Tropical Pewee
+          sci: Contopus cinereus
+        - name: Hellbauch-Schnäppertyrann
+          en: Eastern Wood-Pewee
+          sci: Contopus virens
+        - name: Riefenschnabelani
+          en: Groove-billed Ani
+          sci: Crotophaga sulcirostris
+        - name: Türkentaube
+          en: Eurasian Collared Dove
+          sci: Streptopelia decaocto
+        - name: Gelbkehlvireo
+          en: Yellow-throated Vireo
+          sci: Vireo flavifrons
+        - name: Riesenkuhstärling
+          en: Giant Cowbird
+          sci: Molothrus oryzivorus
+        - name: Indigofink
+          en: Indigo Bunting
+          sci: Passerina cyanea
+        - name: Rosenbrust-Kernknacker
+          en: Rose-breasted Grosbeak
+          sci: Pheucticus ludovicianus
+        - name: Gelbscheitel-Waldsänger
+          en: Chestnut-sided Warbler
+          sci: Setophaga pensylvanica
+        - name: Braunbrust-Waldsänger
+          en: Bay-breasted Warbler
+          sci: Setophaga castanea
+        - name: Fichtenwaldsänger
+          en: Blackburnian Warbler
+          sci: Setophaga fusca
+        - name: Tigerwaldsänger
+          en: Cape May Warbler
+          sci: Setophaga tigrina
+        - en: Worm-eating Warbler
+          sci: Helmitheros vermivorum
+
+sources:
+  note: >-
+    Vorkommen, Monate und Häufigkeit stützen sich auf die bei GBIF gesammelten
+    Beobachtungen (vor allem eBird, dazu iNaturalist): 951 Nachweise von Big Corn und 741
+    von Little Corn, die meisten seit 2011. Eine veröffentlichte Checkliste der Inseln
+    gibt es nicht. Größen, Merkmale und Verhalten sind Standardwissen aus der
+    Bestimmungsliteratur.
+  caveats:
+    - >-
+      Die Monatsangaben zeigen, wann eine Art gemeldet wurde. Von Juni bis August gibt es
+      nur wenige Beobachtungslisten; Lücken in dieser Zeit können auch daran liegen.
+    - >-
+      Fast alle Beobachtungen sind nur der Insel zugeordnet. Welche Arten an welchem
+      Strand oder Teich stehen, ist deshalb nicht belegt; Lage und Zahl der Teiche auf
+      Big Corn sind in der Karte nicht eingezeichnet.
+    - >-
+      Lokale Vogelnamen fehlen, weil es dafür keine verlässliche Quelle gibt.
+    - >-
+      Brutnachweise liegen nicht vor: „ganzjährig“ heißt, dass die Art in den meisten
+      Monaten gemeldet wird, nicht, dass sie auf den Inseln brütet.
+  list:
+    - title: >-
+        GBIF: Vogelnachweise von Big Corn (eBird, iNaturalist u. a.; Abfrage vom
+        03.12.2026)
+      url: >-
+        https://www.gbif.org/occurrence/search?taxon_key=212&geometry=POLYGON((-83.10%2012.12,-83.01%2012.12,-83.01%2012.22,-83.10%2012.22,-83.10%2012.12))
+    - title: >-
+        GBIF: Vogelnachweise von Little Corn (eBird, iNaturalist u. a.; Abfrage vom
+        03.12.2026)
+      url: >-
+        https://www.gbif.org/occurrence/search?taxon_key=212&geometry=POLYGON((-83.01%2012.26,-82.95%2012.26,-82.95%2012.32,-83.01%2012.32,-83.01%2012.26))
+    - title: "eBird: Hotspot auf Big Corn mit den meisten Meldungen der Insel"
+      url: https://ebird.org/hotspot/L1234407
+    - title: "eBird: Hotspot auf Little Corn mit den meisten Meldungen der Insel"
+      url: https://ebird.org/hotspot/L1432104
+    - title: "Wikipedia: Corn Islands (Fläche, Lage, Klima, Verkehr)"
+      url: https://en.wikipedia.org/wiki/Corn_Islands
+    - title: "Planet Scott: Site Report Corn Islands (Besuch im Februar 2009)"
+      url: https://planetscott.com/site/393/corn-islands-nicaragua
+    - title: "OpenStreetMap: Umrisse und Ortsnamen der Karte (© OpenStreetMap-Mitwirkende, ODbL)"
+      url: https://www.openstreetmap.org/#map=12/12.2200/-83.0200
+    - title: >-
+        iNaturalist: Fotos unter CC BY 4.0 oder CC0 (Urheber und Lizenz je Foto)
+      url: https://www.inaturalist.org

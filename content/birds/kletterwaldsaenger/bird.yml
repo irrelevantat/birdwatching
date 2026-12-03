@@ -1,0 +1,20 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Kletterwaldsänger
+english: Black-and-white Warbler
+scientific: Mniotilta varia
+length: 11-13
+colors: [schwarz, weiß]
+marks:
+  - Schwarz-weiß gestreifter Scheitel
+  - Rücken und Flügel schwarz-weiß längs gestreift
+  - Flanken schwarz gestrichelt; Männchen mit schwarzer Kehle und Wange
+behavior: >-
+  Klettert wie ein Kleiber an Stämmen und dicken Ästen auf und ab, auch kopfunter, und
+  stochert mit dem leicht gebogenen Schnabel in der Rinde.
+photo:
+  url: https://www.inaturalist.org/photos/344501880
+  source: iNaturalist
+  caption: Kletterwaldsänger in Los Guatuzos, Nicaragua
+  author: Edmilson Fernando Jarquin Lopez
+  license: CC BY 4.0

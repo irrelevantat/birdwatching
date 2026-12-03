@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Amerikanisches Blässhuhn
+english: American Coot
+scientific: Fulica americana
+length: 34-43
+colors: [grau, schwarz, weiß]
+marks:
+  - Weißer Schnabel mit dunklem Ring vor der Spitze
+  - Weißes Stirnschild mit rotbraunem Fleck am oberen Rand
+  - Körper schiefergrau, Kopf und Hals schwarz
+  - Grünliche Beine mit Schwimmlappen an den Zehen
+behavior: >-
+  Schwimmt mit nickendem Kopf auf Teichen und Lagunen, taucht nach Wasserpflanzen und
+  weidet am Ufer. Läuft zum Abflug platschend übers Wasser.
+lookalikes: >-
+  Das Zwergsultanshuhn ist violettblau und grün und hat einen roten Schnabel mit gelber
+  Spitze.
+photo:
+  url: https://www.inaturalist.org/photos/613726112
+  source: iNaturalist
+  caption: Amerikanisches Blässhuhn in Cancún, Mexiko
+  author: Paul Lewis
+  license: CC BY 4.0

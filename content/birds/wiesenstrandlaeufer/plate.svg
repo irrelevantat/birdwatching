@@ -1,0 +1,51 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Wiesenstrandläufer" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#d5e6e4"/>
+  <path d="M0 196 H320 V240 H0 Z" fill="#c9b890"/>
+  <path d="M0 214 H320 V240 H0 Z" fill="#a5cfce"/>
+  <path d="M16 228 h40 M100 238 h50 M196 226 h40 M250 242 h44" stroke="#ffffff" stroke-width="1.4" opacity=".7"/>
+  <path d="M167.1 165.8 L172.1 180.9 L168.1 196 M159.1 196 h14 M181.1 164.8 L186.1 180.4 L182.1 196 M173.1 196 h14" stroke="#a8a23a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M106.4 125.3 Q96 125.8 89 129.6 Q97 129.2 106.4 128.9 Z" fill="#1c1f22" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M205 140 L238 147.6 L206.3 158.6 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="172" cy="150" rx="48" ry="22" transform="rotate(-4 172 150)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M137.2 148 C127.2 140 125.2 132 117.2 126" fill="none" stroke="#1d2823" stroke-width="19.2" stroke-linecap="round"/>
+  <circle cx="117.2" cy="126" r="11.5" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M205 140 L238 147.6 L206.3 158.6 Z" fill="#7a6648"/>
+  <ellipse cx="172" cy="150" rx="48" ry="22" transform="rotate(-4 172 150)" fill="#7a6648"/>
+  <path d="M137.2 148 C127.2 140 125.2 132 117.2 126" fill="none" stroke="#7a6648" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="117.2" cy="126" r="11.5" fill="#7a6648"/>
+  <clipPath id="c1"><path d="M205 140 L238 147.6 L206.3 158.6 Z"/><ellipse cx="172" cy="150" rx="48" ry="22" transform="rotate(-4 172 150)"/><circle cx="117.2" cy="126" r="11.5"/></clipPath>
+  <g clip-path="url(#c1)"><ellipse cx="168.3" cy="165.7" rx="50.4" ry="13.6" transform="rotate(-4 168.3 165.7)" fill="#fdfdfb"/><ellipse cx="180.4" cy="146.8" rx="34.6" ry="12.1" transform="rotate(2 180.4 146.8)" fill="#665438"/><circle cx="150" cy="140" r="1.7" fill="#3a2f20"/><circle cx="162" cy="136" r="1.7" fill="#3a2f20"/><circle cx="174" cy="140" r="1.7" fill="#3a2f20"/><circle cx="186" cy="137" r="1.7" fill="#3a2f20"/><circle cx="198" cy="142" r="1.7" fill="#3a2f20"/><circle cx="156" cy="148" r="1.7" fill="#3a2f20"/><circle cx="168" cy="147" r="1.7" fill="#3a2f20"/><circle cx="180" cy="150" r="1.7" fill="#3a2f20"/><circle cx="192" cy="149" r="1.7" fill="#3a2f20"/><circle cx="204" cy="148" r="1.7" fill="#3a2f20"/><circle cx="146" cy="132" r="1.7" fill="#3a2f20"/><circle cx="170" cy="131" r="1.7" fill="#3a2f20"/><circle cx="188" cy="130" r="1.7" fill="#3a2f20"/><path d="M124 142 L128 149 M131 144 L135 152 M138 147 L142 155 M127 152 L131 158 M135 156 L139 162 M145 152 L148 159" stroke="#5a4830" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="112" cy="120.8" rx="11" ry="2" transform="rotate(-6 112 120.8)" fill="#e9dfc2"/></g>
+  <circle cx="113.8" cy="123.8" r="2.2" fill="#111417"/><circle cx="113.0" cy="123.0" r="0.9" fill="#fff"/>
+  <g class="mk">
+    <line x1="250" y1="210" x2="184" y2="186" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="250" y1="210" x2="184" y2="186" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="184" cy="186" r="3.6" fill="#ffffff"/>
+    <circle cx="184" cy="186" r="2.2" fill="#1d2823"/>
+    <circle cx="250" cy="210" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="250" y="214" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="60" y1="72" x2="92" y2="128.4" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="60" y1="72" x2="92" y2="128.4" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="92" cy="128.4" r="3.6" fill="#ffffff"/>
+    <circle cx="92" cy="128.4" r="2.2" fill="#1d2823"/>
+    <circle cx="60" cy="72" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="60" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="64" y1="182" x2="133" y2="150" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="64" y1="182" x2="133" y2="150" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="133" cy="150" r="3.6" fill="#ffffff"/>
+    <circle cx="133" cy="150" r="2.2" fill="#1d2823"/>
+    <circle cx="64" cy="182" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="64" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="252" y1="92" x2="176" y2="140" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="252" y1="92" x2="176" y2="140" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="176" cy="140" r="3.6" fill="#ffffff"/>
+    <circle cx="176" cy="140" r="2.2" fill="#1d2823"/>
+    <circle cx="252" cy="92" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="252" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

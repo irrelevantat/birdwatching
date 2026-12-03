@@ -1,0 +1,23 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Kronwaldsänger
+english: Yellow-rumped Warbler
+scientific: Setophaga coronata
+length: 12-14
+colors: [braun, grau, gelb, weiß]
+marks:
+  - Leuchtend gelber Bürzel, im Abflug gut zu sehen
+  - Gelber Fleck an den Brustseiten
+  - Weiße Kehle, Brust und Flanken dunkel gestrichelt
+behavior: >-
+  Im Winterkleid graubraun und unauffällig. Sucht in lockeren Trupps in Büschen, Gärten
+  und am Boden nach Insekten und frisst auch Beeren. Ruft hart „tschek“.
+lookalikes: >-
+  Der Palmenwaldsänger wippt ständig mit dem Schwanz und ist unter dem Schwanz gelb, nicht
+  am Bürzel.
+photo:
+  url: https://www.inaturalist.org/photos/602123141
+  source: iNaturalist
+  caption: Kronwaldsänger in Guatemala
+  author: Tommy Andriollo
+  license: CC BY 4.0

@@ -1,0 +1,21 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Grünbrust-Mangokolibri
+english: Green-breasted Mango
+scientific: Anthracothorax prevostii
+length: 11-12
+colors: [grün, schwarz, rot]
+marks:
+  - Kräftiger, leicht abwärts gebogener schwarzer Schnabel
+  - Männchen mit schwarzem, blaugrün gesäumtem Streif von der Kehle zum Bauch
+  - Schwanz weinrot bis purpurn
+  - Oberseite grün glänzend; Weibchen unten weiß mit dunklem Mittelstreif
+behavior: >-
+  Ein großer Kolibri der offenen Landschaft: besucht blühende Bäume und Gartenblumen und
+  jagt hoch in der Luft nach kleinen Insekten. Sitzt gern auf kahlen Zweigspitzen.
+photo:
+  url: https://www.inaturalist.org/photos/195795118
+  source: iNaturalist
+  caption: Grünbrust-Mangokolibri auf Roatán, Honduras
+  author: John Matthew Erickson
+  license: CC BY 4.0

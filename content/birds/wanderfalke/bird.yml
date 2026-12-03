@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Wanderfalke
+english: Peregrine Falcon
+scientific: Falco peregrinus
+size: Spannweite ca. 95–115 cm
+length: 38-50
+colors: [grau, weiß, schwarz]
+marks:
+  - Dunkle Kopfkappe mit breitem schwarzem Bartstreif
+  - Unterseite hell, fein quer gebändert
+  - Oberseite schiefergrau, Flügel lang und spitz
+  - Gelbe Füße und gelber Augenring
+behavior: >-
+  Jagt Vögel im Flug, oft im steilen Sturzflug aus großer Höhe. Sitzt auf Funkmasten,
+  hohen kahlen Bäumen und Felsen und überblickt von dort Strand und Meer.
+lookalikes: >-
+  Der Fischadler ist viel größer, unten weiß und hat lange, geknickte Flügel.
+photo:
+  url: https://www.inaturalist.org/photos/30603708
+  source: iNaturalist
+  caption: Wanderfalke in Panama
+  author: keesgroenendijk
+  license: CC BY 4.0

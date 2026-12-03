@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Wiesenstrandläufer
+english: Least Sandpiper
+scientific: Calidris minutilla
+length: 13-15
+colors: [braun, weiß]
+iucn: NT
+marks:
+  - Gelbgrüne Beine (bei den ähnlichen kleinen Strandläufern schwarz)
+  - Feiner, an der Spitze leicht abwärts gebogener Schnabel
+  - Brust bräunlich gestrichelt
+  - Oberseite braun mit dunklen Federzentren
+behavior: >-
+  Der kleinste Watvogel der Welt, kaum spatzengroß. Trippelt geduckt über Schlick, Tang
+  und Pfützenränder, lieber am oberen Rand des Strandes als in der Brandung.
+lookalikes: >-
+  Der Sanderling ist größer und viel heller und hat schwarze Beine.
+photo:
+  url: https://www.inaturalist.org/photos/762921621
+  source: iNaturalist
+  caption: Wiesenstrandläufer bei Tola, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Aztekenmöwe
+english: Laughing Gull
+scientific: Leucophaeus atricilla
+length: 36-42
+colors: [weiß, grau, schwarz]
+marks:
+  - Im Brutkleid schwarze Kapuze, im Winter nur ein grauer Schatten am Hinterkopf
+  - Dunkler, leicht abwärts gebogener Schnabel, zur Brutzeit dunkelrot
+  - Dunkelgrauer Rücken
+  - Schwarze Flügelspitzen ohne große weiße Flecken
+behavior: >-
+  Folgt Fischerbooten, sitzt auf Pfählen und Stegen und jagt Pelikanen die Beute ab. Der
+  Ruf klingt wie lautes Gelächter: „ha-ha-ha-haah“.
+lookalikes: >-
+  Die Königsseeschwalbe hat einen orangen Schnabel, einen hellen Rücken und einen
+  gegabelten Schwanz.
+photo:
+  url: https://www.inaturalist.org/photos/588002013
+  source: iNaturalist
+  caption: Aztekenmöwe im Flug bei San Jorge, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0
