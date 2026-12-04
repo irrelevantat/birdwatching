@@ -55,6 +55,7 @@ butterflies: []
 #    group: offenland     # oder mehrere: [offenland, wald]
 #    local: Name der Art vor Ort
 #    status: 4 Funde
+#    abundance: selten    # sehr häufig, häufig, gelegentlich oder selten (in dieser Region)
 #    months: 4-6          # nur wenn sicher nicht ganzjährig (für „Schmetterling gesehen?“)
 #    chips: [Nachtfalter]
 #    text: >-

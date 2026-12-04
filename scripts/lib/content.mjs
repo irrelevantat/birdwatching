@@ -8,7 +8,7 @@ import { check, siteSchema, speciesSchema, guideSchema } from './schema.mjs';
 import { KINDS, DEFAULT_KIND } from './kinds.mjs';
 import { prepareSvg, svgLabel, addPins, sanitizeSvgFile } from './svg.mjs';
 import { parseMonths, suggest, numberWord, plural, fill } from './text.mjs';
-import { parseColor, parseLength, lengthLabel, siteSlugs, siteNeighbours } from './finder.mjs';
+import { parseColor, parseLength, parseAbundance, lengthLabel, siteSlugs, siteNeighbours } from './finder.mjs';
 
 export const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const PHOTO_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.webp', '.avif'];
@@ -413,6 +413,7 @@ function loadGuide(kind, id, dir, species, others, problems, broken, locators) {
   const seen = new Set();
   const brokenHere = new Set();
   const brokenGroups = new Set();
+  const noAbundance = [];
   region.entries = [];
   (region[key] || []).forEach((entry, i) => {
     if (!entry || !entry.id) return;
@@ -482,8 +483,31 @@ function loadGuide(kind, id, dir, species, others, problems, broken, locators) {
         problems.errors.push({ file, path: `${at}.months`, message: e.message });
       }
     }
-    region.entries.push({ ...entry, group: groupList[0], groups: groupList, species: bird, monthSet });
+    // Häufigkeit in dieser Region (für „… gesehen?“ und als Kärtchen)
+    let abundance = null;
+    if (entry.abundance === undefined) {
+      noAbundance.push(entry.id);
+    } else {
+      try {
+        abundance = parseAbundance(entry.abundance);
+      } catch (e) {
+        problems.errors.push({ file, path: `${at}.abundance`, message: `Art „${entry.id}“: ${e.message}` });
+      }
+    }
+    region.entries.push({ ...entry, group: groupList[0], groups: groupList, species: bird, monthSet, abundance });
   });
+  // Fehlende Häufigkeit: ein Hinweis je Region (nicht je Art), Entwürfe bleiben ohne
+  if (noAbundance.length && !region.draft) {
+    const ids = noAbundance;
+    const shown = ids.slice(0, 8).join(', ') + (ids.length > 8 ? ` und ${ids.length - 8} weitere` : '');
+    problems.warnings.push({
+      file,
+      path: key,
+      message:
+        `Häufigkeit fehlt bei ${ids.length} von ${region.entries.length} ${plural(region.entries.length, 'Art', 'Arten')} (z. B. abundance: häufig): ${shown}; ` +
+        `bei „${kind.one} gesehen?“ zählt die Häufigkeit dann nicht`,
+    });
+  }
   region.hasBroken = brokenHere.size > 0;
   if (!region.entries.length && !region.hasBroken) {
     // Ein frisch angelegter Entwurf darf (noch) leer sein

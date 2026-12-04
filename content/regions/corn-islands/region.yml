@@ -51,6 +51,7 @@ birds:
   - id: dohlengrackel
     group: [garten, strand]
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Der am häufigsten gemeldete Vogel beider Inseln: am Hafen von Brig Bay, in jedem
       Garten, an den Strandbars und im Dorf von Little Corn. Du siehst sie am ersten
@@ -58,6 +59,7 @@ birds:
   - id: weisskappentaube
     group: garten
     status: ganzjährig
+    abundance: häufig
     chips:
       - Karibische Spezialität
     text: >-
@@ -69,6 +71,7 @@ birds:
   - id: glattschnabelani
     group: garten
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Trupps auf Wiesen, in Gärten, an Zäunen und Wegrändern beider Inseln. Auf den
       Inseln ist er der übliche Ani; der Riefenschnabelani des Festlands wurde auf Big
@@ -76,12 +79,14 @@ birds:
   - id: weissfluegeltaube
     group: garten
     status: ganzjährig
+    abundance: häufig
     text: >-
       In Gärten, auf Leitungen und in Kokoshainen beider Inseln. Daneben leben in den
       Orten verwilderte Straßentauben.
   - id: gruenbrust-mangokolibri
     group: garten
     status: ganzjährig möglich, selten gemeldet
+    abundance: selten
     text: >-
       Der einzige Kolibri mit mehreren Nachweisen, alle von Little Corn (Februar bis
       April und September). Suche an blühenden Bäumen und Hibiskushecken rund um das
@@ -89,6 +94,7 @@ birds:
   - id: mangrovekuckuck
     group: [garten, sumpf]
     status: ganzjährig möglich, selten gemeldet
+    abundance: selten
     text: >-
       Bisher drei Nachweise von Little Corn (März, April, September). Heimlich in
       dichtem Gebüsch und Mangroven; leichter zu hören als zu sehen. Im Herbst zieht
@@ -96,6 +102,7 @@ birds:
   - id: kronwaldsaenger
     group: garten
     status: Wintergast
+    abundance: häufig
     months: 11-3
     text: >-
       Von November bis März der am häufigsten gemeldete Waldsänger, besonders auf Little
@@ -103,6 +110,7 @@ birds:
   - id: palmenwaldsaenger
     group: garten
     status: Wintergast
+    abundance: häufig
     months: 10-4
     text: >-
       Etwa von Oktober bis April am Boden unterwegs: auf Rasenflächen, Sandwegen und am
@@ -110,6 +118,7 @@ birds:
   - id: brauenwaldsaenger
     group: garten
     status: Wintergast und Durchzügler
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April in blühenden Bäumen, fast alle Meldungen stammen von
@@ -117,6 +126,7 @@ birds:
   - id: goldwaldsaenger
     group: [garten, sumpf]
     status: Wintergast und Durchzügler
+    abundance: häufig
     months: 9-4
     text: >-
       Etwa von September bis April in Gärten, Ufergebüsch und Mangroven beider Inseln.
@@ -124,6 +134,7 @@ birds:
   - id: pieperwaldsaenger
     group: garten
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April am schattigen Boden unter Bäumen und dichtem Gebüsch,
@@ -131,12 +142,14 @@ birds:
   - id: kletterwaldsaenger
     group: garten
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April an Stämmen und dicken Ästen, vor allem auf Little Corn.
   - id: kapuzenwaldsaenger
     group: garten
     status: Wintergast
+    abundance: gelegentlich
     months: 11-4
     text: >-
       Etwa von November bis April im schattigen Unterholz von Little Corn; von Big Corn
@@ -144,6 +157,7 @@ birds:
   - id: schnaepperwaldsaenger
     group: garten
     status: Wintergast und Durchzügler
+    abundance: gelegentlich
     months: 9-4
     text: >-
       Bisher nur von Little Corn gemeldet (September, November, März, April). Sucht in
@@ -151,6 +165,7 @@ birds:
   - id: goldkehl-waldsaenger
     group: garten
     status: Wintergast
+    abundance: selten
     months: 11-3
     text: >-
       Bisher im November und Dezember gemeldet, auf beiden Inseln. Schau in die Kronen
@@ -158,6 +173,7 @@ birds:
   - id: drosseluferlaeufer
     group: [strand, sumpf]
     status: Wintergast
+    abundance: häufig
     months: 7-5
     text: >-
       Etwa von Juli bis Mai der häufigste Watvogel beider Inseln: einzeln an Stränden,
@@ -165,6 +181,7 @@ birds:
   - id: steinwaelzer
     group: strand
     status: Wintergast, einzelne ganzjährig
+    abundance: häufig
     text: >-
       In fast allen Monaten gemeldet, auf Little Corn noch öfter als auf Big Corn. Läuft
       an Felsküsten, auf angespültem Tang und zwischen den Fischerbooten umher und ist
@@ -172,6 +189,7 @@ birds:
   - id: amerika-sandregenpfeifer
     group: strand
     status: Wintergast
+    abundance: gelegentlich
     months: 7-5
     text: >-
       Etwa von Juli bis Mai an Sandstränden und auf Schlickflächen beider Inseln, meist
@@ -179,6 +197,7 @@ birds:
   - id: kiebitzregenpfeifer
     group: strand
     status: Wintergast
+    abundance: gelegentlich
     months: 8-4
     text: >-
       Etwa von August bis April an Stränden und Riffkanten, vor allem auf Big Corn. Steht
@@ -186,6 +205,7 @@ birds:
   - id: sanderling
     group: strand
     status: Wintergast
+    abundance: häufig
     months: 7-5
     text: >-
       Etwa von Juli bis Mai an den Sandstränden beider Inseln, immer direkt an der
@@ -193,6 +213,7 @@ birds:
   - id: wiesenstrandlaeufer
     group: [strand, sumpf]
     status: Durchzügler und Wintergast
+    abundance: gelegentlich
     months: 7-12
     text: >-
       Bisher von Juli bis Dezember gemeldet, auf beiden Inseln: an Pfützen, Teichrändern
@@ -200,6 +221,7 @@ birds:
   - id: koenigsseeschwalbe
     group: strand
     status: ganzjährig
+    abundance: häufig
     text: >-
       Die übliche Seeschwalbe der Inseln und in fast allen Monaten gemeldet: auf
       Pfählen, Bojen und Stegen, etwa am Hafen von Brig Bay und vor dem Dorf von Little
@@ -208,24 +230,28 @@ birds:
   - id: aztekenmoewe
     group: strand
     status: ganzjährig
+    abundance: häufig
     text: >-
       Die einzige regelmäßige Möwe, auf Big Corn deutlich häufiger als auf Little Corn:
       am Hafen, an den Fischanlandestellen und über den Booten.
   - id: braunpelikan
     group: [strand, himmel]
     status: ganzjährig
+    abundance: häufig
     text: >-
       Vor allem rund um Big Corn: auf Pfählen und Booten am Hafen und in Ketten dicht
       über den Wellen. Von Little Corn gibt es nur wenige Meldungen.
   - id: krabbenreiher
     group: [strand, sumpf]
     status: ganzjährig
+    abundance: häufig
     text: >-
       Der typische Reiher der Inselküsten und in fast allen Monaten gemeldet: an
       Felsufern, in Mangroven, an Teichen und abends auch auf Wegen und Stegen.
   - id: guertelfischer
     group: [strand, sumpf]
     status: Wintergast
+    abundance: gelegentlich
     months: 9-3
     text: >-
       Etwa von September bis März auf Leitungen, Masten und Ästen über dem Wasser, auf
@@ -233,12 +259,14 @@ birds:
   - id: blaureiher
     group: [sumpf, strand]
     status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
     text: >-
       Der am häufigsten gemeldete Reiher beider Inseln: im Flachwasser am Riff, an
       Felsufern und an den Teichen. Jungvögel sind im ersten Jahr ganz weiß.
   - id: silberreiher
     group: sumpf
     status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
     text: >-
       Vor allem auf Big Corn, an Teichen, Sümpfen und in den Mangroven. Die beiden
       Doppelgänger auf der Zeichnung kommen ebenfalls vor: Schmuckreiher fast nur auf Big
@@ -246,18 +274,21 @@ birds:
   - id: dreifarbenreiher
     group: sumpf
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       Regelmäßig an den Teichen und Sümpfen von Big Corn; von Little Corn gibt es nur
       zwei Nachweise.
   - id: gruenreiher
     group: sumpf
     status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
     text: >-
       An bewachsenen Teichufern und Gräben auf Big Corn, selten auf Little Corn. Klein
       und gut getarnt: Suche die Uferkante ab.
   - id: kanadareiher
     group: sumpf
     status: Wintergast
+    abundance: gelegentlich
     months: 9-4
     text: >-
       Etwa von September bis April einzeln an Teichen und Ufern von Big Corn. Von Little
@@ -265,18 +296,21 @@ birds:
   - id: nachtreiher
     group: sumpf
     status: selten gemeldet
+    abundance: selten
     text: >-
       Nur wenige Nachweise (September auf Big Corn, März auf Little Corn). Der übliche
       Nachtreiher der Inseln ist der Krabbenreiher.
   - id: schneesichler
     group: sumpf
     status: umherstreifend
+    abundance: gelegentlich
     text: >-
       Einzelne Vögel oder kleine Trupps an den Teichen und Sümpfen von Big Corn, in
       verschiedenen Monaten des Jahres.
   - id: blaufluegelente
     group: sumpf
     status: Wintergast
+    abundance: gelegentlich
     months: 9-4
     text: >-
       Die einzige regelmäßige Ente: etwa von September bis April auf den Teichen von Big
@@ -284,6 +318,7 @@ birds:
   - id: amerikanisches-blaesshuhn
     group: sumpf
     status: Wintergast
+    abundance: gelegentlich
     months: 10-5
     text: >-
       Etwa von Oktober bis Mai auf den Teichen von Big Corn. Auf Little Corn fehlen
@@ -291,18 +326,21 @@ birds:
   - id: zwergsultanshuhn
     group: sumpf
     status: selten gemeldet
+    abundance: selten
     text: >-
       Einzelne Nachweise im Herbst und Frühjahr an verkrauteten Teichen von Big Corn,
       einer von Little Corn. Vermutlich Durchzügler.
   - id: humboldtscharbe
     group: [sumpf, strand]
     status: gelegentlich
+    abundance: gelegentlich
     text: >-
       Nur auf Big Corn gemeldet, einzeln und in verschiedenen Monaten: auf Pfählen und
       an Teichen.
   - id: drosselwaldsaenger
     group: sumpf
     status: Wintergast
+    abundance: gelegentlich
     months: 8-4
     text: >-
       Etwa von August bis April an schattigen Pfützen, Gräben und Mangrovenrändern
@@ -310,6 +348,7 @@ birds:
   - id: zitronenwaldsaenger
     group: [sumpf, garten]
     status: Durchzügler
+    abundance: gelegentlich
     months: 2-4, 10
     text: >-
       Vor allem auf dem Frühjahrszug von Februar bis April auf Little Corn, einzelne im
@@ -317,12 +356,14 @@ birds:
   - id: prachtfregattvogel
     group: himmel
     status: ganzjährig
+    abundance: sehr häufig
     text: >-
       Über beiden Inseln in jedem Monat und zu jeder Tageszeit: segelnd über Stränden,
       Hafen und Riff. Nach der Grackel der am häufigsten gemeldete Vogel.
   - id: weissbauchtoelpel
     group: [himmel, strand]
     status: ganzjährig
+    abundance: gelegentlich
     text: >-
       Über dem offenen Meer rund um die Inseln, öfter vor Big Corn. Gute Chancen hast du
       vom Boot zwischen den Inseln und an Bojen und Riffkanten. Der Rotfußtölpel wurde
@@ -330,12 +371,14 @@ birds:
   - id: fischadler
     group: [himmel, strand]
     status: Wintergast, einzelne ganzjährig
+    abundance: häufig
     text: >-
       In fast allen Monaten gemeldet, am häufigsten im Nordwinter: jagt über dem flachen
       Wasser am Riff und sitzt auf kahlen Bäumen und Masten, vor allem auf Big Corn.
   - id: wanderfalke
     group: himmel
     status: Wintergast
+    abundance: gelegentlich
     months: 10-4
     text: >-
       Etwa von Oktober bis April, vor allem auf Big Corn: auf Funkmasten und hohen
@@ -343,6 +386,7 @@ birds:
   - id: rauchschwalbe
     group: himmel
     status: Durchzügler
+    abundance: häufig
     months: 3-5, 7-12
     text: >-
       Auf dem Zug über beiden Inseln, im Herbst oft in großer Zahl: niedrig über
@@ -351,6 +395,7 @@ birds:
   - id: purpurschwalbe
     group: himmel
     status: Durchzügler
+    abundance: gelegentlich
     months: 2-3, 8-9
     text: >-
       Zieht früh im Jahr: im Februar und März nach Norden, im August und September
@@ -358,6 +403,7 @@ birds:
   - id: mangroveschwalbe
     group: [himmel, sumpf]
     status: selten gemeldet
+    abundance: selten
     text: >-
       Wenige Nachweise (September auf Big Corn, März auf Little Corn), dicht über dem
       Wasser von Teichen und Buchten.

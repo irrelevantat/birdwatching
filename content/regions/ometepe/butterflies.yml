@@ -49,6 +49,7 @@ butterflies:
   - id: siproeta-stelenes
     group: garten-waldrand
     status: 28 Funde
+    abundance: häufig
     text: >-
       Die am häufigsten gemeldete Art der Insel: 28 Funde von 23 Beobachtern, 2007–2026,
       in allen sechs Gebieten dieser Liste. Am ehesten siehst du ihn an Waldwegen und
@@ -57,6 +58,7 @@ butterflies:
   - id: anartia-fatima
     group: offenland
     status: 26 Funde
+    abundance: sehr häufig
     text: >-
       26 Funde von 19 Beobachtern, 2003–2026 – von Moyogalpa bis Balgüe. Du findest ihn
       an Straßenrändern, auf Weiden und in Gärten; die meisten Meldungen kommen aus
@@ -65,6 +67,7 @@ butterflies:
   - id: heraclides-thoas
     group: garten-waldrand
     status: 16 Funde
+    abundance: häufig
     text: >-
       16 Funde von 15 Beobachtern, 2007–2026 – der meistgemeldete Schwalbenschwanz der
       Insel. Fünf Funde stammen aus Charco Verde, drei von der Isthmus-Nordseite bei
@@ -74,6 +77,7 @@ butterflies:
     group: wald
     local: Mariposa búho
     status: 15 Funde
+    abundance: gelegentlich
     text: >-
       15 Funde von 13 Beobachtern, 2012–2025, über die ganze Insel verteilt: Altagracia,
       Tilgüe, Charco Verde, Santa Cruz, Balgüe, Mérida, San Ramón. Fünf Funde stammen
@@ -82,6 +86,7 @@ butterflies:
   - id: morpho-helenor
     group: wald
     status: 10 Funde
+    abundance: gelegentlich
     text: >-
       10 Funde von 9 Beobachtern, 2010–2026. Drei davon am Weg zur Cascada San Ramón,
       zwei in Charco Verde, je einer bei El Madroñal und Ojo de Agua. Stell dich
@@ -90,6 +95,7 @@ butterflies:
   - id: euptoieta-hegesia
     group: offenland
     status: 9 Funde
+    abundance: häufig
     text: >-
       9 Funde von 8 Beobachtern, 2007–2026; sieben davon von Mai bis Juli. Verstreut
       über die Insel: Moyogalpa, Charco Verde, Santa Cruz, Mérida, San Ramón. Such auf
@@ -97,6 +103,7 @@ butterflies:
   - id: danaus-eresimus
     group: offenland
     status: 8 Funde
+    abundance: gelegentlich
     text: >-
       8 Funde von 7 Beobachtern, 2003–2025 – alle zwischen Mai und August, also in der
       Regenzeit. Je zwei in Charco Verde und bei El Madroñal. Such an blühenden
@@ -104,6 +111,7 @@ butterflies:
   - id: dryadula-phaetusa
     group: offenland
     status: 8 Funde
+    abundance: gelegentlich
     text: >-
       8 Funde von 6 Beobachtern, 2005–2022: vier bei Santa Cruz/El Madroñal, zwei in
       Charco Verde, je einer bei Ojo de Agua und südlich von Altagracia. Achte auf
@@ -111,6 +119,7 @@ butterflies:
   - id: dione-vanillae
     group: offenland
     status: 7 Funde
+    abundance: gelegentlich
     text: >-
       7 Funde von 5 Beobachtern, 2007–2026; fünf davon im Juli und August. Drei bei
       Santa Cruz/El Madroñal, je einer bei Balgüe und an der Isthmus-Nordseite. Such in
@@ -118,6 +127,7 @@ butterflies:
   - id: chlosyne-lacinia
     group: offenland
     status: 6 Funde
+    abundance: gelegentlich
     text: >-
       6 Funde von 4 Beobachtern, 2019–2025: drei bei El Madroñal (Juli und August 2019),
       je einer östlich von Balgüe, südlich von Mérida und an der Straße zwischen Santa
@@ -125,6 +135,7 @@ butterflies:
   - id: hamadryas-guatemalena
     group: garten-waldrand
     status: 6 Funde
+    abundance: gelegentlich
     text: >-
       6 Funde von 6 Beobachtern, 2012–2025, in sechs verschiedenen Monaten: je zwei in
       Charco Verde und bei Santa Cruz/El Madroñal, je einer bei Mérida und bei Ojo de
@@ -132,6 +143,7 @@ butterflies:
   - id: colobura-dirce
     group: wald
     status: 5 Funde
+    abundance: gelegentlich
     text: >-
       5 Funde von 5 Beobachtern, 2018–2026 – vier im Februar, einer im November. Zwei
       bei Balgüe, je einer bei Santa Cruz, bei Altagracia und am Volcán Concepción. Such
@@ -139,6 +151,7 @@ butterflies:
   - id: callicore-pitheas
     group: wald
     status: 4 Funde
+    abundance: selten
     text: >-
       4 Funde von 4 Beobachtern, 2019–2026: zwei an der Isthmus-Nordseite (bei Ojo de
       Agua und nordöstlich von Tilgüe), einer bei Finca Mystica südlich von Mérida,
@@ -147,6 +160,7 @@ butterflies:
   - id: dryas-iulia
     group: garten-waldrand
     status: 4 Funde
+    abundance: gelegentlich
     text: >-
       4 Funde von 4 Beobachtern, 2019–2025: zwei in Charco Verde (zuletzt am 19.11.2025
       am „Piscacho Trail“), je einer bei El Madroñal und am Maderas-Hang südlich von
@@ -155,6 +169,7 @@ butterflies:
   - id: eurytides-epidaus
     group: garten-waldrand
     status: 4 Funde
+    abundance: selten
     text: >-
       4 Funde von 4 Beobachtern, alle von April bis Juni: Moyogalpa (6.5.2025), Playa
       Venecia bei Charco Verde (27.6.2016), Volcán Maderas (23.6.2012) und einer ohne
@@ -163,6 +178,7 @@ butterflies:
   - id: heliconius-charithonia
     group: garten-waldrand
     status: 3 Funde
+    abundance: gelegentlich
     text: >-
       3 Funde von 3 Beobachtern: zwei in Charco Verde (28.7.2007 und 7.1.2026), einer
       bei El Madroñal (28.4.2019). Such im Halbschatten am Waldrand, wo Passionsblumen
@@ -170,6 +186,7 @@ butterflies:
   - id: urania-fulgens
     group: offenland
     status: 2 Funde
+    abundance: selten
     chips: [Nachtfalter, tagaktiv]
     text: >-
       Nur 2 Funde: am 1.7.2016 an der Isthmus-Nordseite bei Playa Santo Domingo und am
@@ -179,6 +196,7 @@ butterflies:
   - id: ascalapha-odorata
     group: garten-waldrand
     status: 3 Funde
+    abundance: selten
     chips: [Nachtfalter]
     text: >-
       3 Funde von 3 Beobachtern: Finca Mystica bei Mérida (15.2.2026), zwischen Santa

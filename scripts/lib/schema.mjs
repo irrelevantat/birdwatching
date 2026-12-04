@@ -122,6 +122,8 @@ export function guideSchema(kind) {
             group: { type: 'any' },
             local: str,
             status: str,
+            // sehr häufig, häufig, gelegentlich oder selten (prüft content.mjs)
+            abundance: str,
             chips: strList,
             text: str,
             months: { type: 'any' },

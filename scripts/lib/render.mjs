@@ -14,7 +14,7 @@
 import { IUCN } from './schema.mjs';
 import { esc, inline, fill, link, numberWord, plural, MONTH_LETTERS, queryValue } from './text.mjs';
 import { placeholderPlate } from './kinds.mjs';
-import { COLORS, MONTH_SHORT } from './finder.mjs';
+import { COLORS, ABUNDANCES, MONTH_SHORT } from './finder.mjs';
 
 const MONTH_NAMES = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
 
@@ -216,6 +216,15 @@ const seenLabel = (kind) => `${kind.one} gesehen?`;
 // ---------------------------------------------------------------------------
 // Hauptseite einer Region: „… gesehen?“ und alle Arten
 
+/**
+ * Häufigkeit der Art in der Region als Kärtchen (Steckbrief, `tag` = li) oder als Angabe in
+ * der Artenliste (`tag` = span). Die Balken davor zeichnet style.css je Stufe.
+ */
+function abundanceHtml(entry, tag) {
+  const a = entry.abundance && ABUNDANCES.find((x) => x.id === entry.abundance);
+  return a ? `<${tag} class="abund a-${a.id}" title="${esc(`Häufigkeit hier: ${a.hint}`)}"><span class="vh">Häufigkeit: </span>${esc(a.label)}</${tag}>` : '';
+}
+
 /** Daten für „… gesehen?“ als Attribute der Artkarte. */
 function finderData(entry, region) {
   const sp = entry.species;
@@ -225,6 +234,7 @@ function finderData(entry, region) {
   if (sp.colorIds?.length) attrs.push(`data-colors="${sp.colorIds.join(' ')}"`);
   if (entry.groups?.length) attrs.push(`data-groups="${entry.groups.map(esc).join(' ')}"`);
   if (region.sites.length) attrs.push(`data-sites="${(entry.siteIdx || []).join(' ')}"`);
+  if (entry.abundance) attrs.push(`data-abundance="${entry.abundance}"`);
   return attrs.length ? ' ' + attrs.join(' ') : '';
 }
 
@@ -256,7 +266,7 @@ function speciesCard(entry, region, ctx, base) {
   // für die Suche bewusst weiter gefasst sein, z. B. wenn Doppelgänger mitzählen
   const ownSize = sp.size && NUMERIC_SIZE.test(sp.size);
   const size = ownSize ? sp.sizeLabel : sp.len ? kind.size.chip(sp.len) : sp.sizeLabel;
-  const sub = [entry.local ? `<span class="local">${esc(entry.local)}</span>` : '', size ? `<span>${esc(size)}</span>` : ''].filter(Boolean).join('');
+  const sub = [entry.local ? `<span class="local">${esc(entry.local)}</span>` : '', size ? `<span>${esc(size)}</span>` : '', abundanceHtml(entry, 'span')].filter(Boolean).join('');
   const iucn = sp.iucn && IUCN[sp.iucn];
   const flag = iucn && iucn.warn ? `<span class="flag">${esc(iucn.label)}</span>` : '';
   return `<article class="bird" id="${esc(sp.id)}"${finderData(entry, region)}>
@@ -282,12 +292,17 @@ function finderPanel(region, habitats) {
     )
     .join('');
   const months = MONTH_NAMES.map((name, i) => btn(`data-m="${i + 1}"`, MONTH_SHORT[i], ` aria-label="${name}"`)).join('');
+  // Häufigkeit nur anbieten, wenn die Region sie für mindestens eine Art angibt
+  const abundances = region.entries.some((e) => e.abundance)
+    ? ABUNDANCES.map((a) => btn(`data-h="${a.id}"`, esc(a.label[0].toUpperCase() + a.label.slice(1)), ` title="${esc(a.hint)}"`)).join('')
+    : '';
   const rows = [
     row('Farben <small>mehrere möglich</small>', 'o-colors', colors),
     row(esc(kind.size.legend), `o-sizes o-sizes-${kind.size.classes.length}`, sizes),
     habitatBtns ? row('Lebensraum', 'o-habitats', habitatBtns) : '',
     sites ? row('Ort', 'o-sites', sites) : '',
     row('Monat', 'o-months', months),
+    abundances ? row('Häufigkeit <small>wie oft gesehen?</small>', 'o-abundances', abundances) : '',
   ].filter(Boolean);
   return `<section class="finder" id="finder" aria-labelledby="finder-h" hidden>
 <div class="finder-head">
@@ -373,6 +388,7 @@ function chipsHtml(entry, sp, region) {
   if (sp.len && sp.size && !NUMERIC_SIZE.test(sp.size)) chips.push(`<li>${esc(region.kind.size.chip(sp.len))}</li>`);
   if (sp.sizeLabel) chips.push(`<li>${esc(sp.sizeLabel)}</li>`);
   if (entry.status) chips.push(`<li>${esc(entry.status)}</li>`);
+  if (entry.abundance) chips.push(abundanceHtml(entry, 'li'));
   const iucn = sp.iucn && IUCN[sp.iucn];
   if (iucn && iucn.show) chips.push(`<li${iucn.warn ? ' class="warn"' : ''}>${esc(iucn.label)}</li>`);
   for (const c of entry.chips || []) chips.push(`<li>${esc(c)}</li>`);

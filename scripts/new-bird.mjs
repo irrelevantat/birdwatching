@@ -84,21 +84,21 @@ if (fs.existsSync(dir)) {
 
 if (regionFile) {
   const original = fs.readFileSync(regionFile, 'utf8');
-  const entryLines = [`  - id: ${id}`, ...(args.group ? [`    group: ${args.group}`] : []), '    local:', '    status: ganzjährig', '    text: >-', '      Wo und wann man die Art in dieser Region findet.'];
+  const entryLines = [`  - id: ${id}`, ...(args.group ? [`    group: ${args.group}`] : []), '    local:', '    status: ganzjährig', '    abundance:', '    text: >-', '      Wo und wann man die Art in dieser Region findet.'];
   // Hinweis: Der Build meldet den Vorlagentext, bis er ersetzt ist.
   const result = insertSpecies(original, kind.key, id, entryLines);
   if (result.status === 'exists') {
     console.log(`• „${id}“ steht schon in ${rel(regionFile)}.`);
   } else if (result.status === 'ok') {
     fs.writeFileSync(regionFile, result.text);
-    console.log(`✔ In ${rel(regionFile)} unter „${kind.key}“ eingetragen (local, status und text bitte anpassen).`);
+    console.log(`✔ In ${rel(regionFile)} unter „${kind.key}“ eingetragen (local, status, abundance und text bitte anpassen).`);
   } else {
     console.log(`⚠ ${rel(regionFile)} konnte nicht automatisch ergänzt werden${result.reason ? ` (${result.reason})` : ''}. Bitte unter „${kind.key}:“ einfügen:\n\n${entryLines.join('\n')}\n`);
   }
 }
 
 if (existed) {
-  console.log(`\nNächster Schritt: In content/regions/${args.region}/${kind.guideFile} local, status und text für „${id}“ anpassen. Vorschau: npm run dev`);
+  console.log(`\nNächster Schritt: In content/regions/${args.region}/${kind.guideFile} local, status, abundance und text für „${id}“ anpassen. Vorschau: npm run dev`);
 } else {
   console.log(`
 Nächste Schritte:
