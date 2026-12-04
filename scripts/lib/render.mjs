@@ -124,6 +124,8 @@ function header(site, ctx, { base, kind, region = null, toRegion = '', nav = [],
 <a href="${esc(home)}" class="brand-home">${kind && kindText(site, kind, 'title') !== site.title ? `<span class="bt-long">${esc(kindText(site, kind, 'title'))}</span><span class="bt-short">${esc(site.title)}</span>` : esc(site.title)}</a>
 ${switcher ? switcher + '\n' : ''}</div></div>`;
   if (!region) return `<a class="skip" href="#inhalt">Zum Inhalt</a>\n<header class="head">\n${top}\n</header>`;
+  // Gibt es für die Tiergruppe weitere Regionen, führt ein sichtbarer Link zur Übersicht
+  const multi = ((ctx.nav || []).find((n) => n.kind === kind)?.regions.size || 0) > 1;
   const items = nav
     .map((n) => {
       const attrs = [`href="${toRegion}${n.href}"`, `class="nav-${n.key}${n.key === current ? ' on' : ''}"`];
@@ -136,7 +138,7 @@ ${switcher ? switcher + '\n' : ''}</div></div>`;
 <header class="head">
 ${top}
 <div class="bar"><div class="wrap bar-in">
-<a href="${toRegion || './'}" class="brand-region">${esc(region.name)}</a>
+<div class="region-id${multi ? ' multi' : ''}"><a href="${toRegion || './'}" class="brand-region">${esc(region.name)}</a>${multi ? `<a href="${esc(home)}#regionen" class="region-switch"><span>Region </span>wechseln</a>` : ''}</div>
 <nav class="regnav" aria-label="${esc(`${region.name}: ${kindText(site, kind, 'label')}`)}">${items}</nav>
 </div></div>
 </header>`;

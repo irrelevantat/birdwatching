@@ -468,6 +468,9 @@ for (const region of result.regions || []) {
       assert.equal(target(rel, brand).file, `${P}index.html`, rel);
       const brandHome = /<a href="([^"]*)" class="brand-home">/.exec(html)?.[1];
       assert.equal(target(rel, brandHome).file, `${kind.path}index.html`, rel);
+      // Wo ein Link zum Wechseln der Region steht, führt er zur Liste der Regionen
+      const change = /<a href="([^"]*)" class="region-switch">/.exec(html)?.[1];
+      if (change) assert.deepEqual(target(rel, change), { file: `${kind.path}index.html`, hash: 'regionen' }, rel);
     }
     // Die Übersicht der Tiergruppe verlinkt die Region
     const index = `${kind.path}index.html`;
