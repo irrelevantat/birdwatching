@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Mangrovewaldsänger
+english: Mangrove Warbler
+scientific: Setophaga petechia
+length: 12-13
+colors: [gelb, rotbraun]
+marks:
+  - Kopf des Männchens kastanienbraun
+  - Gelbe Unterseite mit rotbraunen Strichen auf der Brust
+  - Olivgelbe Oberseite
+  - Gelbe Felder im Schwanz
+behavior: >-
+  Standvogel, der nur in Mangroven lebt und dort das ganze Jahr singt. Sucht in den
+  Mangrovenbäumen nach Insekten und verrät sich durch ein hartes „tschip“. Wird oft als
+  Unterart des Goldwaldsängers geführt.
+lookalikes: >-
+  Der Goldwaldsänger, ein häufiger Wintergast, hat einen gelben Kopf und lebt auch in
+  Gärten und Hecken. Weibchen beider Arten sind kaum zu unterscheiden.
+photo:
+  url: https://www.inaturalist.org/photos/269068424
+  source: iNaturalist
+  caption: Mangrovewaldsänger-Männchen bei La Paz, Mexiko
+  author: MarvalPhotography19
+  license: CC BY 4.0

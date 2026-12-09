@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Drosselkuckuck
+english: Lesser Ground-Cuckoo
+scientific: Morococcyx erythropygus
+length: 25-28
+colors: [braun, rotbraun, gelb]
+marks:
+  - Nackte Haut ums Auge gelb und blau, darunter ein schwarzer Strich
+  - Gebogener gelblicher Schnabel
+  - Unterseite und Bürzel zimtrot
+  - Langer, gestufter Schwanz mit dunklen und hellen Spitzen
+behavior: >-
+  Läuft heimlich über den Boden von Trockenwald, Dornbusch und verbuschten Weiden und ist
+  viel öfter zu hören als zu sehen: Er ruft eine Reihe lauter Pfiffe, die schneller und
+  leiser werden. Singt am meisten zu Beginn der Regenzeit.
+lookalikes: >-
+  Der Eichhornkuckuck (Squirrel Cuckoo) ist viel größer, ganz rotbraun und lebt in den
+  Baumkronen. Der Streifenkuckuck (Striped Cuckoo) ist gestreift und trägt eine Haube.
+photo:
+  url: https://www.inaturalist.org/photos/169435575
+  source: iNaturalist
+  caption: Drosselkuckuck in Guanacaste, Costa Rica
+  author: avocat
+  license: CC BY 4.0

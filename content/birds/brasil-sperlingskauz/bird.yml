@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Brasil-Sperlingskauz
+english: Ferruginous Pygmy-Owl
+scientific: Glaucidium brasilianum
+length: 15-17
+colors: [braun, rotbraun, weiß]
+marks:
+  - Runder Kopf ohne Federohren, gelbe Augen
+  - Scheitel fein hell gestrichelt
+  - Zwei schwarze „Augenflecken“ im Nacken
+  - Langer, rostbraun und dunkel gebänderter Schwanz
+behavior: >-
+  Winzige Eule, die auch am Tag jagt und ruft: lange Reihen gleichmäßiger, heller Pfiffe,
+  oft von einer Baumspitze. Wippt und zuckt mit dem Schwanz. Kleinvögel entdecken sie oft
+  zuerst und hassen lautstark auf sie. Es gibt graubraune und rotbraune Tiere.
+lookalikes: >-
+  Die Mangrovekreischeule ist größer, grau und hat Federohren; sie ist nur nachts
+  unterwegs.
+photo:
+  url: https://www.inaturalist.org/photos/256364645
+  source: iNaturalist
+  caption: Brasil-Sperlingskauz in Yucatán, Mexiko
+  author: Corey Farwell
+  license: CC BY 4.0

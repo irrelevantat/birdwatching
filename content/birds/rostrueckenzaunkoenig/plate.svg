@@ -1,0 +1,51 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Rostrückenzaunkönig" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#efe6d2"/>
+  <path d="M22 190 C90 182 150 186 236 176" stroke="#7a5a3c" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="36" cy="164" rx="11" ry="4.5" transform="rotate(-25 36 164)" fill="#6f9a4a"/>
+  <ellipse cx="226" cy="152" rx="11" ry="4.5" transform="rotate(-30 226 152)" fill="#6f9a4a"/>
+  <path d="M90 106 Q76 106 61 114 Q76 113 90 114 Z" fill="#3a342e" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M154 140 V184 M172 140 V184 M149 184 h9 M167 184 h9" stroke="#8a7a6a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M184 134 L222 97 L231 99 L237 107 L233 116 L196 149 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="158" cy="138" rx="52" ry="33" transform="rotate(8 158 138)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="121" rx="27" ry="24" transform="rotate(8 128 121)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="108" cy="110" r="23" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M184 134 L222 97 L231 99 L237 107 L233 116 L196 149 Z" fill="#6d5a4a"/>
+  <ellipse cx="158" cy="138" rx="52" ry="33" transform="rotate(8 158 138)" fill="#b0582a"/>
+  <ellipse cx="128" cy="121" rx="27" ry="24" transform="rotate(8 128 121)" fill="#b0582a"/>
+  <circle cx="108" cy="110" r="23" fill="#b0582a"/>
+  <clipPath id="c1"><path d="M184 134 L222 97 L231 99 L237 107 L233 116 L196 149 Z"/><ellipse cx="158" cy="138" rx="52" ry="33" transform="rotate(8 158 138)"/><ellipse cx="128" cy="121" rx="27" ry="24" transform="rotate(8 128 121)"/><circle cx="108" cy="110" r="23"/></clipPath>
+  <g clip-path="url(#c1)"><path d="M184.0 141.0 L199.0 155.0" stroke="#1f1c1a" stroke-width="3.2" fill="none"/><path d="M190.6 134.8 L205.6 148.8" stroke="#efe9dc" stroke-width="3.2" fill="none"/><path d="M197.2 128.6 L212.2 142.6" stroke="#1f1c1a" stroke-width="3.2" fill="none"/><path d="M203.8 122.4 L218.8 136.4" stroke="#efe9dc" stroke-width="3.2" fill="none"/><path d="M210.4 116.2 L225.4 130.2" stroke="#1f1c1a" stroke-width="3.2" fill="none"/><path d="M217.0 110.0 L232.0 124.0" stroke="#efe9dc" stroke-width="3.2" fill="none"/><path d="M223.6 103.8 L238.6 117.8" stroke="#1f1c1a" stroke-width="3.2" fill="none"/><path d="M230.2 97.6 L245.2 111.6" stroke="#efe9dc" stroke-width="3.2" fill="none"/><ellipse cx="146" cy="162" rx="58" ry="22" transform="rotate(8 146 162)" fill="#f7f5ee"/><ellipse cx="104" cy="130" rx="22" ry="14" fill="#f7f5ee"/><ellipse cx="170" cy="136" rx="34" ry="12" transform="rotate(10 170 136)" fill="#8f4a24"/><path d="M160 128.0 L158 142.0" stroke="#1f1c1a" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M166 129.2 L164 143.2" stroke="#e9dcc4" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M172 130.4 L170 144.4" stroke="#1f1c1a" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M178 131.6 L176 145.6" stroke="#e9dcc4" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M184 132.8 L182 146.8" stroke="#1f1c1a" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M190 134.0 L188 148.0" stroke="#e9dcc4" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M196 135.2 L194 149.2" stroke="#1f1c1a" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M202 136.4 L200 150.4" stroke="#e9dcc4" stroke-width="1.8" stroke-linecap="round" fill="none"/><ellipse cx="114" cy="92" rx="28" ry="12" transform="rotate(8 114 92)" fill="#1f1c1a"/><path d="M86 105 Q106 97 136 102" stroke="#f7f5ee" stroke-width="5.5" fill="none" stroke-linecap="round"/><path d="M84 113 Q108 109 134 112" stroke="#1f1c1a" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+  <circle cx="100" cy="109" r="2.8" fill="#2a1a12"/><circle cx="99.2" cy="108.1" r="0.9" fill="#fff"/>
+  <g class="mk">
+    <line x1="50" y1="60" x2="112" y2="92" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="50" y1="60" x2="112" y2="92" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="112" cy="92" r="3.6" fill="#ffffff"/>
+    <circle cx="112" cy="92" r="2.2" fill="#1d2823"/>
+    <circle cx="50" cy="60" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="50" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="150" y1="46" x2="146" y2="112" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="150" y1="46" x2="146" y2="112" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="146" cy="112" r="3.6" fill="#ffffff"/>
+    <circle cx="146" cy="112" r="2.2" fill="#1d2823"/>
+    <circle cx="150" cy="46" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="150" y="50" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="100" y1="222" x2="128" y2="160" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="100" y1="222" x2="128" y2="160" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="128" cy="160" r="3.6" fill="#ffffff"/>
+    <circle cx="128" cy="160" r="2.2" fill="#1d2823"/>
+    <circle cx="100" cy="222" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="100" y="226" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="282" y1="92" x2="222" y2="112" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="282" y1="92" x2="222" y2="112" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="222" cy="112" r="3.6" fill="#ffffff"/>
+    <circle cx="222" cy="112" r="2.2" fill="#1d2823"/>
+    <circle cx="282" cy="92" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="282" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

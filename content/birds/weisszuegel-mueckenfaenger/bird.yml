@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Weißzügel-Mückenfänger
+english: White-lored Gnatcatcher
+scientific: Polioptila albiloris
+length: 10-11
+colors: [grau, weiß, schwarz]
+marks:
+  - Männchen in der Brutzeit mit schwarzer Kappe bis unter das Auge, sonst weißer Zügel
+  - Oberseite blaugrau
+  - Unterseite weiß
+  - Langer schwarzer Schwanz mit weißen Außenfedern, oft gestelzt
+behavior: >-
+  Winziger, rastloser Vogel, der in Akazien, Dornbusch und lichtem Trockenwald nach
+  Insekten sucht und dabei ständig mit dem Schwanz zuckt. Verrät sich durch nasale,
+  quengelnde Rufe. Lebt meist paarweise.
+lookalikes: >-
+  Der Blaumückenfänger (Blue-gray Gnatcatcher) kommt als Wintergast und hat einen
+  weißen Augenring und keine schwarze Kappe. Weibchen und Männchen im Schlichtkleid
+  unterscheidet der weiße Zügel.
+photo:
+  url: https://www.inaturalist.org/photos/588182333
+  source: iNaturalist
+  caption: Weißzügel-Mückenfänger-Männchen bei Mateare, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

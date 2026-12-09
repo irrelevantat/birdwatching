@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Rosalöffler
+english: Roseate Spoonbill
+scientific: Platalea ajaja
+length: 68-86
+colors: [rot, weiß]
+marks:
+  - Langer, vorne löffelartig verbreiterter Schnabel
+  - Nackter, grünlich grauer Kopf
+  - Gefieder rosa, Hals und Brust weiß
+  - Karminrote Schultern und Unterschwanzdecken
+behavior: >-
+  Watet in Gruppen durchs Flachwasser von Lagunen und Mangrovenrändern und schwenkt dabei
+  den halb geöffneten Schnabel seitlich hin und her, bis er Garnelen und kleine Fische
+  ertastet. Fliegt mit gestrecktem Hals. Jungvögel sind fast weiß mit befiedertem Kopf.
+lookalikes: >-
+  Von weitem können rosa Löffler an Flamingos erinnern, die es hier aber nicht gibt. Der
+  Schneesichler ist weiß und hat einen gebogenen roten Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/490913957
+  source: iNaturalist
+  caption: Rosalöffler bei San Carlos, Nicaragua
+  author: Edmilson Fernando Jarquin Lopez
+  license: CC BY 4.0

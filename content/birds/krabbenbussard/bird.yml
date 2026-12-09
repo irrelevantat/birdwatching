@@ -1,0 +1,27 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Krabbenbussard
+english: Common Black Hawk
+scientific: Buteogallus anthracinus
+length: 43-53
+colors: [schwarz, gelb, weiß]
+marks:
+  - Ganz schieferschwarz
+  - Gelbe Wachshaut und Zügel, gelbe Beine
+  - Breites weißes Band in der Mitte des kurzen Schwanzes
+  - Sehr breite Flügel mit kleinem hellem Fleck an der Basis der Handschwingen
+behavior: >-
+  Sitzt in Mangroven und Bäumen am Wasser und stößt von dort auf Krabben, Fische und
+  Frösche herab, läuft auch am Boden umher. Kreist mit breiten, brettartigen Flügeln und
+  ruft eine Reihe heller, ansteigender Pfiffe. Jungvögel sind braun und kräftig
+  gestreift.
+lookalikes: >-
+  Der Rabengeier hat einen nackten grauen Kopf, weiße Flügelspitzen und keinen
+  gebänderten Schwanz. Der Mohrenbussard (Zone-tailed Hawk) fliegt wie ein Truthahngeier
+  mit V-förmig gehaltenen Flügeln und hat mehrere schmale Schwanzbinden.
+photo:
+  url: https://www.inaturalist.org/photos/570837118
+  source: iNaturalist
+  caption: Krabbenbussard im Flug bei Tola, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

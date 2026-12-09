@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Trauerstärling
+english: Melodious Blackbird
+scientific: Dives dives
+length: 25-28
+colors: [schwarz]
+marks:
+  - Ganz schwarz mit schwachem blauem Glanz
+  - Dunkles Auge
+  - Schlanker, spitzer schwarzer Schnabel
+  - Gerader Schwanz, nicht gekielt
+behavior: >-
+  Paare laufen über Rasen und Wege von Gärten, Parks und Weiden und singen laut und
+  melodiös mit klaren, vollen Pfiffen. Hat sich in den letzten Jahrzehnten von Mexiko
+  aus nach Süden ausgebreitet und ist heute in den Städten der Pazifikseite häufig.
+lookalikes: >-
+  Das Männchen der Dohlengrackel ist größer, hat ein gelbes Auge und einen langen,
+  gekielten Schwanz. Der Bronzekuhstärling (Bronzed Cowbird) ist kleiner, hat rote Augen
+  und eine Nackenkrause.
+photo:
+  url: https://www.inaturalist.org/photos/620672930
+  source: iNaturalist
+  caption: Trauerstärling in Nicaragua
+  author: Rancho Los Ángeles
+  license: CC0

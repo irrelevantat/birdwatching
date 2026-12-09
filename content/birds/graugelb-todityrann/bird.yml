@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Graugelb-Todityrann
+english: Common Tody-Flycatcher
+scientific: Todirostrum cinereum
+length: 9-10
+colors: [gelb, grau, schwarz]
+marks:
+  - Langer, flacher und breiter Schnabel
+  - Stirn und Wangen schwarz, Hinterkopf und Rücken grau
+  - Helles, gelbliches Auge
+  - Unterseite ganz gelb, schwarzer Schwanz mit weißen Spitzen
+behavior: >-
+  Hüpft seitwärts auf Zweigen entlang und wedelt dabei mit dem gestelzten Schwanz hin
+  und her. Schnappt Insekten von der Blattunterseite. Baut ein hängendes Beutelnest, oft
+  an Leitungen und Zweigen über Wegen. Ruft trockene, schnelle Triller.
+lookalikes: >-
+  Waldsänger haben kurze, spitze Schnäbel und kein so helles Auge. Der
+  Rotscheitel-Maskentyrann ist viel größer und hat einen weißen Überaugenstreif.
+photo:
+  url: https://www.inaturalist.org/photos/350200525
+  source: iNaturalist
+  caption: Graugelb-Todityrann in Nicaragua
+  author: Edmilson Fernando Jarquin Lopez
+  license: CC BY 4.0

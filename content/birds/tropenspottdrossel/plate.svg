@@ -1,0 +1,50 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Tropenspottdrossel" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#e7ecef"/>
+  <path d="M0 184 Q160 170 320 184" stroke="#4a4a4a" stroke-width="2" fill="none"/>
+  <path d="M0 190 Q160 176 320 190" stroke="#4a4a4a" stroke-width="1.4" fill="none"/>
+  <path d="M95 100 Q80 101 68 106 Q80 108 95 108 Z" fill="#2a2a2a" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M152 152 V178 M168 154 V178 M147 178 h9 M163 178 h9" stroke="#333" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M190 136 L268 150 L266 162 L186 152 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="158" cy="132" rx="52" ry="28" transform="rotate(12 158 132)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="130" cy="112" rx="25" ry="22" transform="rotate(12 130 112)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="112" cy="102" r="21" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M190 136 L268 150 L266 162 L186 152 Z" fill="#3a3c3e"/>
+  <ellipse cx="158" cy="132" rx="52" ry="28" transform="rotate(12 158 132)" fill="#9a9e9e"/>
+  <ellipse cx="130" cy="112" rx="25" ry="22" transform="rotate(12 130 112)" fill="#9a9e9e"/>
+  <circle cx="112" cy="102" r="21" fill="#9a9e9e"/>
+  <clipPath id="c1"><path d="M190 136 L268 150 L266 162 L186 152 Z"/><ellipse cx="158" cy="132" rx="52" ry="28" transform="rotate(12 158 132)"/><ellipse cx="130" cy="112" rx="25" ry="22" transform="rotate(12 130 112)"/><circle cx="112" cy="102" r="21"/></clipPath>
+  <g clip-path="url(#c1)"><path d="M244 145 L268 150 L266 162 L242 157 Z" fill="#f2f1ea"/><ellipse cx="150" cy="150" rx="56" ry="18" transform="rotate(12 150 150)" fill="#f2f1ea"/><ellipse cx="108" cy="122" rx="20" ry="12" fill="#f2f1ea"/><ellipse cx="170" cy="128" rx="38" ry="14" transform="rotate(12 170 128)" fill="#3a3c3e"/><path d="M146 118 Q150 128 150 140 M160 120 Q164 130 164 142" stroke="#f2f1ea" stroke-width="2.6" fill="none"/><path d="M92 98 Q108 90 128 96" stroke="#d8dbd8" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M90 105 L126 104" stroke="#2e3032" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+  <circle cx="104" cy="101" r="2.6" fill="#e0b030"/><circle cx="104" cy="101" r="1.2" fill="#111417"/><circle cx="103.2" cy="100.2" r="0.9" fill="#fff"/>
+  <g class="mk">
+    <line x1="52" y1="64" x2="106" y2="104" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="52" y1="64" x2="106" y2="104" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="106" cy="104" r="3.6" fill="#ffffff"/>
+    <circle cx="106" cy="104" r="2.2" fill="#1d2823"/>
+    <circle cx="52" cy="64" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="52" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="100" y1="214" x2="132" y2="152" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="100" y1="214" x2="132" y2="152" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="132" cy="152" r="3.6" fill="#ffffff"/>
+    <circle cx="132" cy="152" r="2.2" fill="#1d2823"/>
+    <circle cx="100" cy="214" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="100" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="170" y1="56" x2="156" y2="126" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="170" y1="56" x2="156" y2="126" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="156" cy="126" r="3.6" fill="#ffffff"/>
+    <circle cx="156" cy="126" r="2.2" fill="#1d2823"/>
+    <circle cx="170" cy="56" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="170" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="290" y1="122" x2="258" y2="154" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="290" y1="122" x2="258" y2="154" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="258" cy="154" r="3.6" fill="#ffffff"/>
+    <circle cx="258" cy="154" r="2.2" fill="#1d2823"/>
+    <circle cx="290" cy="122" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="290" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

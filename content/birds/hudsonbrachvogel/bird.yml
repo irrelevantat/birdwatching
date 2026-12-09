@@ -1,0 +1,27 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Hudsonbrachvogel
+english: Hudsonian Whimbrel
+scientific: Numenius hudsonicus
+length: 40-46
+colors: [braun, grau]
+marks:
+  - Langer, nach unten gebogener Schnabel
+  - Dunkle Scheitelseiten mit hellem Mittelstreif, dunkler Augenstreif
+  - Oberseite graubraun, fein hell gefleckt
+  - Blaugraue Beine
+behavior: >-
+  Steht einzeln oder in kleinen Gruppen an Stränden, auf Felsen, Schlickflächen und am
+  Rand der Mangroven und zieht Krabben aus ihren Löchern. Ruft im Auffliegen ein helles,
+  schnelles Trillern aus etwa sieben gleichen Tönen. Im Flug wirkt er ganz
+  braun, ohne weißen Rückenkeil. Früher als Unterart des Regenbrachvogels geführt.
+lookalikes: >-
+  Der Schlammtreter hat einen geraden Schnabel und im Flug ein breites weißes
+  Flügelband. Der seltene Amerikanische Brachvogel (Long-billed Curlew) ist größer,
+  zimtfarben, ohne Kopfstreifen und hat einen noch viel längeren Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/487685400
+  source: iNaturalist
+  caption: Hudsonbrachvogel bei Tola, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0
