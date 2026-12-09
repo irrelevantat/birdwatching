@@ -1,42 +1,49 @@
 <svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Großer Hammerhai" xmlns="http://www.w3.org/2000/svg">
   <rect width="320" height="240" fill="#dfeaee"/>
-  <path d="M104 116 C116 92 128 64 146 42 C148 40 151 41 150 45 C142 66 142 94 154 112 L158 116 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M204 118 C208 110 213 104 218 101 C218 108 220 114 226 119 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M84 148 C94 160 102 176 108 190 C110 193 113 191 113 187 C110 174 108 162 112 150 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M152 150 C158 158 164 166 172 172 C171 165 171 157 175 149 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M208 142 C213 148 218 153 223 156 C223 150 224 144 228 139 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M234 124 C256 116 280 104 302 90 C300 96 290 110 276 121 C273 125 270 128 266 130 C264 140 261 150 256 160 C252 156 248 148 246 140 L234 137 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M44 122 C70 116 96 114 112 114 C150 114 190 116 220 120 C228 122 234 123 238 124 L238 136 C200 144 150 152 110 152 C80 152 60 150 44 146 Z" fill="#7f8b8f"/>
-  <path d="M46 139 C80 142 140 144 200 137 L238 131 L238 136 C200 144 150 152 110 152 C80 152 60 150 44 146 Z" fill="#eef0ec"/>
-  <path d="M44 122 C70 116 96 114 112 114 C150 114 190 116 220 120 C228 122 234 123 238 124 L238 136 C200 144 150 152 110 152 C80 152 60 150 44 146 Z" fill="none" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M70 128 v12 M75 127 v13 M80 127 v13 M85 127 v13 M90 128 v12" stroke="#1d2823" stroke-width="1" stroke-linecap="round" opacity=".55"/>
-  <path d="M36 96 C30 98 27 104 27 110 L27 130 C27 132 30 134 32 135 C30 136 27 138 27 140 L27 160 C27 166 30 172 36 174 C42 176 47 172 48 166 L50 148 L50 122 L48 104 C47 98 42 94 36 96 Z" fill="#7f8b8f" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <circle cx="35" cy="101" r="3.4" fill="#ffffff" stroke="#1d2823" stroke-width="1"/>
-  <circle cx="35" cy="101" r="1.8" fill="#1d2823"/>
-  <circle cx="35" cy="169" r="3.4" fill="#ffffff" stroke="#1d2823" stroke-width="1"/>
-  <circle cx="35" cy="169" r="1.8" fill="#1d2823"/>
-  <g class="mk">
-    <line x1="40" y1="40" x2="28" y2="120" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
-    <line x1="40" y1="40" x2="28" y2="120" stroke="#1d2823" stroke-width="1.1"/>
-    <circle cx="28" cy="120" r="3.6" fill="#ffffff"/>
-    <circle cx="28" cy="120" r="2.2" fill="#1d2823"/>
-    <circle cx="40" cy="40" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
-    <text x="40" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <path d="M100 97 C112 76 124 50 142 26 C144 24 147 25 146 29 C138 50 138 78 150 94 L154 97 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M200 103 C204 96 208 90 213 87 C213 94 215 100 221 104 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M236 108 C258 100 282 88 302 74 C300 80 290 94 276 105 C273 109 270 112 266 114 C264 124 261 134 256 144 C252 140 248 132 246 124 L236 121 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M150 132 C156 140 162 148 170 154 C169 147 169 139 173 131 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M206 126 C211 132 216 137 221 140 C221 134 222 128 226 123 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M35 108 C35 105 39 103.5 48 103.5 C62 103 76 100 96 97 C120 95 140 95 160 96 C190 98 214 102 236 108 L240 109 L240 120 C214 126 180 132 140 134 C110 135 86 134 72 129 C64 125 58 119 50 115.5 C44 114 35 112 35 108 Z" fill="#7f8b8f"/>
+  <path d="M36 111 C42 112.5 48 114 54 115.5 C68 121 92 126 122 126.5 C160 127 200 121 240 115.5 L240 120 C214 126 180 132 140 134 C110 135 86 134 72 129 C64 125 58 119 50 115.5 C44 114 36 112.5 36 111 Z" fill="#eef0ec"/>
+  <path d="M240 120 C214 126 180 132 140 134 C110 135 86 134 72 129 C64 125 58 119 50 115.5 C44 114 35 112 35 108 C35 105 39 103.5 48 103.5 C62 103 76 100 96 97 C120 95 140 95 160 96 C190 98 214 102 236 108 L240 109" fill="none" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84 130 C94 142 102 157 108 171 C110 174 113 172 113 168 C110 155 108 143 112 132 Z" fill="#717d82" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M78 107 v14 M83 106 v15 M88 106 v15 M93 106 v15 M98 107 v13" stroke="#1d2823" stroke-width="1" stroke-linecap="round" opacity=".55"/>
+  <path d="M58 118 C61 120 64 121 68 121" fill="none" stroke="#1d2823" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="40.5" cy="107.6" r="2.8" fill="#ffffff" stroke="#1d2823" stroke-width="1"/>
+  <circle cx="40.5" cy="107.6" r="1.5" fill="#1d2823"/>
+  <g transform="translate(-6 -30) scale(1.15)">
+  <path d="M54 189.6 L50 186 C40 185.6 28 185.6 21 186.4 C17 187 16 191 18 194 C20 196 24 196 27 195 C34 196 42 199 46 204 C44 212 43 220 42 228 L66 228 C65 220 64 212 62 204 C66 199 74 196 81 195 C84 196 88 196 90 194 C92 191 91 187 87 186.4 C80 185.6 68 185.6 58 186 Z" fill="#7f8b8f" stroke="#1d2823" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M42 228 C46 225 50 230 54 227 C58 224 62 230 66 228" fill="none" stroke="#1d2823" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M30 187.6 L36 187.4 M72 187.4 L78 187.6" stroke="#1d2823" stroke-width=".9" stroke-linecap="round" opacity=".6"/>
+  <circle cx="20.5" cy="190.6" r="2.4" fill="#ffffff" stroke="#1d2823" stroke-width=".9"/>
+  <circle cx="20.5" cy="190.6" r="1.3" fill="#1d2823"/>
+  <circle cx="87.5" cy="190.6" r="2.4" fill="#ffffff" stroke="#1d2823" stroke-width=".9"/>
+  <circle cx="87.5" cy="190.6" r="1.3" fill="#1d2823"/>
   </g>
   <g class="mk">
-    <line x1="200" y1="40" x2="140" y2="64" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
-    <line x1="200" y1="40" x2="140" y2="64" stroke="#1d2823" stroke-width="1.1"/>
-    <circle cx="140" cy="64" r="3.6" fill="#ffffff"/>
-    <circle cx="140" cy="64" r="2.2" fill="#1d2823"/>
-    <circle cx="200" cy="40" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
-    <text x="200" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+    <line x1="56" y1="158" x2="56.1" y2="187.6" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="56" y1="158" x2="56.1" y2="187.6" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="56.1" cy="187.6" r="3.6" fill="#ffffff"/>
+    <circle cx="56.1" cy="187.6" r="2.2" fill="#1d2823"/>
+    <circle cx="56" cy="158" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="56" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
   </g>
   <g class="mk">
-    <line x1="150" y1="210" x2="150" y2="147" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
-    <line x1="150" y1="210" x2="150" y2="147" stroke="#1d2823" stroke-width="1.1"/>
-    <circle cx="150" cy="147" r="3.6" fill="#ffffff"/>
-    <circle cx="150" cy="147" r="2.2" fill="#1d2823"/>
-    <circle cx="150" cy="210" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
-    <text x="150" y="214" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+    <line x1="198" y1="40" x2="138" y2="52" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="198" y1="40" x2="138" y2="52" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="138" cy="52" r="3.6" fill="#ffffff"/>
+    <circle cx="138" cy="52" r="2.2" fill="#1d2823"/>
+    <circle cx="198" cy="40" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="198" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="128" y1="206" x2="128" y2="126.5" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="128" y1="206" x2="128" y2="126.5" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="128" cy="126.5" r="3.6" fill="#ffffff"/>
+    <circle cx="128" cy="126.5" r="2.2" fill="#1d2823"/>
+    <circle cx="128" cy="206" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="128" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
   </g>
 </svg>
