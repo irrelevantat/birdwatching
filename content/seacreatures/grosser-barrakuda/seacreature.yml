@@ -1,0 +1,38 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Großer Barrakuda
+english: Great Barracuda
+scientific: Sphyraena barracuda
+# Länge in cm (FishBase: häufig 1,4 m, höchstens 2 m; in Ufernähe oft kleiner)
+length: 60-200
+colors: [grau, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Langer, schlanker, silbriger Körper.
+  - Großes Maul mit vorstehendem Unterkiefer und spitzen Zähnen.
+  - Einzelne schwarze Flecken auf der hinteren unteren Körperhälfte.
+  - Zwei weit auseinanderstehende Rückenflossen.
+
+behavior: >-
+  Steht meist nahe der Oberfläche, oft fast reglos. Jungtiere leben in Mangroven und
+  geschützten Buchten, erwachsene vom Hafen bis aufs offene Meer. Tagsüber aktiv, allein
+  oder in kleinen Gruppen; jagt Fische und Tintenfische.
+lookalikes: >-
+  Kleinere Barrakudas der Karibik (*Sphyraena picudilla*, *S. guachancho*) haben keine
+  schwarzen Flecken an der Seite.
+caution: >-
+  Greift Menschen sehr selten an, dann meist mit einem einzigen schnellen Biss
+  (FishBase). Große Barrakudas können Ciguatera-Gift enthalten: nicht essen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/72347699
+  source: iNaturalist
+  caption: Großer Barrakuda, Flower Garden Banks, Golf von Mexiko
+  author: TheMongrelKoi
+  license: CC0
+
+sources:
+  - title: "FishBase: Sphyraena barracuda"
+    url: https://www.fishbase.se/summary/Sphyraena-barracuda.html

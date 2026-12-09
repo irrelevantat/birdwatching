@@ -1,0 +1,35 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Blaue Landkrabbe
+english: Blue Land Crab
+scientific: Cardisoma guanhumi
+# Länge in cm (Panzerbreite. SeaLifeBase: höchstens 15 cm)
+length: 8-15
+colors: [blau, grau]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Hoher, gewölbter, blaugrauer bis violetter Panzer.
+  - Eine Schere viel größer als die andere, vor allem bei Männchen.
+  - Augen auf kurzen Stielen.
+
+behavior: >-
+  Lebt an Land, oft in Mangroven und tief liegendem Gelände, in bis zu 1,5 m tiefen
+  Erdlöchern, die bis zum Grundwasser reichen; manchmal kilometerweit vom Meer entfernt.
+  Kommt nur zum Trinken und zur Fortpflanzung ans Meer.
+lookalikes: >-
+  Die Rote Klippenkrabbe lebt auf Felsen direkt am Wasser und hat einen flachen Panzer.
+caution: >-
+  Die große Schere kneift kräftig.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/22808480
+  source: iNaturalist
+  caption: Blaue Landkrabbe, Big Corn Island
+  author: John G. Phillips
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Cardisoma guanhumi"
+    url: https://www.sealifebase.se/summary/Cardisoma-guanhumi.html

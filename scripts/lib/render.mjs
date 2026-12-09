@@ -2,7 +2,7 @@
 // Eine Seite zeigt immer nur eine Tiergruppe; oben auf jeder Seite wechselt man sie.
 //
 // Eine Region besteht je Tiergruppe aus mehreren Seiten (<region> = z. B. „ometepe/“
-// für Vögel oder „schmetterlinge/ometepe/“ für Schmetterlinge):
+// für Vögel, „schmetterlinge/ometepe/“ für Schmetterlinge oder „meerestiere/corn-islands/“):
 //   <region>/                 „Vogel gesehen?“ und die Liste aller Arten (Hauptseite)
 //   <region>/arten/<art>/     Steckbrief einer Art
 //   <region>/orte/            Karte und Beobachtungsorte
@@ -37,6 +37,11 @@ export function kindText(site, kind, field) {
   if (own !== undefined) return own;
   if (field === 'title') return kind.title;
   if (field === 'label') return kind.label;
+  // Kurzname: ohne eigenen gilt ein in site.yml geänderter `label` auch auf schmalen Bildschirmen
+  if (field === 'short') {
+    const label = site.animals?.[kind.id]?.label;
+    return label !== undefined && label !== kind.label ? label : kind.short ?? kind.label;
+  }
   return site[field];
 }
 
@@ -92,7 +97,7 @@ function footer(site, { updated, extra = '' } = {}) {
 }
 
 /**
- * Auswahl der Tiergruppe. ctx.nav: Tiergruppen mit Regionen, je { kind, label, count,
+ * Auswahl der Tiergruppe. ctx.nav: Tiergruppen mit Regionen, je { kind, label, short, count,
  * regions: Map id → Regionsseite }. Auf den Seiten einer Region führt der Wechsel zur
  * selben Region (falls es sie für die andere Tiergruppe gibt). `exact`: Diese Seite ist
  * die Hauptseite (dann aria-current="page", sonst „true“).
@@ -107,7 +112,9 @@ function kindSwitch(ctx, base, current, region = null, exact = true) {
     const here = n.kind === current;
     const label = region && !target ? `${n.label} (andere Regionen)` : n.label;
     const cur = here ? ` aria-current="${exact ? 'page' : 'true'}"` : '';
-    return `<li><a href="${esc(href(target ? target.path : n.kind.path))}"${cur}${region && !target ? ` aria-label="${esc(label)}"` : ''}>${esc(n.label)}${count ? ` <b>${count}</b>` : ''}</a></li>`;
+    // Auf schmalen Bildschirmen steht der Kurzname („Falter“), sonst passen drei Tiergruppen nicht
+    const text = n.short && n.short !== n.label ? `<span class="k-long">${esc(n.label)}</span><span class="k-short">${esc(n.short)}</span>` : esc(n.label);
+    return `<li><a href="${esc(href(target ? target.path : n.kind.path))}"${cur}${region && !target ? ` aria-label="${esc(label)}"` : ''}>${text}${count ? ` <b>${count}</b>` : ''}</a></li>`;
   });
   return `<nav class="kinds" aria-label="Tiergruppe wählen"><ul>${items.join('')}</ul></nav>`;
 }
@@ -212,7 +219,7 @@ function decorative(svg) {
 /** Größenangabe, die mit einer Zahl beginnt („80–104 cm“, „ca. 23 cm“), nicht „Spannweite …“. */
 const NUMERIC_SIZE = /^\s*(ca\.?\s*)?\d/;
 
-/** „Vogel gesehen?“, „Schmetterling gesehen?“ */
+/** „Vogel gesehen?“, „Schmetterling gesehen?“, „Meerestier gesehen?“ */
 const seenLabel = (kind) => `${kind.one} gesehen?`;
 
 // ---------------------------------------------------------------------------
@@ -521,7 +528,7 @@ function placesPage(region) {
             .join('');
           return `<li class="site" id="${esc(s.slug)}"><span class="num" aria-hidden="true">${i + 1}</span>
 <div><h2>${esc(s.name)}</h2>${s.tagline ? `<p class="tag">${inline(s.tagline)}</p>` : ''}${s.text ? `<p>${inline(s.text)}</p>` : ''}${items ? `\n<ul class="site-birds" aria-label="${esc(kind.siteSpecies)}">${items}</ul>` : ''}
-<a class="site-find" href="../?ort=${esc(s.slug)}#finder">${icon('find')}Hier einen ${esc(kind.one)} gesehen?</a></div></li>`;
+<a class="site-find" href="../?ort=${esc(s.slug)}#finder">${icon('find')}Hier ${esc(kind.oneAcc)} gesehen?</a></div></li>`;
         })
         .join('\n')}\n</ol>\n`
     : '';

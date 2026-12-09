@@ -1,0 +1,36 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Braunband-Hamletbarsch
+english: Barred Hamlet
+scientific: Hypoplectrus puella
+# Länge in cm (FishBase: höchstens 15 cm)
+length: 8-15
+colors: [braun, gelb, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Breite dunkelbraune Querbänder auf hellem, gelblichem Grund; das mittlere ist am
+    breitesten.
+  - Blaue Linien und Punkte am Kopf.
+  - Hoher, seitlich abgeflachter Körper mit leicht eingebuchteter Schwanzflosse.
+
+behavior: >-
+  Lebt allein an Fels- und Korallenriffen, immer nahe an einem Versteck. Hamletbarsche
+  sind Zwitter: Bei der Paarung in der Dämmerung wechseln sich die Partner als Männchen
+  und Weibchen ab.
+lookalikes: >-
+  Andere Hamletbarsche unterscheiden sich vor allem durch die Farbe; der Goldene
+  Hamletbarsch (*Hypoplectrus gummigutta*) ist goldgelb. Hamletbarsche kreuzen sich,
+  Zwischenformen kommen vor.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/278558447
+  source: iNaturalist
+  caption: Braunband-Hamletbarsch, Bonaire
+  author: Jay Brasher
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Hypoplectrus puella"
+    url: https://www.fishbase.se/summary/Hypoplectrus-puella.html

@@ -83,6 +83,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .kinds a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .kinds b{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
 .kinds a[aria-current] b{color:inherit;opacity:.75}
+.k-short{display:none}
 .bar{border-top:1px solid var(--line)}
 .bar-in{display:flex;align-items:center;gap:16px;min-height:var(--bar-h)}
 .brand-region{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:800 1.15rem var(--font-display);color:var(--ink);text-decoration:none}
@@ -135,7 +136,15 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   .regnav .nav-find .ic{width:50px;height:28px;padding:2px 13px;border-radius:999px;background:var(--accent);color:var(--accent-ink)}
   .regnav .nav-find.on{color:var(--accent)}
 }
-@media (max-width:419px){.kinds b{display:none}}
+/* Drei Tiergruppen passen auf schmalen Bildschirmen nur mit Kurznamen („Falter“, „Meer“) */
+@media (max-width:539px){
+  .kinds .k-long{display:none}
+  .kinds .k-short{display:inline}
+  .kinds ul{gap:4px}
+  .site-in .kinds a{padding-left:10px;padding-right:10px}
+}
+@media (max-width:479px){.kinds b{display:none}}
+@media (max-width:379px){.site-in .kinds a{padding-left:8px;padding-right:8px}}
 
 /* Kopf einer Seite */
 .hero{padding:30px 0 20px}

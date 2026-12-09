@@ -41,6 +41,7 @@ const animalTexts = {
   type: 'object',
   fields: {
     label: str,
+    short: str,
     title: str,
     eyebrow: str,
     lead: str,

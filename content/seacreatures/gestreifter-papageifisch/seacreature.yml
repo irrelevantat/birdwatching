@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Gestreifter Papageifisch
+english: Striped Parrotfish
+scientific: Scarus iseri
+# Länge in cm (FishBase: häufig 18 cm, höchstens 35 cm)
+length: 15-35
+colors: [weiß, schwarz, grün]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - "Weibchen und Jungtiere: weißlich mit drei dunklen Längsstreifen."
+  - Schnabelartiges Maul aus verwachsenen Zähnen.
+  - "Männchen: blaugrün mit orange-rosa Zeichnung, ohne Streifen."
+
+behavior: >-
+  Lebt im flachen, klaren Wasser über Seegraswiesen, auch über Fels und Korallen, meist
+  in Schwärmen. Weidet Algen ab. Die Fische sind zuerst Weibchen; einzelne große
+  Männchen laichen mit gestreiften Weibchen, gestreifte Männchen in Gruppen.
+lookalikes: >-
+  Die Weibchen des Prinzessin-Papageifischs (*Scarus taeniopterus*) sind ähnlich
+  gestreift, haben aber dunkle Ränder oben und unten an der Schwanzflosse.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/539885657
+  source: iNaturalist
+  caption: Gestreifter Papageifisch, Bahamas
+  author: Rorey
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Scarus iseri"
+    url: https://www.fishbase.se/summary/Scarus-iseri.html

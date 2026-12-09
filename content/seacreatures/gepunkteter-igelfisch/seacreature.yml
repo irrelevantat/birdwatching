@@ -1,0 +1,37 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Gepunkteter Igelfisch
+english: Spot-fin Porcupinefish
+scientific: Diodon hystrix
+# Länge in cm (FishBase: häufig 40 cm, höchstens 91 cm)
+length: 30-91
+colors: [braun, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Körper und Flossen mit vielen kleinen schwarzen Punkten.
+  - Lange Stacheln, normalerweise angelegt.
+  - Breiter Kopf mit großen Augen.
+
+behavior: >-
+  Lebt in Lagunen und an Außenriffen bis 50 m Tiefe und versteckt sich tagsüber oft in
+  Höhlen und Löchern. Jagt nachts allein nach hartschaligen Tieren wie Seeigeln,
+  Schnecken und Einsiedlerkrebsen. Bei Gefahr pumpt er sich mit Wasser zu einer
+  Stachelkugel auf.
+lookalikes: >-
+  Kugelfische (Tetraodontidae) blasen sich ebenfalls auf, haben aber keine langen
+  Stacheln.
+caution: >-
+  Nicht anfassen und nicht ärgern, damit er sich nicht aufbläst.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/320139754
+  source: iNaturalist
+  caption: Gepunkteter Igelfisch, St. John (Amerikanische Jungferninseln)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Diodon hystrix"
+    url: https://www.fishbase.se/summary/Diodon-hystrix.html

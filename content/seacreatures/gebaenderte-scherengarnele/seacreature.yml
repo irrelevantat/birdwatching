@@ -1,0 +1,36 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Gebänderte Scherengarnele
+english: Banded Coral Shrimp
+scientific: Stenopus hispidus
+# Länge in cm (Körper ohne Antennen. Wikipedia: höchstens 6 cm)
+length: 4-6
+colors: [rot, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Körper rot-weiß gebändert.
+  - Drittes Beinpaar lang und kräftig, mit großen, ebenfalls gebänderten Scheren.
+  - Sehr lange, weiße Antennen.
+
+behavior: >-
+  Lebt paarweise in Spalten und unter Überhängen an Korallenriffen und verteidigt ein
+  Revier von 1–2 m. Putzt Fische: Mit tänzelnden Bewegungen und schlagenden Antennen
+  lockt sie Kunden an und entfernt Parasiten und abgestorbene Haut.
+lookalikes: >-
+  Andere Putzergarnelen der Karibik, etwa *Ancylomenes pedersoni*, sind durchsichtig und
+  haben keine großen Scheren.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/331333859
+  source: iNaturalist
+  caption: Gebänderte Scherengarnele, Guantánamo (Kuba)
+  author: Robin White
+  license: CC BY 4.0
+
+sources:
+  - title: "Wikipedia (en): Stenopus hispidus"
+    url: https://en.wikipedia.org/wiki/Stenopus_hispidus
+  - title: "SeaLifeBase: Stenopus hispidus"
+    url: https://www.sealifebase.se/summary/Stenopus-hispidus.html

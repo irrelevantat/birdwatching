@@ -1,10 +1,12 @@
 #!/usr/bin/env node
 // Legt eine neue Region an (Ordner content/regions/<id>/ mit region.yml aus der Vorlage).
-// Mit --type schmetterlinge entsteht stattdessen butterflies.yml – auch in einem Ordner,
-// in dem die Region für eine andere Tiergruppe schon existiert.
+// Mit --type schmetterlinge entsteht stattdessen butterflies.yml, mit --type meerestiere
+// seacreatures.yml – auch in einem Ordner, in dem die Region für eine andere Tiergruppe
+// schon existiert.
 //
 //   npm run neue-region -- "Neusiedler See"
 //   npm run neue-region -- ometepe --type schmetterlinge
+//   npm run neue-region -- "Roatán" --type meerestiere
 //
 // Die neue Regionsdatei hat draft: true und erscheint erst auf der Website,
 // wenn diese Zeile entfernt wird. In der Vorschau (npm run dev) ist sie sofort sichtbar.

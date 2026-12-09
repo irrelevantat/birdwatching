@@ -1,0 +1,37 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Westatlantischer Trompetenfisch
+english: Atlantic Trumpetfish
+scientific: Aulostomus maculatus
+# Länge in cm (FishBase: häufig 60 cm, höchstens 1 m)
+length: 40-100
+colors: [braun, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Sehr langer, dünner Körper mit röhrenförmiger Schnauze.
+  - Kurzer Bartfaden am Unterkiefer.
+  - Reihe kleiner, einzeln stehender Rückenstacheln.
+  - "Farbe wechselnd: braun, rötlich, blaugrau oder ganz gelb, oft mit hellen Linien und
+    dunklen Punkten."
+
+behavior: >-
+  Lebt an Riffen und in bewachsenen Flachwasserzonen. Steht oft kopfunter zwischen
+  Seepeitschen und lauert kleinen Fischen und Krebsen auf; schwimmt auch dicht hinter
+  großen Fischen her, um sich an Beute heranzuschleichen. Das Maul öffnet sich so weit
+  wie der ganze Körper.
+lookalikes: >-
+  Der Flötenfisch *Fistularia tabacaria* ist ebenso lang und dünn, hat aber einen langen
+  Faden an der Schwanzflosse und blaue Punkte.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/430513630
+  source: iNaturalist
+  caption: Westatlantischer Trompetenfisch, Cozumel (Mexiko)
+  author: Chris Spain
+  license: CC0
+
+sources:
+  - title: "FishBase: Aulostomus maculatus"
+    url: https://www.fishbase.se/summary/Aulostomus-maculatus.html

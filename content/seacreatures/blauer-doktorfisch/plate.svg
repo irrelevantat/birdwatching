@@ -1,0 +1,44 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Blauer Doktorfisch" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#dfeaee"/>
+  <path d="M92 92 C104 62 160 46 206 58 C226 64 236 84 238 104 L150 122 Z" fill="#3b63b8" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M106 156 C122 184 178 194 214 176 C228 168 236 152 238 140 L150 122 Z" fill="#3b63b8" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M224 110 L272 78 C260 102 260 142 272 166 L224 134 Z" fill="#3b63b8" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M68 120 C72 102 88 82 112 70 C140 58 186 60 212 80 C228 92 234 110 234 122 C234 136 228 152 212 164 C186 184 140 186 112 174 C88 162 72 138 68 120 Z" fill="#4f7fd6" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M104 96 C140 86 186 88 220 100 M96 112 C136 106 186 106 230 114 M96 130 C136 132 186 132 230 128 M104 148 C140 156 186 154 220 142" fill="none" stroke="#2f56a3" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M120 122 C130 112 146 114 150 122 C142 130 128 130 120 122 Z" fill="#3b63b8" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M68 120 L78 123" stroke="#1d2823" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="98" cy="104" r="5.2" fill="#ffffff" stroke="#1d2823" stroke-width="1.2"/>
+  <circle cx="98" cy="104" r="2.7" fill="#1d2823"/><path d="M210 117 L230 112 L224 123 Z" fill="#ffffff" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/><g transform="translate(14 150) scale(0.36)">
+  <path d="M92 92 C104 62 160 46 206 58 C226 64 236 84 238 104 L150 122 Z" fill="#e8b812" stroke="#1d2823" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M106 156 C122 184 178 194 214 176 C228 168 236 152 238 140 L150 122 Z" fill="#e8b812" stroke="#1d2823" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M224 110 L272 78 C260 102 260 142 272 166 L224 134 Z" fill="#e8b812" stroke="#1d2823" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M68 120 C72 102 88 82 112 70 C140 58 186 60 212 80 C228 92 234 110 234 122 C234 136 228 152 212 164 C186 184 140 186 112 174 C88 162 72 138 68 120 Z" fill="#f6d33c" stroke="#1d2823" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120 122 C130 112 146 114 150 122 C142 130 128 130 120 122 Z" fill="#e8b812" stroke="#1d2823" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M68 120 L78 123" stroke="#1d2823" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="98" cy="104" r="5.2" fill="#ffffff" stroke="#1d2823" stroke-width="1.2"/>
+  <circle cx="98" cy="104" r="2.7" fill="#1d2823"/></g>
+  <g class="mk">
+    <line x1="170" y1="24" x2="166" y2="100" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="170" y1="24" x2="166" y2="100" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="166" cy="100" r="3.6" fill="#ffffff"/>
+    <circle cx="166" cy="100" r="2.2" fill="#1d2823"/>
+    <circle cx="170" cy="24" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="170" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="272" y1="36" x2="222" y2="118" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="272" y1="36" x2="222" y2="118" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="222" cy="118" r="3.6" fill="#ffffff"/>
+    <circle cx="222" cy="118" r="2.2" fill="#1d2823"/>
+    <circle cx="272" cy="36" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="272" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="124" y1="222" x2="66" y2="194" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="124" y1="222" x2="66" y2="194" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="66" cy="194" r="3.6" fill="#ffffff"/>
+    <circle cx="66" cy="194" r="2.2" fill="#1d2823"/>
+    <circle cx="124" cy="222" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="124" y="226" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+</svg>

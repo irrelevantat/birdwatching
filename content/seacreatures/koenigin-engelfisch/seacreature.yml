@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Königin-Engelfisch
+english: Queen Angelfish
+scientific: Holacanthus ciliaris
+# Länge in cm (FishBase: häufig 30 cm, höchstens 45 cm)
+length: 25-45
+colors: [blau, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Leuchtend gelbe Schwanzflosse.
+  - Dunkler, blau gesäumter „Kronen“-Fleck auf der Stirn.
+  - Rücken- und Afterflosse lang ausgezogen und blau gesäumt; Körper blaugrün mit gelb
+    gerandeten Schuppen.
+
+behavior: >-
+  Lebt an Korallenriffen, allein oder paarweise, und gleitet zwischen Gorgonien und
+  Korallen hindurch. Frisst fast nur Schwämme; Jungtiere putzen andere Fische.
+lookalikes: >-
+  Der Blaue Engelfisch (*Holacanthus bermudensis*) hat keinen Kronen-Fleck, und nur der
+  Rand seiner Schwanzflosse ist gelb. Mischlinge der beiden Arten kommen vor.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/422126842
+  source: iNaturalist
+  caption: Königin-Engelfisch, Honduras
+  author: sblumen
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Holacanthus ciliaris"
+    url: https://www.fishbase.se/summary/Holacanthus-ciliaris.html

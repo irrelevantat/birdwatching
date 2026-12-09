@@ -154,6 +154,7 @@ export function build({ root = ROOT, out = path.join(root, '_site'), drafts = fa
     return {
       kind,
       label: kindText(site, kind, 'label'),
+      short: kindText(site, kind, 'short'),
       count: new Set(own.flatMap((r) => r.entries.map((e) => e.id))).size,
       regions: new Map(own.map((r) => [r.id, r])),
       list: own,

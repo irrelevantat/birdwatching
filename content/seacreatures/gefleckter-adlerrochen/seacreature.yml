@@ -1,0 +1,41 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Gefleckter Adlerrochen
+english: Spotted Eagle Ray
+scientific: Aetobatus narinari
+# Länge in cm (Breite von Flossenspitze zu Flossenspitze. FishBase: häufig 1,4 m, höchstens 2,3 m)
+length: 140-230
+size: 1,4–2,3 m breit
+colors: [schwarz, weiß]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: EN
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Dunkler Rücken mit vielen weißen Punkten und Ringen.
+  - Spitze, flügelartige Brustflossen; schlägt damit wie ein Vogel.
+  - Vorstehender, schnabelartiger Kopf.
+  - Sehr langer, dünner Schwanz, mit Stacheln an der Basis.
+
+behavior: >-
+  Schwimmt im Freiwasser über Sand und Riff, oft dicht unter der Oberfläche oder nahe am
+  Grund, und springt manchmal aus dem Wasser. Außerhalb der Fortpflanzungszeit oft in
+  Gruppen. Wühlt mit der Schnauze im Sand nach Muscheln, Schnecken, Würmern und
+  Garnelen.
+lookalikes: >-
+  Der Amerikanische Stechrochen liegt meist am Grund, ist ungefleckt und hat eine
+  flache, rautenförmige Scheibe ohne vorstehenden Kopf.
+caution: >-
+  Auch der Adlerrochen trägt giftige Stacheln am Schwanz. Er ist scheu: nicht verfolgen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/630655374
+  source: iNaturalist
+  caption: Gefleckter Adlerrochen, Cayman Islands
+  author: Dan Schofield
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Aetobatus narinari"
+    url: https://www.fishbase.se/summary/Aetobatus-narinari.html

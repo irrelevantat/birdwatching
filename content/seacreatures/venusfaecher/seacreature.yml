@@ -1,0 +1,37 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Venusfächer
+english: Common Sea Fan
+scientific: Gorgonia ventalina
+# Länge in cm (Höhe. Wikipedia: bis 1,5 m)
+length: 30-150
+colors: [blau, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Flacher Fächer aus einem feinen Netz verwachsener Ästchen.
+  - Violett, seltener gelblich oder weißlich; die Hauptäste oft violett.
+  - Steht quer zur Strömung, oft mit kleinen Nebenfächern.
+
+behavior: >-
+  Eine Kolonie aus vielen kleinen Polypen, die Plankton fangen. Wächst im flachen Wasser
+  mit Wellengang und an Außenriffen mit Strömung, bis etwa 15 m Tiefe. Eine
+  Pilzkrankheit (Aspergillose) hinterlässt violette Flecken und Wucherungen. Auf den
+  Fächern weiden Flamingozungen.
+lookalikes: >-
+  *Gorgonia flabellum* sieht fast gleich aus; sicher unterscheiden lassen sich die
+  beiden nur mit der Lupe.
+caution: >-
+  Nicht anfassen und nicht daran festhalten: Die Fächer brechen leicht.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/376629725
+  source: iNaturalist
+  caption: Venusfächer, Vieques (Puerto Rico)
+  author: Steven Bodzin
+  license: CC BY 4.0
+
+sources:
+  - title: "Wikipedia (en): Gorgonia ventalina"
+    url: https://en.wikipedia.org/wiki/Gorgonia_ventalina

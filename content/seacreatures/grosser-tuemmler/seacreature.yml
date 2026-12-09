@@ -1,0 +1,37 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Großer Tümmler
+english: Common Bottlenose Dolphin
+scientific: Tursiops truncatus
+# Länge in cm (SeaLifeBase: höchstens 3,8 m)
+length: 200-380
+colors: [grau]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Kurze, kräftige Schnauze, deutlich von der Stirn abgesetzt.
+  - Hohe, sichelförmige Rückenflosse in der Körpermitte.
+  - Oben dunkelgrau, Flanken heller, Bauch fast weiß, ohne Flecken.
+
+behavior: >-
+  Lebt vor allem an Küsten und in tieferen Kanälen zwischen Inseln, in Gruppen von meist
+  weniger als 20 Tieren. Jagt allein oder gemeinsam und kommt regelmäßig zum Atmen an
+  die Oberfläche.
+lookalikes: >-
+  Der Atlantische Fleckendelfin (*Stenella frontalis*) ist schlanker, hat einen längeren
+  Schnabel, und ältere Tiere sind dicht gefleckt.
+caution: >-
+  Nicht hinterherschwimmen oder -fahren, nicht füttern. Boote halten Abstand und fahren
+  langsam.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/50888296
+  source: iNaturalist
+  caption: Großer Tümmler, Florida (USA)
+  author: Dean Hester
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Tursiops truncatus"
+    url: https://www.sealifebase.se/summary/Tursiops-truncatus.html
