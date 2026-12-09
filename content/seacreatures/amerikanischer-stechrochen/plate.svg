@@ -1,8 +1,8 @@
 <svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Amerikanischer Stechrochen" xmlns="http://www.w3.org/2000/svg">
   <rect width="320" height="240" fill="#dfeaee"/>
   <path d="M188 116 C228 117 268 122 306 126 C268 125 228 125 188 125 Z" fill="#847e65" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M186 110 C195 108 203 113 203 120 L190 120 Z" fill="#847e65" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
-  <path d="M186 130 C195 132 203 127 203 120 L190 120 Z" fill="#847e65" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M186 112 C194 110 202 112 208 117 L192 120 Z" fill="#847e65" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M186 128 C194 130 202 128 208 123 L192 120 Z" fill="#847e65" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
   <path d="M36 120 C42 112 50 104 60 96 C80 78 104 54 124 32 C144 60 172 94 196 116 L196 124 C178.7 139.8 159.4 161.9 142.4 183.5 C136.4 191.5 114.4 195.2 106.4 189.2 C90.9 173.0 74.4 157.0 60.0 144.0 C50 136 42 128 36 120 Z" fill="#8f8a70" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
   <path d="M70 120 C80 108 110 104 150 108 C170 110 186 114 194 120 C186 126 170 130 150 132 C110 136 80 132 70 120 Z" fill="#847e65"/>
   <path d="M106.4 189.2 C114.4 195.2 136.4 191.5 142.4 183.5 C136.4 179.5 127.0 176.0 121.0 176.0 C118.0 181.0 108.4 185.2 106.4 189.2 Z" fill="#f6f3ea" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
