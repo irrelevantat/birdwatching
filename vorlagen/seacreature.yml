@@ -1,0 +1,64 @@
+# Art-Steckbrief (Meerestier: Fisch, Hai, Rochen, Schildkröte, Krebs …). Alle Felder sind
+# in ANLEITUNG.md erklärt. Pflichtfelder: name und scientific. Alles andere ist optional.
+# Texte dürfen *kursiv*, **fett** und [Links](https://example.org) enthalten.
+
+# Deutscher Name, kurz (Artenliste, Überschrift des Steckbriefs, Links zur Art). Viele
+# Rifffische haben keinen gebräuchlichen deutschen Namen: Dann hier den wissenschaftlichen
+# Namen eintragen, er erscheint kursiv.
+name: __NAME__
+# Optional: andere Überschrift für den Steckbrief
+# title:
+# Englischer Name
+english:
+# Wissenschaftlicher Name
+scientific:
+# Länge in cm (Schnauze bis Schwanzende; bei Rochen die Breite von Flossenspitze zu
+# Flossenspitze): 30 oder 25-40. Erscheint in der Artenliste und im Steckbrief und zählt
+# bei „Meerestier gesehen?“.
+length:
+# Optional: eigenes Größen-Kärtchen, z. B. „1–2,5 m breit“ (beginnt es mit einer Zahl,
+# steht es in der Artenliste statt der Länge)
+# size:
+# Auffällige Farben für „Meerestier gesehen?“. Erlaubt:
+# weiß, grau, schwarz, braun, rotbraun, rot, orange, gelb, grün, blau
+colors: []
+# Optional: Gefährdung nach der Roten Liste der IUCN (NT, VU, EN, CR …)
+# iucn: VU
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Erstes Merkmal
+  - Zweites Merkmal
+  - Drittes Merkmal
+
+# Verhalten (gilt überall; Regionales steht in seacreatures.yml der Region)
+behavior: >-
+  Kurzer Text zum Verhalten. Lange Zeilen dürfen umbrochen werden, solange sie
+  gleich eingerückt bleiben.
+# Optional: ähnliche Arten und woran man sie unterscheidet
+# lookalikes: >-
+#   Der Jamaika-Stechrochen ist viel kleiner und gelblich gefleckt.
+# Optional: Absatz „Vorsicht“, z. B. Giftstacheln oder Nesselzellen
+# caution: >-
+#   Der Schwanzstachel ist giftig. Im flachen Wasser über Sand die Füße schlurfen lassen.
+
+# Optional: Foto von Wikimedia Commons. Dateiname von der Commons-Seite
+# (mit oder ohne „File:“, Leerzeichen oder Unterstriche sind egal).
+# Danach „npm run fotos“ ausführen, dann zeigen Artenliste und Steckbrief das Foto.
+# photo:
+#   file: Nurse shark (Ginglymostoma cirratum).jpg
+#   caption: Atlantischer Ammenhai, Belize
+#   author: Name des Urhebers
+#   license: CC BY-SA 4.0
+
+# Ohne Foto verlinkt die Seite die Fotosuche bei Commons (Suchbegriff:
+# wissenschaftlicher Name). Anderer Suchbegriff:
+# photo_search: Ginglymostoma cirratum
+
+# Optional: weitere Links im Steckbrief und zusätzliche Quellen (Seite „Bilder & Quellen“)
+# links:
+#   - title: Art bei FishBase
+#     url: https://www.fishbase.se
+# sources:
+#   - title: "Autor: Titel (Jahr)"
+#     url: https://example.org

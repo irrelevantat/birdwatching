@@ -1,0 +1,36 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Rote Klippenkrabbe
+english: Sally Lightfoot Crab
+scientific: Grapsus grapsus
+# Länge in cm (Panzerbreite. SeaLifeBase: höchstens 8,7 cm)
+length: 5-9
+colors: [braun, schwarz, rot]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Flacher, fast runder Panzer.
+  - In der Karibik meist dunkelbraun bis schwarz mit hellen Sprenkeln, Gelenke rötlich;
+    anderswo leuchtend rot.
+  - Kurze, gleich große Scheren.
+  - Lange, flache, gesprenkelte Beine.
+
+behavior: >-
+  Lebt auf Felsen an der Wasserlinie, in der Spritzwasserzone. Sehr flink an Land;
+  flüchtet bei Gefahr ins Wasser. Frisst Seepocken, Muscheln, kleine Krebse und Algen,
+  auch Aas.
+lookalikes: >-
+  Die Blaue Landkrabbe lebt in Erdlöchern landeinwärts und hat einen hoch gewölbten
+  Panzer.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/195939992
+  source: iNaturalist
+  caption: Rote Klippenkrabbe, Roatán (Honduras)
+  author: John Matthew Erickson
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Grapsus grapsus"
+    url: https://www.sealifebase.se/summary/Grapsus-grapsus.html

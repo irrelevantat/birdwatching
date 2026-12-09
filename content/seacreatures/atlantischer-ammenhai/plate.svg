@@ -1,0 +1,49 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Atlantischer Ammenhai" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#dfeaee"/>
+  <path d="M14 214 C80 206 150 210 220 204 C260 201 290 206 320 204 V240 H0 V214 Z" fill="#e8dcbc"/>
+  <path d="M170 109 C174 92 180 80 188 78 C196 77 199 86 199 112 Z" fill="#a8885a" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M213 116 C216 102 221 94 228 93 C235 93 237 101 236 119 Z" fill="#a8885a" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M98 146 C108 160 116 172 124 182 C127 186 122 188 117 185 C108 178 100 164 92 150 Z" fill="#a8885a" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M178 147 C186 154 192 160 198 165 C190 166 182 162 174 150 Z" fill="#a8885a" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M218 141 C224 147 230 152 236 155 C229 156 222 152 214 143 Z" fill="#a8885a" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M24 128 C26 118 40 110 64 107 C100 102 150 103 200 109 C228 112 246 117 258 121 C272 119 290 113 306 110 C309 111 309 114 306 117 C300 126 294 134 288 140 C280 140 268 137 256 136 C236 141 210 147 180 150 C140 155 96 155 60 150 C40 147 26 140 24 128 Z" fill="#bb9d6c" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M30 136 C50 147 90 152 130 152 C160 152 190 148 214 143" fill="none" stroke="#d9c79f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M258 121 C268 126 280 132 288 140" fill="none" stroke="#1d2823" stroke-width="1" opacity=".5"/>
+  <path d="M74 119 v14 M80 119 v15 M86 119 v15 M92 120 v14" stroke="#1d2823" stroke-width="1" stroke-linecap="round" opacity=".55"/>
+  <circle cx="52" cy="122" r="3.2" fill="#ffffff" stroke="#1d2823" stroke-width="1"/>
+  <circle cx="52" cy="122" r="1.7" fill="#1d2823"/>
+  <path d="M36 145 C42 148 50 148 56 146" fill="none" stroke="#1d2823" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M31 138 C30 144 28 149 29 155 M36 140 C36 146 35 151 37 156" fill="none" stroke="#1d2823" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="mk">
+    <line x1="34" y1="196" x2="31" y2="152" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="34" y1="196" x2="31" y2="152" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="31" cy="152" r="3.6" fill="#ffffff"/>
+    <circle cx="31" cy="152" r="2.2" fill="#1d2823"/>
+    <circle cx="34" cy="196" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="34" y="200" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="150" y1="52" x2="186" y2="88" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="150" y1="52" x2="186" y2="88" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="186" cy="88" r="3.6" fill="#ffffff"/>
+    <circle cx="186" cy="88" r="2.2" fill="#1d2823"/>
+    <circle cx="150" cy="52" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="150" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="292" y1="72" x2="296" y2="118" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="292" y1="72" x2="296" y2="118" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="296" cy="118" r="3.6" fill="#ffffff"/>
+    <circle cx="296" cy="118" r="2.2" fill="#1d2823"/>
+    <circle cx="292" cy="72" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="292" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="150" y1="206" x2="150" y2="138" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="150" y1="206" x2="150" y2="138" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="150" cy="138" r="3.6" fill="#ffffff"/>
+    <circle cx="150" cy="138" r="2.2" fill="#1d2823"/>
+    <circle cx="150" cy="206" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="150" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

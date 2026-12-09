@@ -1,0 +1,44 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Grüne Meeresschildkröte
+english: Green Sea Turtle
+scientific: Chelonia mydas
+# Länge in cm (Panzerlänge. SeaLifeBase: häufig 90 cm, höchstens 1,05 m; an der Küste oft Jungtiere)
+length: 40-105
+colors: [braun, grau]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: EN
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Kurzer, stumpfer Kopf mit nur einem Paar Schuppen zwischen den Augen.
+  - Glatter, ovaler Panzer; die Schilde stoßen aneinander, statt zu überlappen.
+  - Panzer oliv- bis graubraun, oft hell gestreift oder gefleckt.
+
+behavior: >-
+  Erwachsene Tiere weiden Seegras und Algen ab; man sieht sie deshalb eher über
+  Seegraswiesen als am Riff. Kommt zum Atmen an die Oberfläche und ruht oft unter
+  Überhängen.
+lookalikes: >-
+  Die Echte Karettschildkröte hat einen schmalen Kopf mit spitzem Schnabel und
+  dachziegelartig überlappende Schilde. Die Unechte Karettschildkröte (*Caretta
+  caretta*) hat einen sehr großen Kopf und einen rotbraunen Panzer.
+caution: >-
+  Nicht anfassen, nicht verfolgen, nicht füttern, Abstand halten. An Nicaraguas
+  Karibikküste werden Grüne Meeresschildkröten bis heute legal gefangen und gegessen;
+  eine der größten solchen Fischereien der Welt (WCS 2014). Schildkrötenfleisch und
+  -eier im Restaurant ablehnen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/58917865
+  source: iNaturalist
+  caption: Grüne Meeresschildkröte, Barbados
+  author: Don Loarie
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Chelonia mydas"
+    url: https://www.sealifebase.se/summary/Chelonia-mydas.html
+  - title: "WCS (2014): Declining catch rates in Caribbean Nicaragua green turtle fishery"
+    url: https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4939/Declining-catch-rates-in-Caribbean-Nicaragua-green-turtle-fishery-may-be-result-of-overfishing.aspx

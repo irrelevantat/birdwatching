@@ -1,0 +1,42 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Echte Karettschildkröte
+english: Hawksbill Sea Turtle
+scientific: Eretmochelys imbricata
+# Länge in cm (Panzerlänge. SeaLifeBase: häufig 80 cm, höchstens 90 cm)
+length: 60-90
+colors: [braun, gelb]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: CR
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Schmaler Kopf mit spitzem, leicht hakigem Schnabel.
+  - Schilde des Panzers überlappen wie Dachziegel, Hinterrand gesägt.
+  - Panzer bernsteinfarben mit braunen, gelben und schwarzen Flammen.
+  - Zwei Paar Schuppen zwischen den Augen.
+
+behavior: >-
+  Die tropischste aller Meeresschildkröten. Meist im flachen Wasser an Riffen, in
+  Buchten und Meeresarmen; sucht in Spalten zwischen Fels und Korallen nach Futter, vor
+  allem nach Schwämmen.
+lookalikes: >-
+  Die Grüne Meeresschildkröte hat einen kurzen, stumpfen Kopf mit nur einem Paar
+  Schuppen zwischen den Augen, und die Schilde ihres Panzers stoßen aneinander, statt zu
+  überlappen.
+caution: >-
+  Nicht anfassen, nicht verfolgen, nicht füttern, Abstand halten. Keinen Schmuck aus
+  Schildpatt kaufen: Der Handel mit Meeresschildkröten ist international verboten
+  (CITES, Anhang I).
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/12834553
+  source: iNaturalist
+  caption: Echte Karettschildkröte, Dominikanische Republik
+  author: Yolanda M. Leon
+  license: CC0
+
+sources:
+  - title: "SeaLifeBase: Eretmochelys imbricata"
+    url: https://www.sealifebase.se/summary/Eretmochelys-imbricata.html

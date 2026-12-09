@@ -1,0 +1,35 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Abudefduf saxatilis
+english: Sergeant Major
+scientific: Abudefduf saxatilis
+# Länge in cm (FishBase: häufig 15 cm (ohne Schwanzflosse), höchstens 23 cm)
+length: 12-23
+colors: [gelb, schwarz, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Fünf schwarze, senkrechte Bänder.
+  - Rücken gelb, Bauch silbrig weiß.
+  - Männchen bei der Brutpflege dunkel blaugrau, die Bänder verschwimmen.
+
+behavior: >-
+  Jungtiere leben in Gezeitentümpeln, erwachsene Tiere über flachen Riffdächern, oft in
+  großen Trupps mit bis zu mehreren hundert Fischen. Frisst Algen, kleine Krebse, Fische
+  und Larven. Die Männchen bewachen die Eier auf Felsen und verjagen dann auch viel
+  größere Tiere. Der englische Name „Sergeant Major“ kommt von den Streifen, die an
+  Rangabzeichen erinnern.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/767194834
+  source: iNaturalist
+  caption: Abudefduf saxatilis, Pernambuco (Brasilien)
+  author: Giovanni Ribeiro Salvatori
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Abudefduf saxatilis"
+    url: https://www.fishbase.se/summary/Abudefduf-saxatilis.html
+  - title: "Florida Museum: Sergeant Major"
+    url: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sergeant-major/

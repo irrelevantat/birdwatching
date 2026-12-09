@@ -1,0 +1,40 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Flamingozunge
+english: Flamingo Tongue
+scientific: Cyphoma gibbosum
+# Länge in cm (Wikipedia: meist 2,5–3,5 cm, höchstens 4,5 cm)
+length: 2-4
+colors: [orange, gelb, schwarz]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Mantel über der Schale cremeweiß bis gelb mit orangen, schwarz gerandeten Flecken.
+  - Glatte, eiförmige Schale mit einem Querwulst; ohne Mantel weiß bis orange und
+    ungefleckt.
+  - "Sitzt fast immer auf Gorgonien: Seefächern und Seepeitschen."
+
+behavior: >-
+  Weidet die lebenden Polypen von Gorgonien ab und hinterlässt helle Fraßspuren; die
+  Koralle wächst meist wieder nach. Die bunten Farben gehören zum Mantel, nicht zur
+  Schale.
+lookalikes: >-
+  Tiere mit feinen Linien statt Flecken (früher *Cyphoma signatum*) gehören nach einer
+  DNA-Studie von 2017 zur selben Art.
+caution: >-
+  Nicht mitnehmen: Ohne den lebenden Mantel ist die Schale schlicht. In viel betauchten
+  Gebieten ist die Schnecke durch Sammler selten geworden.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/466959213
+  source: iNaturalist
+  caption: Flamingozunge, St. John (Amerikanische Jungferninseln)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "Wikipedia (en): Cyphoma gibbosum"
+    url: https://en.wikipedia.org/wiki/Cyphoma_gibbosum
+  - title: "SeaLifeBase: Cyphoma gibbosum"
+    url: https://www.sealifebase.se/summary/Cyphoma-gibbosum.html

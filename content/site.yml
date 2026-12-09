@@ -16,9 +16,9 @@ fonts_note: >-
   Serif 4 (© The Source Serif 4 Project Authors), beide unter der [SIL Open Font License
   1.1](https://openfontlicense.org), als Teilmenge direkt von dieser Website geladen.
 
-# Tiergruppen: Oben auf jeder Seite wählt man, welche Tiere man sehen will. Jede
-# Tiergruppe hat eine eigene Übersichtsseite und eigene Regionsseiten; gemischt wird
-# nicht. Hier stehen die Texte je Tiergruppe (alle Felder optional).
+# Tiergruppen (Vögel, Schmetterlinge, Meerestiere): Oben auf jeder Seite wählt man,
+# welche Tiere man sehen will. Jede Tiergruppe hat eine eigene Übersichtsseite und eigene
+# Regionsseiten; gemischt wird nicht. Hier stehen die Texte je Tiergruppe (alle Felder optional).
 animals:
   voegel:
     # Startseite der Website
@@ -51,6 +51,24 @@ animals:
     drawings_note: >-
       Alle Falterzeichnungen und die Karte wurden für diese Seite als Schemata neu
       gezeichnet: aus beschriebenen Merkmalen konstruiert, ohne ein einzelnes Foto oder
+      eine fremde Illustration als Vorlage. Sie betonen die Bestimmungsmerkmale und sind
+      untereinander nicht maßstabsgetreu. Texte, Zeichnungen und Karte wurden mit KI
+      (Claude) erstellt.
+  meerestiere:
+    # Übersichtsseite unter /meerestiere/
+    title: Meeresführer
+    eyebrow: Schnorcheln und tauchen
+    lead: >-
+      Regionale Führer für Riff und Meer: Fische, Haie, Rochen, Schildkröten, Krebse und
+      andere Meerestiere mit Bestimmungszeichnungen, die besten Schnorchel- und Tauchplätze
+      und Tipps, wann und wie du sie findest.
+    regions_title: Regionen
+    description: >-
+      Regionale Führer zu Fischen, Haien, Rochen und anderen Meerestieren mit
+      Bestimmungszeichnungen, Karten, Schnorchel- und Tauchplätzen und Tipps.
+    drawings_note: >-
+      Alle Zeichnungen der Meerestiere und die Karte wurden für diese Seite als Schemata
+      neu gezeichnet: aus beschriebenen Merkmalen konstruiert, ohne ein einzelnes Foto oder
       eine fremde Illustration als Vorlage. Sie betonen die Bestimmungsmerkmale und sind
       untereinander nicht maßstabsgetreu. Texte, Zeichnungen und Karte wurden mit KI
       (Claude) erstellt.

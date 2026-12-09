@@ -1,0 +1,36 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Glatter Kofferfisch
+english: Smooth Trunkfish
+scientific: Lactophrys triqueter
+# Länge in cm (FishBase: häufig 20 cm, höchstens 47 cm)
+length: 15-47
+colors: [schwarz, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Kastenförmiger, dreikantiger Panzer ohne Hörner.
+  - Dunkel mit vielen kleinen weißen Punkten.
+  - Kleiner, spitzer Mund.
+
+behavior: >-
+  Lebt an Korallenriffen, allein oder in kleinen Gruppen. Bläst mit einem Wasserstrahl
+  aus dem Maul kleine Bodentiere aus dem Sand und frisst Weichtiere, Krebse, Würmer,
+  Seescheiden und Schwämme. Lässt sich leicht beobachten.
+lookalikes: >-
+  Kuhkofferfische (*Acanthostracion*) haben zwei Hörner über den Augen. Der Gefleckte
+  Kofferfisch (*Lactophrys bicaudalis*) hat dunkle Punkte auf hellem Grund.
+caution: >-
+  Gibt bei Stress ein Gift ab, das andere Fische tötet (FishBase). Nicht anfassen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/315831204
+  source: iNaturalist
+  caption: Glatter Kofferfisch, St. John (Amerikanische Jungferninseln)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Lactophrys triqueter"
+    url: https://www.fishbase.se/summary/Lactophrys-triqueter.html

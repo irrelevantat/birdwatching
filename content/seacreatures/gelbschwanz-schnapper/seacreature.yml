@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Gelbschwanz-Schnapper
+english: Yellowtail Snapper
+scientific: Ocyurus chrysurus
+# Länge in cm (FishBase: häufig 40 cm, höchstens 86 cm)
+length: 30-86
+colors: [gelb, blau, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Leuchtend gelber Längsstreif von der Schnauze bis zum Schwanz.
+  - Tief gegabelte, ganz gelbe Schwanzflosse.
+  - Rücken bläulich mit gelben Flecken, Bauch weiß.
+
+behavior: >-
+  Lebt in Küstengewässern, meist an Korallenriffen, und schwimmt deutlich über dem
+  Grund, oft in Trupps. Frisst vor allem nachts Plankton, Fische, Krebse, Würmer,
+  Schnecken und Tintenfische. Jungtiere leben über Seegras.
+lookalikes: >-
+  Andere Schnapper der Karibik, etwa der Schulmeister (*Lutjanus apodus*), haben gelbe
+  Flossen, aber keinen durchgehenden gelben Längsstreif.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/109596062
+  source: iNaturalist
+  caption: Gelbschwanz-Schnapper, Looe Key, Florida (USA)
+  author: Zygy
+  license: CC0
+
+sources:
+  - title: "FishBase: Ocyurus chrysurus"
+    url: https://www.fishbase.se/summary/Ocyurus-chrysurus.html

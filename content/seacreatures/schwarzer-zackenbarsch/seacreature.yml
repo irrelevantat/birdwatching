@@ -1,0 +1,40 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Schwarzer Zackenbarsch
+english: Black Grouper
+scientific: Mycteroperca bonaci
+# Länge in cm (FishBase: häufig 70 cm, höchstens 1,5 m)
+length: 60-150
+colors: [grau, braun]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: NT
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Kräftiger, langgestreckter Körper mit großem Maul.
+  - Reihen dunkler, rechteckiger Flecken auf grauem Grund, dazwischen kleine
+    bronzefarbene Punkte.
+  - Rücken-, After- und Schwanzflosse mit schmalem schwarzem Rand.
+
+behavior: >-
+  Lebt allein an Fels- und Korallenriffen. Erwachsene fressen vor allem Fische,
+  Jungtiere Krebse. Alle Tiere sind zuerst Weibchen; zum Laichen sammeln sie sich in
+  großer Zahl an festen Orten. Häufig, aber scheu.
+lookalikes: >-
+  Der Nassau-Zackenbarsch (*Epinephelus striatus*) hat dunkle Querbänder und einen
+  schwarzen Sattelfleck an der Schwanzwurzel. Der Riesenzackenbarsch (*E. itajara*) wird
+  über 2 m lang und ist bräunlich gefleckt.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/58963183
+  source: iNaturalist
+  caption: Schwarzer Zackenbarsch, Quintana Roo (Mexiko)
+  author: Matteo Cassella
+  license: CC BY-SA 4.0
+
+sources:
+  - title: "FishBase: Mycteroperca bonaci"
+    url: https://www.fishbase.se/summary/Mycteroperca-bonaci.html
+  - title: "Florida Museum: Black Grouper (deutscher Name)"
+    url: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/mycteroperca-bonaci

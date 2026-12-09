@@ -1,0 +1,37 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Blaukopf-Junker
+english: Bluehead
+scientific: Thalassoma bifasciatum
+# Länge in cm (FishBase: höchstens 25 cm)
+length: 7-25
+colors: [blau, grün, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - "Männchen: Kopf leuchtend blau."
+  - Dahinter zwei schwarze Bänder mit einem hellblauen bis weißen Band dazwischen.
+  - "Männchen: Hinterkörper grün."
+  - "Weibchen und Jungtiere: gelb oder weißlich, oft mit dunklem Längsstreif, ohne
+    blauen Kopf."
+
+behavior: >-
+  Einer der häufigsten Fische am Riff, auch in Buchten und Seegraswiesen; schwimmt
+  rastlos in Trupps über dem Grund. Frisst Zooplankton und kleine Bodentiere, Jungtiere
+  putzen auch andere Fische. Die Fische sind zuerst Weibchen, manche werden später zum
+  blauköpfigen Männchen; die meisten Tiere am Riff sind gelb.
+lookalikes: >-
+  Kleine gelbe Lippfische der Gattung *Halichoeres* ähneln den Weibchen. Gelbe
+  Blaukopf-Junker haben meist einen dunklen Fleck vorn auf der Rückenflosse.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/344809034
+  source: iNaturalist
+  caption: Blaukopf-Junker, St. John (Amerikanische Jungferninseln)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Thalassoma bifasciatum"
+    url: https://www.fishbase.se/summary/Thalassoma-bifasciatum.html

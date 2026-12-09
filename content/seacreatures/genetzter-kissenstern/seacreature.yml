@@ -1,0 +1,38 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Genetzter Kissenstern
+english: Cushion Sea Star
+scientific: Oreaster reticulatus
+# Länge in cm (Durchmesser. Wikipedia: bis etwa 50 cm)
+length: 20-50
+size: bis 50 cm Durchmesser
+colors: [orange, braun, rot]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Fünf kurze, breite Arme an einer dicken, gewölbten Scheibe.
+  - Oberseite mit einem Netz aus Leisten und stumpfen Höckern.
+  - Erwachsene rot, orange, gelb oder braun; Jungtiere grünbraun gefleckt.
+
+behavior: >-
+  Erwachsene leben auf Sand und Korallenschutt, Jungtiere gut getarnt in Seegraswiesen.
+  Frisst Bodensatz, Algenbelag, Schwämme und kleine Tiere: Er stülpt dazu seinen Magen
+  nach außen.
+lookalikes: >-
+  Andere Seesterne der Riffe haben längere, schlankere Arme und keine so dicke Scheibe.
+caution: >-
+  Nicht aufheben und nicht mitnehmen. In Florida ist das Sammeln verboten.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/183793752
+  source: iNaturalist
+  caption: Genetzter Kissenstern, Laguna de Perlas (Nicaragua)
+  author: Andrea Caballero
+  license: CC BY-SA 4.0
+
+sources:
+  - title: "SeaLifeBase: Oreaster reticulatus"
+    url: https://www.sealifebase.se/summary/Oreaster-reticulatus.html
+  - title: "Wikipedia (en): Oreaster reticulatus"
+    url: https://en.wikipedia.org/wiki/Oreaster_reticulatus

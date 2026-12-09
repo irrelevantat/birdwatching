@@ -66,9 +66,10 @@ const LENGTH_HINT = 'Körperlänge in cm, z. B. 23 oder 43-56';
 
 /**
  * Liest eine Länge in cm (Körperlänge, Spannweite): 23, "ca. 23 cm", "43-56", "43–56 cm",
- * "7,1–10,2" oder [43, 56]. Liefert [min, max]. `hint` erklärt das Format in Fehlermeldungen.
+ * "7,1–10,2" oder [43, 56]. Liefert [min, max]. `hint` erklärt das Format in Fehlermeldungen,
+ * `max` ist die größte erlaubte Zahl, einschließlich (Schutz vor Tippfehlern wie 2300 statt 23).
  */
-export function parseLength(value, hint = LENGTH_HINT) {
+export function parseLength(value, hint = LENGTH_HINT, max = 400) {
   let a;
   let b;
   if (typeof value === 'number') {
@@ -83,7 +84,7 @@ export function parseLength(value, hint = LENGTH_HINT) {
   } else {
     throw new Error(`Erwartet eine ${hint}`);
   }
-  if (![a, b].every((n) => Number.isFinite(n) && n > 0 && n < 400)) throw new Error(`„${value}“ ist keine Länge (${hint})`);
+  if (![a, b].every((n) => Number.isFinite(n) && n > 0 && n <= max)) throw new Error(`„${value}“ ist keine Länge (${hint})`);
   if (a > b) [a, b] = [b, a];
   return [a, b];
 }

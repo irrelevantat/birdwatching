@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Vieraugen-Falterfisch
+english: Foureye Butterflyfish
+scientific: Chaetodon capistratus
+# Länge in cm (FishBase: höchstens 15 cm)
+length: 8-15
+colors: [weiß, gelb, schwarz]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Großer schwarzer, weiß gerandeter Augenfleck vor dem Schwanz.
+  - Dunkles Band verdeckt das echte Auge.
+  - Feine dunkle Linien laufen schräg über den hellen Körper.
+
+behavior: >-
+  Lebt an flachen Riffen, allein oder in festen Paaren. Frisst Krustenanemonen,
+  Röhrenwürmer, Gorgonien und Seescheiden. Lässt sich leicht beobachten.
+lookalikes: >-
+  Der Gebänderte Falterfisch (*Chaetodon striatus*) hat dunkle senkrechte Bänder und
+  keinen Augenfleck; *Chaetodon ocellatus* ist weiß mit gelben Flossen und hat nur einen
+  kleinen dunklen Fleck hinten an der Rückenflosse.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/421121012
+  source: iNaturalist
+  caption: Vieraugen-Falterfisch, Britische Jungferninseln
+  author: Dan Schofield
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Chaetodon capistratus"
+    url: https://www.fishbase.se/summary/Chaetodon-capistratus.html

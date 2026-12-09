@@ -1,17 +1,18 @@
 # Anleitung: Arten und Regionen pflegen
 
-Diese Anleitung erklärt, wie du neue Arten (Vögel, Schmetterlinge) und neue Regionen
+Diese Anleitung erklärt, wie du neue Arten (Vögel, Schmetterlinge, Meerestiere) und neue Regionen
 hinzufügst und welche Felder es gibt. Du brauchst dafür keinen Programmcode, nur einen
 Texteditor.
 
 - [So funktioniert die Seite](#so-funktioniert-die-seite)
-- [Tiergruppen: Vögel und Schmetterlinge](#tiergruppen-vögel-und-schmetterlinge)
+- [Tiergruppen: Vögel, Schmetterlinge, Meerestiere](#tiergruppen-vögel-schmetterlinge-meerestiere)
 - [Eine neue Art hinzufügen](#eine-neue-art-hinzufügen)
 - [Eine Art in eine weitere Region übernehmen](#eine-art-in-eine-weitere-region-übernehmen)
 - [Eine neue Region hinzufügen](#eine-neue-region-hinzufügen)
 - [Felder in bird.yml](#felder-in-birdyml)
 - [Felder in butterfly.yml](#felder-in-butterflyyml)
-- [Felder in region.yml und butterflies.yml](#felder-in-regionyml-und-butterfliesyml)
+- [Felder in seacreature.yml](#felder-in-seacreatureyml)
+- [Felder in region.yml, butterflies.yml und seacreatures.yml](#felder-in-regionyml-butterfliesyml-und-seacreaturesyml)
 - [Felder in site.yml](#felder-in-siteyml)
 - [„Vogel gesehen?“: Arten nach Ähnlichkeit sortieren](#vogel-gesehen-arten-nach-ähnlichkeit-sortieren)
 - [Texte schreiben (YAML-Tipps)](#texte-schreiben-yaml-tipps)
@@ -30,25 +31,28 @@ content/birds/<art>/bird.yml              Steckbrief eines Vogels
 content/birds/<art>/plate.svg             Zeichnung mit nummerierten Merkmalen
 content/butterflies/<art>/butterfly.yml   Steckbrief eines Schmetterlings
 content/butterflies/<art>/plate.svg       Zeichnung mit nummerierten Merkmalen
+content/seacreatures/<art>/seacreature.yml  Steckbrief eines Meerestiers (Zeichnung wie oben)
 content/regions/<region>/region.yml       Vögel der Region: Arten, Lebensräume, Orte, Jahreszeiten, Tipps, Quellen
 content/regions/<region>/butterflies.yml  Schmetterlinge der Region (gleiche Felder)
+content/regions/<region>/seacreatures.yml Meerestiere der Region (gleiche Felder)
 content/regions/<region>/map.svg          Karte der Region (optional, für alle Tiergruppen)
 ```
 
-- **Eine Art = ein Ordner** unter `content/birds/` (Vögel) oder
-  `content/butterflies/` (Schmetterlinge). Der Ordnername ist die *id* der Art (nur
+- **Eine Art = ein Ordner** unter `content/birds/` (Vögel), `content/butterflies/`
+  (Schmetterlinge) oder `content/seacreatures/` (Meerestiere). Der Ordnername ist die *id* der Art (nur
   Kleinbuchstaben, Ziffern und Bindestriche; ä → ae, ö → oe, ü → ue, ß → ss). Die id
   erscheint auch in der Adresse, z. B. `…/ometepe/arten/fischadler/`.
 - **Eine Region = ein Ordner** unter `content/regions/`. Darin steht je Tiergruppe
-  eine Datei: `region.yml` für die Vögel, `butterflies.yml` für die Schmetterlinge.
-  Jede Datei ergibt eigene Seiten (`…/ometepe/` und `…/schmetterlinge/ometepe/`).
+  eine Datei: `region.yml` für die Vögel, `butterflies.yml` für die Schmetterlinge,
+  `seacreatures.yml` für die Meerestiere. Jede Datei ergibt eigene Seiten (`…/ometepe/`,
+  `…/schmetterlinge/ometepe/`, `…/meerestiere/corn-islands/`).
 - Der **Steckbrief** einer Art (Namen, Merkmale, Verhalten, Zeichnung, Foto) gilt
   überall. Was nur für eine Region gilt (Name vor Ort, Status, Lebensraum, wo man
   sie findet), steht in der Regionsdatei. So kann dieselbe Art in mehreren Regionen
   vorkommen.
 
 Seiten einer Region (hier die Vögel; bei den Schmetterlingen steht `schmetterlinge/`
-davor, z. B. `…/schmetterlinge/ometepe/orte/#charco-verde-playa-venecia`):
+davor, bei den Meerestieren `meerestiere/`, z. B. `…/schmetterlinge/ometepe/orte/#charco-verde-playa-venecia`):
 
 | Seite | Adresse | Inhalt |
 | --- | --- | --- |
@@ -69,31 +73,32 @@ lädt bei jeder gespeicherten Änderung neu. Fehler erscheinen im Terminal und i
 Browser. Ist der Port belegt: `PORT=3000 npm run dev` (Windows PowerShell:
 `$env:PORT=3000; npm run dev`).
 
-## Tiergruppen: Vögel und Schmetterlinge
+## Tiergruppen: Vögel, Schmetterlinge, Meerestiere
 
-Oben auf jeder Seite wählt man die Tiergruppe: **Vögel** oder **Schmetterlinge**.
-Jede Tiergruppe hat eine eigene Übersicht (Vögel auf der Startseite, Schmetterlinge
-unter `…/schmetterlinge/`) und eigene Regionsseiten. **Gemischt wird nicht:** Eine
+Oben auf jeder Seite wählt man die Tiergruppe: **Vögel**, **Schmetterlinge** oder
+**Meerestiere**. Jede Tiergruppe hat eine eigene Übersicht (Vögel auf der Startseite,
+Schmetterlinge unter `…/schmetterlinge/`, Meerestiere unter `…/meerestiere/`) und eigene
+Regionsseiten. **Gemischt wird nicht:** Eine
 Seite zeigt nur Arten ihrer Tiergruppe, und eine Regionsdatei darf nur Arten aus dem
 passenden Ordner verwenden (`region.yml` → `content/birds/`, `butterflies.yml` →
-`content/butterflies/`). Sonst meldet der Build einen Fehler.
+`content/butterflies/`, `seacreatures.yml` → `content/seacreatures/`). Sonst meldet der Build einen Fehler.
 
 Auf den Seiten einer Region führt der Wechsel zur selben Region der anderen
 Tiergruppe; gibt es sie dort nicht, zur Übersicht der Tiergruppe. Die Zahl neben jeder
 Tiergruppe ist die Anzahl ihrer Arten (in dieser Region bzw. insgesamt). Gibt es nur
 eine Tiergruppe mit Regionen, entfällt die Auswahl.
 
-| | Vögel | Schmetterlinge |
-| --- | --- | --- |
-| Steckbriefe | `content/birds/<art>/bird.yml` | `content/butterflies/<art>/butterfly.yml` |
-| Regionsdatei | `content/regions/<region>/region.yml` | `content/regions/<region>/butterflies.yml` |
-| Artenliste in der Regionsdatei und bei den Orten | `birds` | `butterflies` |
-| Größe | `length` (Körperlänge) | `wingspan` (Spannweite) |
-| Suche | „Vogel gesehen?“ | „Schmetterling gesehen?“, im Menü „Falter gesehen?“ |
-| Adresse | `…/ometepe/` | `…/schmetterlinge/ometepe/` |
-| Befehle | ohne Zusatz | mit `--type schmetterlinge` |
+| | Vögel | Schmetterlinge | Meerestiere |
+| --- | --- | --- | --- |
+| Steckbriefe | `content/birds/<art>/bird.yml` | `content/butterflies/<art>/butterfly.yml` | `content/seacreatures/<art>/seacreature.yml` |
+| Regionsdatei | `content/regions/<region>/region.yml` | `content/regions/<region>/butterflies.yml` | `content/regions/<region>/seacreatures.yml` |
+| Artenliste in der Regionsdatei und bei den Orten | `birds` | `butterflies` | `seacreatures` |
+| Größe | `length` (Körperlänge) | `wingspan` (Spannweite) | `length` (Länge, bei Rochen die Breite) |
+| Suche | „Vogel gesehen?“ | „Schmetterling gesehen?“, im Menü „Falter gesehen?“ | „Meerestier gesehen?“, im Menü „Tier gesehen?“ |
+| Adresse | `…/ometepe/` | `…/schmetterlinge/ometepe/` | `…/meerestiere/corn-islands/` |
+| Befehle | ohne Zusatz | mit `--type schmetterlinge` | mit `--type meerestiere` |
 
-Ein Regionsordner darf deshalb nicht `schmetterlinge` heißen. Eine **neue
+Ein Regionsordner darf deshalb nicht `schmetterlinge` oder `meerestiere` heißen. Eine **neue
 Tiergruppe** (etwa Libellen) braucht einen Eintrag in `scripts/lib/kinds.mjs` (Ordner,
 Dateinamen, Größenklassen, Wörter auf der Seite, Beispiele für die Skripte), Vorlagen
 in `vorlagen/` und ihren Fotoordner (`content/<ordner>/*/photo.*` und `.photo-source`)
@@ -147,6 +152,18 @@ in `name` (bei `dryas-iulia`: Julia-Falter). Vorher in `content/butterflies/`
 nachsehen, ob es die Art schon gibt: Der Build erkennt doppelte Arten nur am
 Ordnernamen.
 
+**Meerestiere** mit `--type meerestiere`:
+
+```bash
+npm run neue-art -- "Atlantischer Tarpun" --type meerestiere --region corn-islands --group freiwasser
+```
+
+Das legt `content/seacreatures/atlantischer-tarpun/seacreature.yml` an (Vorlage
+`vorlagen/seacreature.yml`) und trägt die Art in
+`content/regions/corn-islands/seacreatures.yml` unter `seacreatures` ein. Ordnername ist
+der deutsche Name; hat eine Art keinen gebräuchlichen deutschen Namen (bei vielen
+Rifffischen), den wissenschaftlichen Namen verwenden, z. B. `sparisoma-viride`.
+
 ## Eine Art in eine weitere Region übernehmen
 
 Gibt es die Art schon, trägt derselbe Befehl sie nur in die Region ein:
@@ -157,7 +174,7 @@ npm run neue-art -- fischadler --region neusiedler-see --group wasser
 
 Danach in der `region.yml` der Region `local`, `status`, `abundance` und `text`
 anpassen. Für Schmetterlinge wieder mit `--type schmetterlinge` (Eintrag in
-`butterflies.yml`).
+`butterflies.yml`), für Meerestiere mit `--type meerestiere` (`seacreatures.yml`).
 
 ## Eine neue Region hinzufügen
 
@@ -188,7 +205,9 @@ legt `butterflies.yml` (Vorlage `vorlagen/butterflies.yml`) im Ordner der Region
 auch wenn es dort schon eine `region.yml` gibt; der Name der Region wird übernommen.
 Eine vorhandene `map.svg` gilt für beide Tiergruppen; die Orte und ihre Positionen
 (`pin`) stehen in jeder Datei für sich. Eine Region kann auch nur Schmetterlinge haben
-(nur `butterflies.yml` im Ordner).
+(nur `butterflies.yml` im Ordner). **Meerestiere** genauso mit
+`npm run neue-region -- corn-islands --type meerestiere` (Datei `seacreatures.yml`,
+Vorlage `vorlagen/seacreatures.yml`).
 
 ## Felder in bird.yml
 
@@ -250,10 +269,28 @@ Wie in der `bird.yml` (`name`, `title`, `english`, `scientific`, `size`, `colors
 
 Statt „Rufe bei xeno-canto“ steht im Steckbrief ein Link „Art bei iNaturalist“.
 
-## Felder in region.yml und butterflies.yml
+## Felder in seacreature.yml
 
-Beide Dateien haben dieselben Felder. In der `butterflies.yml` heißt die Artenliste
-`butterflies` statt `birds`, ebenso bei den Orten (`places.sites[].butterflies`).
+Für Fische, Haie, Rochen, Schildkröten, Meeressäuger, Krebse, Stachelhäuter, Weichtiere
+und Korallen. Wie in der `bird.yml` (`name`, `title`, `english`, `scientific`, `size`,
+`colors`, `iucn`, `marks`, `behavior`, `lookalikes`, `photo`, `photo_search`,
+`illustration`, `links`, `sources`), dazu bzw. anders:
+
+| Feld | Pflicht | Bedeutung |
+| --- | --- | --- |
+| `name` | ja | Deutscher Name. Viele Rifffische haben keinen gebräuchlichen; dann den wissenschaftlichen Namen eintragen (erscheint kursiv). |
+| `length` | | Länge in cm: `30` oder `25-40`, bis 1000. Fische und Haie von der Schnauze bis zum Schwanzende, Rochen von Flossenspitze zu Flossenspitze, Schildkröten Panzerlänge, Krabben Panzerbreite, Korallen und Seefächer die Größe einer Kolonie. Ab 2 m zeigt das Kärtchen Meter („2,5–6,1 m“). Am besten übliche Größen bis zur Höchstlänge (z. B. aus FishBase) und die Quelle als Kommentar darüber. Zählt bei „Meerestier gesehen?“. |
+| `size` | | Wie bei Vögeln. Bei Rochen etwa `0,9–2 m breit`. |
+| `colors` | | Auffällige Farben, gleiche Farbliste wie bei Vögeln. Violett gibt es nicht: dann `blau` (und eventuell `rot`). |
+| `caution` | | Absatz „Vorsicht“: Giftstacheln, Nesseln, Bisse, was man nicht anfassen sollte. |
+
+Statt „Rufe bei xeno-canto“ steht im Steckbrief ein Link „Art bei iNaturalist“.
+
+## Felder in region.yml, butterflies.yml und seacreatures.yml
+
+Alle drei Dateien haben dieselben Felder. In der `butterflies.yml` heißt die Artenliste
+`butterflies` statt `birds`, ebenso bei den Orten (`places.sites[].butterflies`), in der
+`seacreatures.yml` entsprechend `seacreatures`.
 
 Allgemein:
 
@@ -330,14 +367,15 @@ Seiten „Weitere Arten“ und „Bilder & Quellen“:
 | `footer` | Text der Fußzeile auf allen Seiten. |
 | `repo_url` | Link „Quelltext auf GitHub“ in der Fußzeile (löschen = kein Link). |
 | `fonts_note` | Hinweis zu den Schriften auf der Seite „Bilder & Quellen“ jeder Region. |
-| `animals` | Texte je Tiergruppe, unter `voegel:` und `schmetterlinge:` (siehe unten). |
+| `animals` | Texte je Tiergruppe, unter `voegel:`, `schmetterlinge:` und `meerestiere:` (siehe unten). |
 
-Felder unter `animals.voegel` und `animals.schmetterlinge` (alle optional):
+Felder unter `animals.voegel`, `animals.schmetterlinge` und `animals.meerestiere` (alle optional):
 
 | Feld | Bedeutung |
 | --- | --- |
-| `title`, `eyebrow`, `lead` | Kopf der Übersicht der Tiergruppe. `title` (Standard „Vogelführer“ bzw. „Schmetterlingsführer“) steht auch oben links auf jeder Seite der Tiergruppe (Link zur Übersicht). |
-| `label` | Name in der Auswahl oben (Standard „Vögel“ bzw. „Schmetterlinge“). |
+| `title`, `eyebrow`, `lead` | Kopf der Übersicht der Tiergruppe. `title` (Standard „Vogelführer“, „Schmetterlingsführer“ bzw. „Meeresführer“) steht auch oben links auf jeder Seite der Tiergruppe (Link zur Übersicht). |
+| `label` | Name in der Auswahl oben (Standard „Vögel“, „Schmetterlinge“ bzw. „Meerestiere“). |
+| `short` | Kurzer Name in der Auswahl auf schmalen Bildschirmen (Standard „Vögel“, „Falter“ bzw. „Meer“; wer `label` ändert, ohne `short` anzugeben, sieht überall `label`). |
 | `regions_title` | Überschrift über den Regionen (Standard „Regionen“). |
 | `description` | Beschreibung der Übersicht für Suchmaschinen. |
 | `species_intro` | Absatz unter „Über *Region*“ auf der Hauptseite jeder Region (eine Region kann ihn mit eigenem `species_intro` ersetzen). |
@@ -364,9 +402,9 @@ dabei. Teilweise zählen:
 | Angabe | passt | zählt teilweise | Daten |
 | --- | --- | --- | --- |
 | Farben | Art hat die Farbe | eine ähnliche Farbe (z. B. Grün statt Blau, Grau statt Weiß) | `colors` im Steckbrief |
-| Größe | Größe liegt in der Größenklasse | etwas größer oder kleiner, je näher, desto mehr | `length` bzw. `wingspan` im Steckbrief |
+| Größe | Größe liegt in der Größenklasse | etwas größer oder kleiner, je näher, desto mehr | `length` (Vögel, Meerestiere) bzw. `wingspan` im Steckbrief |
 | Lebensraum | Art gehört zum Lebensraum | – (sonst deutlich weiter hinten) | `groups` und `group` in der Regionsdatei |
-| Ort | Art steht beim Ort unter `birds` bzw. `butterflies` | Art ist typisch für einen angrenzenden Ort; Arten ohne festen Ort liegen in der Mitte | `places.sites` und `near` in der Regionsdatei |
+| Ort | Art steht beim Ort unter `birds`, `butterflies` bzw. `seacreatures` | Art ist typisch für einen angrenzenden Ort; Arten ohne festen Ort liegen in der Mitte | `places.sites` und `near` in der Regionsdatei |
 | Monat | Art ist in dem Monat da | der Monat direkt davor oder danach | `months` in der Regionsdatei (ohne Angabe ganzjährig) |
 | Häufigkeit | Art hat in der Region diese Häufigkeit | die Stufe direkt daneben (z. B. „häufig“ statt „sehr häufig“); Arten ohne Angabe liegen in der Mitte | `abundance` in der Regionsdatei |
 
@@ -391,6 +429,14 @@ Bläuling (bis 4 cm), Kohlweißling (4–6 cm), Schwalbenschwanz (6–8 cm), Han
 gemeldet wurden (`places.sites[].butterflies`). `months` nur angeben, wenn eine Art
 sicher nicht ganzjährig fliegt: Fehlende Fundmonate heißen meist nur, dass dann
 niemand fotografiert hat.
+
+Bei den Meerestieren heißt das Feld **„Meerestier gesehen?“** (im Menü „Tier
+gesehen?“), auf der Seite „Orte“ „Hier ein Meerestier gesehen?“. Die Größe (`length`)
+wird verglichen mit Finger (bis 10 cm), Hand (10–25 cm), Unterarm (25–50 cm), Arm
+(50–100 cm), Mensch (1–2 m) und „Riesig“ (über 2 m). Wie bei
+den Schmetterlingen gilt: `months` nur angeben, wenn eine Art sicher nicht das ganze
+Jahr da ist; die Monate der Meldungen zeigen meist nur, wann Taucher mit Kamera da
+waren.
 
 ## Texte schreiben (YAML-Tipps)
 

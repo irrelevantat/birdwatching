@@ -1,0 +1,36 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Grauer Kaiserfisch
+english: Gray Angelfish
+scientific: Pomacanthus arcuatus
+# Länge in cm (FishBase: häufig 45 cm, höchstens 60 cm)
+length: 30-60
+colors: [grau, schwarz, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Hoher, scheibenförmiger Körper, grau mit dunklen Schuppenflecken.
+  - Maul hellgrau bis weiß.
+  - Schwanzflosse gerade abgeschnitten, mit hellem Rand.
+  - Jungtiere schwarz mit senkrechten gelben Bändern.
+
+behavior: >-
+  Häufig an Korallenriffen, allein oder in festen Paaren, die ein Wohngebiet teilen.
+  Frisst vor allem Schwämme, dazu Seescheiden, Algen und Weichkorallen. Gilt als
+  zutraulich gegenüber Tauchern; Jungtiere putzen andere Fische.
+lookalikes: >-
+  Der Franzosen-Kaiserfisch (*Pomacanthus paru*) ist schwarz mit gelb gerandeten
+  Schuppen und hat einen gelben Ring um das Auge. Auch seine Jungtiere sind schwarz-gelb
+  gebändert.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/177369451
+  source: iNaturalist
+  caption: Grauer Kaiserfisch, Florida (USA)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Pomacanthus arcuatus"
+    url: https://www.fishbase.se/summary/Pomacanthus-arcuatus.html

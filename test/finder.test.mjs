@@ -8,7 +8,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import YAML from 'yaml';
 import { parseColor, parseLength, parseAbundance, lengthLabel, siteNeighbours, siteSlugs, COLORS, ABUNDANCES, SIZE_CLASSES } from '../scripts/lib/finder.mjs';
-import { BUTTERFLY_SIZES } from '../scripts/lib/kinds.mjs';
+import { BUTTERFLY_SIZES, SEA_SIZES } from '../scripts/lib/kinds.mjs';
 import { build } from '../scripts/build.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -62,6 +62,9 @@ test('lengths are parsed from numbers, ranges and text', () => {
   assert.deepEqual(parseLength('9,5'), [9.5, 9.5]);
   assert.throws(() => parseLength('Spannweite 150 cm'), /keine Länge/);
   assert.throws(() => parseLength(0), /keine Länge/);
+  // Die Obergrenze selbst ist erlaubt, darüber ist es ein Tippfehler
+  assert.deepEqual(parseLength('400-1000', 'Länge', 1000), [400, 1000]);
+  assert.throws(() => parseLength(1001, 'Länge', 1000), /keine Länge/);
   assert.equal(lengthLabel([23, 23]), 'ca. 23 cm');
   assert.equal(lengthLabel([43, 56]), '43–56 cm');
 });
@@ -415,4 +418,63 @@ test('the real Ometepe butterfly page ranks sensibly', () => {
   // Am Weg zur Cascada San Ramón steht der Morphofalter vorn (dort drei der zehn Funde)
   const sanRamon = places.findIndex((p) => p.name.startsWith('san-ramon'));
   assert.ok(rank({ site: sanRamon, colors: ['blau'] })[0] === 'morpho-helenor');
+});
+
+test('the real Corn Islands sea creature page ranks sensibly', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'meer-finder-'));
+  const result = build({ root: ROOT, out: path.join(out, '_site') });
+  assert.ok(result.ok);
+  const html = fs.readFileSync(path.join(result.out, 'meerestiere', 'corn-islands', 'index.html'), 'utf8');
+  const attr = (tag, name) => (new RegExp(`\\s${name}="([^"]*)"`).exec(tag) || [])[1];
+  const nums = (s) => (s == null ? null : s.split(' ').filter(Boolean).map(Number));
+  const words = (s) => (s ? s.split(' ').filter(Boolean) : null);
+  const species = [...html.matchAll(/<article class="bird"[^>]*>/g)].map(([tag]) => ({
+    id: attr(tag, 'id'),
+    months: nums(attr(tag, 'data-months')),
+    len: nums(attr(tag, 'data-len')),
+    colors: words(attr(tag, 'data-colors')),
+    groups: words(attr(tag, 'data-groups')),
+    sites: nums(attr(tag, 'data-sites')) || [],
+  }));
+  const guide = YAML.parse(fs.readFileSync(path.join(ROOT, 'content/regions/corn-islands/seacreatures.yml'), 'utf8'));
+  assert.equal(species.length, guide.seacreatures.length);
+  assert.ok(species.every((b) => b.len && b.colors && b.groups), 'jede Art hat Länge, Farben und Lebensraum');
+  // Keine Monate: die Meldungen zeigen, wann Taucher da waren, nicht wann die Tiere da sind
+  assert.ok(species.every((b) => !b.months));
+  const places = [...html.matchAll(/<button type="button" data-o="([^"]+)" data-i="(\d+)" data-near="([^"]*)"/g)].map((m) => ({ name: m[1], near: nums(m[3]) }));
+  assert.deepEqual(places.map((p) => p.name), ['little-corn', 'big-corn', 'weiter-draussen']);
+  const habitats = Object.fromEntries(
+    [...html.matchAll(/<button type="button" data-l="([^"]+)"[^>]*>([^<]*)<\/button>/g)].map((m) => [m[1], { label: m[2].replace(/&amp;/g, '&') }]),
+  );
+  assert.deepEqual(Object.keys(habitats), guide.groups.map((g) => g.id));
+  // Größen nach der Länge, von fingerlang bis riesig
+  const sizeBtns = [...html.matchAll(/<button type="button" data-s="([a-z]+)" data-min="[\d.]+" data-max="[\d.]+" data-say="([^"]+)"/g)].map((m) => [m[1], m[2]]);
+  assert.deepEqual(sizeBtns, SEA_SIZES.map((c) => [c.id, c.say]));
+  const ctx = { places, colors: palette, habitats };
+  const sea = (id) => SEA_SIZES.find((c) => c.id === id);
+  const rank = (q) =>
+    species
+      .map((b, i) => ({ id: b.id, i, r: VF.rate(b, q, ctx) }))
+      .sort((a, b) => b.r.score - a.r.score || a.i - b.i)
+      .map((x) => x.id);
+  const tier = (id, q) => VF.rate(species.find((b) => b.id === id), q, ctx).tier;
+
+  // Blau, handlang, am Riff: Blaukopf und Blauer Doktorfisch
+  assert.deepEqual(rank({ colors: ['blau'], size: sea('hand'), habitat: 'riff' }).slice(0, 2).sort(), ['blauer-doktorfisch', 'blaukopf-junker']);
+  // Riesig und grau im Freiwasser: Hammerhai, Tümmler und Barrakuda
+  assert.deepEqual(rank({ size: sea('riesig'), colors: ['grau'], habitat: 'freiwasser' }).slice(0, 3).sort(), ['grosser-barrakuda', 'grosser-hammerhai', 'grosser-tuemmler']);
+  // Menschengroß und braun auf dem Sand: Ammenhai und Stechrochen
+  assert.deepEqual(rank({ size: sea('mensch'), colors: ['braun'], habitat: 'sand' }).slice(0, 2).sort(), ['amerikanischer-stechrochen', 'atlantischer-ammenhai']);
+  // Rot und orange, unterarmlang: der Kissenstern
+  assert.equal(rank({ colors: ['rot', 'orange'], size: sea('unterarm') })[0], 'genetzter-kissenstern');
+  // Rot-weiß und fingerlang: die Scherengarnele
+  assert.equal(rank({ colors: ['rot', 'weiss'], size: sea('finger') })[0], 'gebaenderte-scherengarnele');
+  // Am Ufer passen nur die beiden Krabben gut
+  const shore = rank({ habitat: 'ufer' });
+  assert.deepEqual(shore.slice(0, 2), ['blaue-landkrabbe', 'rote-klippenkrabbe']);
+  assert.equal(tier(shore[2], { habitat: 'ufer' }), 2);
+  // „Weiter draußen“: zuerst die Arten, die dort typisch sind
+  const far = guide.places.sites[2];
+  assert.equal(far.name, 'Weiter draußen');
+  assert.deepEqual(rank({ site: 2 }).slice(0, far.seacreatures.length).sort(), [...far.seacreatures].sort());
 });

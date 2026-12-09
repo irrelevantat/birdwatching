@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Königs-Feenbarsch
+english: Fairy Basslet
+scientific: Gramma loreto
+# Länge in cm (FishBase: höchstens 8 cm)
+length: 5-8
+colors: [blau, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Vorderhälfte violett, Hinterhälfte leuchtend gelb.
+  - Dunkler Fleck vorn auf der Rückenflosse.
+  - Schräger dunkler Strich durch das Auge.
+
+behavior: >-
+  Lebt in Höhlen und unter Überhängen und schwimmt mit dem Bauch zur Unterlage: Unter
+  einem Überhang steht er deshalb kopfüber. Zieht sich bei Gefahr in Spalten zurück. Die
+  Männchen bewachen die Eier in kleinen Löchern.
+lookalikes: >-
+  Der Spanische Schweinslippfisch ist ähnlich gefärbt, wird aber viel größer (bis 40 cm)
+  und hat einen spitzen Kopf ohne Augenstrich.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/525221328
+  source: iNaturalist
+  caption: Königs-Feenbarsch, St. Thomas (Amerikanische Jungferninseln)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Gramma loreto"
+    url: https://www.fishbase.se/summary/Gramma-loreto.html
