@@ -1,0 +1,37 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Weißer Grunzer
+english: White Grunt
+scientific: Haemulon plumierii
+# Länge in cm (FishBase: häufig 30 cm, höchstens 53 cm)
+length: 25-53
+colors: [gelb, blau, grau]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Kopf mit vielen schmalen, blauen und gelben Wellenlinien.
+  - "Körper hell, Schuppen mit bläulicher Mitte: wirkt fein gesprenkelt."
+  - Innenseite des Mauls rot (beim „Küssen“ zu sehen).
+
+behavior: >-
+  Steht tagsüber in dichten Trupps an Fleckenriffen, bei Korallenblöcken oder über Sand,
+  Jungtiere im Seegras. Frisst Krebse, kleine Weichtiere und kleine Fische. Rivalen
+  drücken sich mit weit offenem Maul gegeneinander („Küssen“).
+lookalikes: >-
+  Andere Grunzer haben deutliche Längsstreifen, etwa der Französische Grunzer (*Haemulon
+  flavolineatum*, gelbe Schrägstreifen) und der Blaustreifen-Grunzer (*H. sciurus*,
+  blaue Streifen auf Gelb).
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/430514870
+  source: iNaturalist
+  caption: Weißer Grunzer, Cozumel (Mexiko)
+  author: Chris Spain
+  license: CC0
+
+sources:
+  - title: "FishBase: Haemulon plumierii"
+    url: https://www.fishbase.se/summary/Haemulon-plumierii.html
+  - title: "reeflex.net: Haemulon plumierii (deutscher Name)"
+    url: https://reeflex.net/tiere/3486_Haemulon_plumierii.htm

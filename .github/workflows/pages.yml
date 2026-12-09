@@ -45,6 +45,8 @@ jobs:
             content/birds/*/.photo-source
             content/butterflies/*/photo.*
             content/butterflies/*/.photo-source
+            content/seacreatures/*/photo.*
+            content/seacreatures/*/.photo-source
           key: photos-${{ github.run_id }}
           restore-keys: photos-
 
@@ -54,8 +56,8 @@ jobs:
       - name: Cache mit dem Repository abgleichen
         if: github.event_name != 'pull_request'
         run: |
-          git checkout -- content/birds content/butterflies
-          for d in content/birds/*/ content/butterflies/*/; do
+          git checkout -- content/birds content/butterflies content/seacreatures
+          for d in content/birds/*/ content/butterflies/*/ content/seacreatures/*/; do
             if [ -z "$(git ls-files -- "$d")" ]; then
               rm -rf -- "$d"
             elif [ -n "$(git ls-files -- "${d}photo.*")" ]; then

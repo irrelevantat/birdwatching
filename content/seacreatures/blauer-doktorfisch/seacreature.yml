@@ -1,0 +1,35 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Blauer Doktorfisch
+english: Blue Tang
+scientific: Acanthurus coeruleus
+# Länge in cm (FishBase: häufig 25 cm, höchstens 39 cm)
+length: 15-39
+colors: [blau, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Hoher, seitlich flacher Körper, ganz blau mit feinen dunklen Längslinien.
+  - Heller Dorn an der Schwanzwurzel, scharf wie ein Skalpell.
+  - Jungtiere leuchtend gelb; halbwüchsige blau mit gelbem Schwanz.
+
+behavior: >-
+  Lebt an Korallenriffen und auf bewachsenem oder felsigem Grund in Küstennähe, in
+  kleinen Gruppen. Nur tagsüber aktiv und frisst ausschließlich Algen.
+lookalikes: >-
+  Die beiden anderen Doktorfische der Karibik (*Acanthurus chirurgus* und *A. tractus*)
+  sind graubraun statt blau.
+caution: >-
+  Den Dorn an der Schwanzwurzel nicht anfassen: Er schneidet tief.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/418651426
+  source: iNaturalist
+  caption: Blauer Doktorfisch, Bonaire
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Acanthurus coeruleus"
+    url: https://www.fishbase.se/summary/Acanthurus-coeruleus.html

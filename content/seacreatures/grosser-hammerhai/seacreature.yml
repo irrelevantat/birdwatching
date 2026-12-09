@@ -1,0 +1,40 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Großer Hammerhai
+english: Great Hammerhead
+scientific: Sphyrna mokarran
+# Länge in cm (FishBase: häufig 3,7 m, höchstens 6,1 m)
+length: 250-610
+colors: [grau]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: CR
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Hammerförmiger Kopf mit fast gerader Vorderkante und einer Kerbe in der Mitte.
+  - Sehr hohe, sichelförmige erste Rückenflosse.
+  - Oberseite grau bis graubraun, Bauch weiß.
+
+behavior: >-
+  Lebt in Küstennähe und auf offener See, über Inselsockeln, in Kanälen und Lagunen, oft
+  nahe am Grund oder am Riff in 1–80 m Tiefe. Frisst am liebsten Rochen, dazu
+  Zackenbarsche, Welse, andere Fische, Krebse und Tintenfische.
+lookalikes: >-
+  Andere Hammerhaie (etwa der Bogenstirn-Hammerhai, *Sphyrna lewini*) haben eine
+  gebogene Kopfvorderkante und eine niedrigere erste Rückenflosse. Andere große Haie
+  haben keinen Hammerkopf.
+caution: >-
+  Gilt als potenziell gefährlich; Unfälle mit Menschen lassen sich ihm aber kaum sicher
+  zuordnen (FishBase). Ruhig bleiben, Abstand halten, nicht hinterherschwimmen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/471864941
+  source: iNaturalist
+  caption: Großer Hammerhai, Grand Cayman
+  author: Dan Schofield
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Sphyrna mokarran"
+    url: https://www.fishbase.se/summary/Sphyrna-mokarran.html

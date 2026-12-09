@@ -1,0 +1,40 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Atlantischer Diademseeigel
+english: Long-spined Sea Urchin
+scientific: Diadema antillarum
+# Länge in cm (Durchmesser mit Stacheln (geschätzt aus der Stachellänge, Wikipedia))
+length: 20-60
+size: Stacheln meist 10–12 cm, bis 30 cm
+colors: [schwarz]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Sehr lange, dünne, schwarze Stacheln.
+  - Kleines rundes Gehäuse, viel kleiner als der Stachelkranz.
+  - Jungtiere mit hell und dunkel gebänderten Stacheln.
+
+behavior: >-
+  Lebt in 1–10 m Tiefe an Korallenriffen und Felsen, auch im Seegras; tagsüber in
+  Spalten verkeilt, sodass nur die Stacheln herausschauen. Weidet nachts Algen ab und
+  hält damit die Riffe frei. 1983 starben in der ganzen Karibik über 97 % der Tiere,
+  2022 gab es ein neues Massensterben.
+lookalikes: >-
+  Andere Seeigel der Region haben kurze Stacheln (meist 1–3 cm).
+caution: >-
+  Die Stacheln dringen leicht in die Haut, brechen ab und schmerzen. Im Flachwasser
+  nicht auf Felsen und Korallen stehen; am Ufer helfen Badeschuhe.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/369395671
+  source: iNaturalist
+  caption: Atlantischer Diademseeigel, Puerto Rico
+  author: Alex Doyle
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Diadema antillarum"
+    url: https://www.sealifebase.se/summary/Diadema-antillarum.html
+  - title: "Wikipedia (en): Diadema antillarum"
+    url: https://en.wikipedia.org/wiki/Diadema_antillarum

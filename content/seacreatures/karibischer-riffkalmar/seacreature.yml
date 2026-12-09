@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Karibischer Riffkalmar
+english: Caribbean Reef Squid
+scientific: Sepioteuthis sepioidea
+# Länge in cm (Mantellänge ohne Arme. SeaLifeBase: höchstens 20 cm)
+length: 10-20
+colors: [braun, blau]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Breiter Flossensaum entlang des ganzen Körpers.
+  - Große Augen, oft blaugrün schimmernd.
+  - Acht kurze Arme und zwei längere Fangarme.
+  - Wechselt in Sekunden Farbe und Muster.
+
+behavior: >-
+  Lebt im flachen Wasser über Riffen und Seegras und schwimmt oft in kleinen Gruppen
+  nebeneinander. Frisst Garnelen und kleine Fische.
+lookalikes: >-
+  Kraken, etwa der Karibische Riffkrake (*Octopus briareus*), haben keinen Flossensaum
+  und kriechen am Grund.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/382542455
+  source: iNaturalist
+  caption: Karibischer Riffkalmar, St. John (Amerikanische Jungferninseln)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Sepioteuthis sepioidea"
+    url: https://www.sealifebase.se/summary/Sepioteuthis-sepioidea.html

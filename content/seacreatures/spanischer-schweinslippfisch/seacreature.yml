@@ -1,0 +1,34 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Spanischer Schweinslippfisch
+english: Spanish Hogfish
+scientific: Bodianus rufus
+# Länge in cm (FishBase: häufig 28 cm, höchstens 40 cm)
+length: 20-40
+colors: [blau, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Vorderer Rücken violett bis blau, scharf abgegrenzt.
+  - Übriger Körper und Flossen leuchtend gelb.
+  - Spitzer Kopf.
+
+behavior: >-
+  Lebt an Fels- und Korallenriffen und frisst Schlangensterne, Krebse, Weichtiere und
+  Seeigel. Jungtiere putzen größere Fische. Die Fische sind zuerst Weibchen; ein
+  Männchen lebt mit mehreren kleineren Weibchen zusammen.
+lookalikes: >-
+  Der Königs-Feenbarsch hat eine ähnliche Farbaufteilung, wird aber nur 8 cm lang und
+  hat einen dunklen Augenstrich.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/327676336
+  source: iNaturalist
+  caption: Spanischer Schweinslippfisch, Florida (USA)
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Bodianus rufus"
+    url: https://www.fishbase.se/summary/Bodianus-rufus.html

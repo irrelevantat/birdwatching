@@ -1,0 +1,40 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Karibik-Languste
+english: Caribbean Spiny Lobster
+scientific: Panulirus argus
+# Länge in cm (SeaLifeBase: häufig 20 cm, höchstens 45 cm)
+length: 20-45
+colors: [braun, gelb]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Zwei sehr lange, stachelige Antennen; keine Scheren.
+  - Zwei kräftige, nach vorn gebogene Hörner über den Augen.
+  - Zwei große, gelbliche Flecken oben auf dem zweiten Hinterleibsring, kleinere auf den
+    übrigen.
+  - Beine längs gestreift.
+
+behavior: >-
+  Lebt zwischen Felsen, an Riffen und im Seegras, überall dort, wo sie Schutz findet.
+  Tagsüber sitzt sie in Spalten, oft mehrere zusammen; dann schauen nur die Antennen
+  heraus. Im Herbst wandern Langusten in langen Reihen, jede berührt mit den Antennen
+  die vordere.
+lookalikes: >-
+  Die Fleckenlanguste (*Panulirus guttatus*) ist dunkel mit vielen weißen Punkten und
+  bleibt kleiner.
+caution: >-
+  Die Languste ist ein wichtiger Fang der Inselfischer. Nicht anfassen; ob gerade
+  Schonzeit ist, weiß das Tauchcenter.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/197074202
+  source: iNaturalist
+  caption: Karibik-Languste, Roatán (Honduras)
+  author: John Matthew Erickson
+  license: CC BY 4.0
+
+sources:
+  - title: "SeaLifeBase: Panulirus argus"
+    url: https://www.sealifebase.se/summary/Panulirus-argus.html

@@ -1,0 +1,61 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Gelbschwanz-Schnapper" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#dfeaee"/>
+  <path d="M80 86 C92 76 110 72 130 72 C156 73 180 80 198 92 L205 100 L90 87 Z" fill="#f0d968" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M140 128 C150 139 172 138 192 120 L200 112 L144 126 Z" fill="#f2e3a0" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M202 100 C226 88 256 66 293 45 C279 72 261 94 241 106 C261 118 279 140 293 167 C256 146 226 124 202 112 Z" fill="#f2cc1c" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M25 114 C38 98 64 86 100 82 C140 78 178 84 202 96 L207 99 L207 112 C190 121 160 132 120 134 C80 136 46 128 25 117 Z" fill="#f2cc1c"/>
+  <path d="M25.0 116.9 L58.0 113.8 L70.5 113.0 L109.0 112.6 L182.0 110.8 L206.5 110.6 L206.5 112.3 L196.0 117.2 L182.5 122.4 L169.0 126.5 L157.5 129.2 L144.5 131.6 L131.0 133.2 L116.5 134.1 L105.0 134.3 L91.0 133.7 L78.0 132.4 L65.5 130.4 L54.0 127.8 L43.0 124.6 L33.5 121.0 L25.0 117.0 Z" fill="#f6f7f3"/>
+  <path d="M25.5 113.4 L32.0 106.8 L39.0 101.5 L47.0 96.8 L56.5 92.4 L66.5 88.8 L78.0 85.7 L90.5 83.3 L104.0 81.6 L118.5 80.8 L133.0 80.9 L147.0 81.8 L160.5 83.5 L175.5 86.6 L187.0 89.9 L199.5 94.8 L206.5 98.7 L206.5 100.5 L182.5 102.0 L105.5 107.8 L70.5 110.0 L60.0 110.4 L25.5 113.7 Z" fill="#a8b8de"/>
+  <ellipse cx="105" cy="88" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="119" cy="88.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="128" cy="86" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="143" cy="87.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="148" cy="86.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="162" cy="88.2" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="102" cy="94.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="116" cy="95.0" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="125" cy="92.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="140" cy="94.0" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="145" cy="93.0" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="159" cy="94.7" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="172" cy="92.9" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="181" cy="93.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="103" cy="101.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="112" cy="99" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="127" cy="100.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="132" cy="99.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="146" cy="101.2" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="159" cy="99.4" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <ellipse cx="181" cy="98.5" rx="2.7" ry="2.2" fill="#f2d02a"/>
+  <path d="M207 112 C190 121 160 132 120 134 C80 136 46 128 25 117 L25 114 C38 98 64 86 100 82 C140 78 178 84 202 96 L207 99" fill="none" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M84 131 C88 141 96 147 106 149 C104 141 100 135 94 131 Z" fill="#f3eab4" stroke="#1d2823" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M88 117 C98 111 113 111 123 114 C113 121 98 123 88 117 Z" fill="#f1f1e6" stroke="#1d2823" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M25 115.5 L37 117.5" stroke="#1d2823" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M72 92 C78 104 79 118 74 128" fill="none" stroke="#1d2823" stroke-width=".9" stroke-linecap="round" opacity=".55"/>
+  <circle cx="50" cy="106" r="4.8" fill="#ffffff" stroke="#1d2823" stroke-width="1.2"/>
+  <circle cx="50" cy="106" r="2.50" fill="#1d2823"/>
+  <g class="mk">
+    <line x1="124" y1="192" x2="124" y2="109" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="124" y1="192" x2="124" y2="109" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="124" cy="109" r="3.6" fill="#ffffff"/>
+    <circle cx="124" cy="109" r="2.2" fill="#1d2823"/>
+    <circle cx="124" cy="192" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="124" y="196" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="250" y1="202" x2="262" y2="137" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="250" y1="202" x2="262" y2="137" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="262" cy="137" r="3.6" fill="#ffffff"/>
+    <circle cx="262" cy="137" r="2.2" fill="#1d2823"/>
+    <circle cx="250" cy="202" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="250" y="206" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="136" y1="34" x2="132" y2="90" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="136" y1="34" x2="132" y2="90" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="132" cy="90" r="3.6" fill="#ffffff"/>
+    <circle cx="132" cy="90" r="2.2" fill="#1d2823"/>
+    <circle cx="136" cy="34" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="136" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+</svg>

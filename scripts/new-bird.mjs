@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 // Legt eine neue Art an (Ordner content/birds/<id>/ mit bird.yml aus der Vorlage,
-// bei --type schmetterlinge content/butterflies/<id>/butterfly.yml) und trägt sie auf
-// Wunsch gleich in eine Region ein.
+// bei --type schmetterlinge content/butterflies/<id>/butterfly.yml, bei --type meerestiere
+// content/seacreatures/<id>/seacreature.yml) und trägt sie auf Wunsch gleich in eine Region ein.
 //
 //   npm run neue-art -- "Kahnschnabel"
 //   npm run neue-art -- "Kahnschnabel" --region ometepe --group wasser
 //   npm run neue-art -- "Kahnschnabel" --english "Boat-billed Heron" --scientific "Cochlearius cochlearius"
 //   npm run neue-art -- "Heliconius hecale" --type schmetterlinge --region ometepe --group garten-waldrand
+//   npm run neue-art -- "Atlantischer Tarpun" --type meerestiere --region corn-islands --group freiwasser
 //
 // --group ist der Lebensraum (eine id unter „groups“ in der Regionsdatei). Weitere Lebensräume
 // danach dort als Liste ergänzen: group: [wasser, himmel]

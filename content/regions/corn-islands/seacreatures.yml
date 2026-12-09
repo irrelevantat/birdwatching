@@ -1,0 +1,736 @@
+# Meerestiere rund um die Corn Islands. Alle Felder sind in ANLEITUNG.md erklärt.
+# Gleiche Region wie region.yml (Vögel); die Karte map.svg gilt für beide.
+# Texte dürfen *kursiv*, **fett** und [Links](https://example.org) enthalten.
+#
+# Zahlen „Meldungen“: Beobachtungen bei iNaturalist im Rechteck 12,05–12,40° N,
+# 82,85–83,20° W (Abruf 09.12.2026). „Little Corn“ und „Big Corn“ schließen das Wasser
+# bis etwa 2 km vor der Küste ein, „weiter draußen“ ist alles übrige.
+
+name: Corn Islands
+title: Meerestiere rund um die Corn Islands
+local_heading: Rund um die Corn Islands
+eyebrow: Big Corn & Little Corn · Karibik, Nicaragua
+summary: >-
+  Ammenhaie, Stechrochen, Papageifische und Langusten: {arten} Arten mit
+  Bestimmungszeichnungen für Riff, Seegras und Strand, {orte} Gebiete und Tipps zum
+  Schnorcheln und Tauchen.
+lead: >-
+  Rund um Big Corn und Little Corn liegen Korallenriffe, Sandflächen und Seegraswiesen,
+  viele davon so flach, dass man sie schnorchelnd vom Strand aus erreicht. Dieser Führer
+  zeigt {arten} Arten: die Fische, die du beim ersten Schnorcheln siehst, die großen Tiere,
+  für die Taucher kommen, und ein paar Krebse, Seeigel und Korallen. Eine Artenliste der
+  Riffe gibt es nicht. Vorkommen und Orte stützen sich auf Meldungen bei iNaturalist und
+  auf Tauchberichte; die meisten Meldungen stammen von Little Corn.
+updated: Dezember 2026
+order: 1
+species_intro: >-
+  Die Zeichnungen sind Schemata: Sie zeigen, worauf du achten musst, bei manchen Arten
+  auch Weibchen oder Jungtiere. „Meldungen“ zählt die Beobachtungen rund um die Inseln
+  bei iNaturalist (Abruf Dezember 2026).
+
+facts:
+  - value: "623"
+    label: Meldungen von Fischen, Haien und Rochen bei iNaturalist (Abruf 12/2026)
+  - value: "134"
+    label: Fischarten in diesen Meldungen
+  - value: "19"
+    label: Personen haben sie gemeldet
+  - value: ca. 20
+    label: Tauchplätze rund um Little Corn
+
+# Lebensraum-Filter (redaktionelle Einteilung nach den Lebensraumangaben der Quellen)
+groups:
+  - id: riff
+    label: Korallenriff
+  - id: sand
+    label: Sand & Seegras
+  - id: freiwasser
+    label: Freiwasser & Außenriff
+  - id: ufer
+    label: Strand, Felsen & Land
+
+# Arten in Anzeigereihenfolge (nach Zahl der Meldungen; Schildkröten, Delfin und
+# Hammerhai mit wenigen oder keinen Meldungen am Schluss). Ohne months: Die Monate der
+# Meldungen zeigen nur, wann Taucher mit Kamera da waren.
+seacreatures:
+  - id: blaukopf-junker
+    group: riff
+    status: 31 Meldungen
+    abundance: sehr häufig
+    text: >-
+      Der am häufigsten gemeldete Fisch: 31 Meldungen von 7 Personen, 22 von Little
+      Corn, 9 von Big Corn. Gelbe Weibchen wuseln über jedem Riffstück, die blauköpfigen
+      Männchen sind seltener. Du siehst ihn beim ersten Schnorcheln.
+  - id: blauer-doktorfisch
+    group: riff
+    status: 22 Meldungen
+    abundance: sehr häufig
+    text: >-
+      22 Meldungen von 7 Personen, 18 von Little Corn, 4 von Big Corn. Zieht in kleinen
+      Trupps über das Riff und weidet Algen ab. Achte auf gelbe Jungtiere zwischen den
+      Korallen.
+  - id: atlantischer-ammenhai
+    group: [riff, sand]
+    status: 17 Meldungen
+    abundance: häufig
+    text: >-
+      17 Meldungen von 8 Personen, 14 von Little Corn, 3 von Big Corn. Ein Tauchbericht
+      aus Little Corn nennt Ammenhaie „allgegenwärtig“: an den meisten Tauchplätzen,
+      bei White Holes bis 2 m lang. Schau unter Überhänge und auf Sandflächen am Riff.
+  - id: gestreifter-papageifisch
+    group: [sand, riff]
+    status: 17 Meldungen
+    abundance: häufig
+    text: >-
+      17 Meldungen, alle von Little Corn. Gestreifte Trupps ziehen über Seegras und
+      flache Riffteile; achte auf das Knirschen, wenn sie Algen von Steinen raspeln.
+  - id: weisser-grunzer
+    group: riff
+    status: 17 Meldungen
+    abundance: häufig
+    text: >-
+      17 Meldungen, 15 von Little Corn, 2 von Big Corn. Steht tagsüber in Trupps an
+      Korallenblöcken und unter Überhängen, oft zusammen mit anderen Grunzern.
+  - id: blaue-landkrabbe
+    group: ufer
+    status: 16 Meldungen
+    abundance: häufig
+    text: >-
+      16 Meldungen von 11 Personen, 10 von Little Corn, 6 von Big Corn, 9 davon aus Mai
+      und Juni. Achte auf große Erdlöcher in feuchtem Gelände, abends auch auf Wegen und
+      Straßen.
+  - id: sparisoma-viride
+    group: riff
+    status: 15 Meldungen
+    abundance: häufig
+    text: >-
+      15 Meldungen, 12 von Little Corn, 3 von Big Corn. Der größte häufige Papageifisch
+      am Riff; die grünen Männchen und die rotbäuchigen Weibchen sehen aus wie zwei
+      verschiedene Arten.
+  - id: abudefduf-saxatilis
+    group: riff
+    status: 14 Meldungen
+    abundance: sehr häufig
+    text: >-
+      14 Meldungen, 12 von Little Corn, 2 von Big Corn. Trupps stehen über flachen
+      Riffteilen und unter Stegen. Kommt neugierig näher; Männchen verteidigen ihre Eier
+      auch gegen Schnorchler.
+  - id: amerikanischer-stechrochen
+    group: sand
+    status: 13 Meldungen
+    abundance: häufig
+    text: >-
+      13 Meldungen von 9 Personen, 10 von Little Corn, 3 von Big Corn. Ein Tauchbericht
+      nennt Stechrochen auf dem Sand bei Jeff's Rock und White Holes. Achte auf
+      Rochenumrisse im Sand, oft ist nur der Rand zu sehen.
+  - id: genetzter-kissenstern
+    group: sand
+    status: 13 Meldungen
+    abundance: gelegentlich
+    text: >-
+      13 Meldungen von 7 Personen, 8 von Little Corn, 5 von Big Corn. Liegt auf Sand
+      und in Seegraswiesen im flachen Wasser, oft schon beim Schnorcheln vom Strand aus
+      zu sehen.
+  - id: venusfaecher
+    group: riff
+    status: 12 Meldungen
+    abundance: häufig
+    text: >-
+      12 Meldungen von 7 Personen, 11 von Little Corn. Steht im flachen Wasser mit
+      Wellengang; schau auf den Fächern nach Flamingozungen.
+  - id: elchgeweihkoralle
+    group: riff
+    status: 10 Meldungen
+    abundance: gelegentlich
+    text: >-
+      10 Meldungen von 5 Personen, 7 davon weiter draußen, östlich und nordöstlich von
+      Little Corn, 3 nahe Little Corn. Ein Tauchbericht nennt „prächtige“ Bestände von
+      Elch- und Hirschgeweihkorallen bei White Holes (höchstens 9 m tief).
+  - id: braunband-hamletbarsch
+    group: riff
+    status: 10 Meldungen
+    abundance: gelegentlich
+    text: >-
+      10 Meldungen, 7 von Little Corn, 3 von Big Corn. Bei iNaturalist sind von den
+      Inseln außerdem fünf weitere Hamletbarsch-Arten gemeldet, darunter der Goldene
+      Hamletbarsch; eine REEF-Gruppe fand ihn im August 2019 bei mehreren Tauchgängen.
+  - id: gelbschwanz-schnapper
+    group: [riff, freiwasser]
+    status: 9 Meldungen
+    abundance: häufig
+    text: >-
+      9 Meldungen, 8 von Little Corn, 1 von Big Corn. Steht in Trupps im Freiwasser über
+      dem Riff und kommt oft nah an Taucher heran.
+  - id: gepunkteter-igelfisch
+    group: riff
+    status: 9 Meldungen
+    abundance: gelegentlich
+    text: >-
+      9 Meldungen von 4 Personen, 8 von Little Corn, 1 von Big Corn. Schau tagsüber in
+      Höhlen und unter Überhänge; nachts schwimmt er frei über dem Riff.
+  - id: grauer-kaiserfisch
+    group: riff
+    status: 8 Meldungen
+    abundance: gelegentlich
+    text: >-
+      8 Meldungen von 4 Personen, 7 von Little Corn, 1 von Big Corn. Meist paarweise am
+      Riff, oft an Schwämmen.
+  - id: vieraugen-falterfisch
+    group: riff
+    status: 8 Meldungen
+    abundance: häufig
+    text: >-
+      8 Meldungen von 5 Personen, 6 von Little Corn, 2 von Big Corn. Fast immer zu zweit
+      im flachen Riff; lässt sich gut beobachten.
+  - id: flamingozunge
+    group: riff
+    status: 6 Meldungen
+    abundance: gelegentlich
+    text: >-
+      6 Meldungen, alle von einer Person, 5 von Little Corn, 1 von Big Corn. Such
+      Seefächer und Seepeitschen nach dem orange gefleckten Mantel ab.
+  - id: koenigs-feenbarsch
+    group: riff
+    status: 5 Meldungen
+    abundance: gelegentlich
+    text: >-
+      5 Meldungen, alle von Little Corn. Schau unter Überhänge und in Höhlen; dort steht
+      er oft kopfüber.
+  - id: spanischer-schweinslippfisch
+    group: riff
+    status: 5 Meldungen
+    abundance: gelegentlich
+    text: >-
+      5 Meldungen, 4 von Little Corn, 1 von Big Corn. Schwimmt rastlos über das Riff,
+      Jungtiere halten Putzerstationen.
+  - id: rote-klippenkrabbe
+    group: ufer
+    status: 5 Meldungen
+    abundance: gelegentlich
+    text: >-
+      5 Meldungen von 5 Personen, 4 von Little Corn, 1 von Big Corn. Such Felsen an der
+      Wasserlinie ab; die Krabben flitzen davon, sobald du näher kommst.
+  - id: grosser-barrakuda
+    group: [freiwasser, riff]
+    status: 4 Meldungen
+    abundance: gelegentlich
+    text: >-
+      4 Meldungen, alle von Little Corn. Ein Tauchbericht nennt ein Paar 1,2 m langer
+      Barrakudas bei Yellow Tail; am Tauchplatz Blowing Rock werden große Barrakudas
+      ebenfalls genannt.
+  - id: pazifischer-rotfeuerfisch
+    group: riff
+    status: 4 Meldungen
+    abundance: gelegentlich
+    text: >-
+      4 Meldungen, alle von Little Corn (2021–2022). Eingeschleppt; ruht tagsüber unter
+      Überhängen und in Spalten.
+  - id: westatlantischer-trompetenfisch
+    group: riff
+    status: 4 Meldungen
+    abundance: gelegentlich
+    text: >-
+      4 Meldungen, alle von Little Corn. Schau zwischen Seepeitschen: Dort steht er
+      kopfunter und fällt kaum auf.
+  - id: schwarzer-zackenbarsch
+    group: [riff, freiwasser]
+    status: 4 Meldungen
+    abundance: selten
+    text: >-
+      4 Meldungen, 3 davon weiter draußen (bis 13 km östlich von Little Corn), 1 nahe
+      Little Corn. Laut einer Inselseite werden Zackenbarsche und Schnapper am Riff
+      seltener.
+  - id: glatter-kofferfisch
+    group: riff
+    status: 4 Meldungen
+    abundance: gelegentlich
+    text: >-
+      4 Meldungen, 3 von Little Corn, 1 von Big Corn. Schwimmt langsam dicht über dem
+      Grund und bläst Sand weg.
+  - id: karibik-languste
+    group: riff
+    status: 4 Meldungen
+    abundance: gelegentlich
+    text: >-
+      4 Meldungen von 4 Personen, alle von Little Corn. Achte auf Antennen, die aus
+      Spalten ragen. Die Inseln leben auch vom Langustenfang; ein Reisebericht von 2009
+      nennt das Meer um die Inseln „reich an Langusten“.
+  - id: atlantischer-diademseeigel
+    group: riff
+    status: 4 Meldungen
+    abundance: gelegentlich
+    text: >-
+      4 Meldungen, 3 von Big Corn, 1 von Little Corn. Achte beim Einstieg vom Ufer auf
+      die schwarzen Stachelkugeln in Felsspalten.
+  - id: koenigin-engelfisch
+    group: riff
+    status: 3 Meldungen
+    abundance: gelegentlich
+    text: >-
+      3 Meldungen von 3 Personen, alle von Little Corn. Hält sich zwischen Gorgonien und
+      Schwämmen auf.
+  - id: gefleckter-adlerrochen
+    group: [freiwasser, sand]
+    status: 3 Meldungen
+    abundance: gelegentlich
+    text: >-
+      3 Meldungen, alle weiter draußen: zwei südwestlich von Big Corn, eine nördlich von
+      Little Corn. Ein Tauchbericht nennt Adlerrochen bei White Holes, Yellow Tail und
+      Suenos. Schau über Sandflächen am Riffrand ins Blaue.
+  - id: karibischer-riffkalmar
+    group: [riff, sand]
+    status: 2 Meldungen
+    abundance: gelegentlich
+    text: >-
+      2 Meldungen von Little Corn (Mai 2024, August 2019). Kleine Gruppen stehen im
+      flachen Wasser über Riff und Seegras.
+  - id: gebaenderte-scherengarnele
+    group: riff
+    status: 2 Meldungen
+    abundance: selten
+    text: >-
+      2 Meldungen, eine von Little Corn, eine von Big Corn. Such Spalten und
+      Überhänge nach den weißen Antennen ab.
+  - id: grosser-hammerhai
+    group: freiwasser
+    status: 1 Meldung
+    abundance: selten
+    text: >-
+      Nur 1 Meldung: am 3.1.2026 etwa 12 km östlich von Little Corn. Hammerhaie sollen
+      sich am Tauchplatz Tarpon Channel im Norden von Little Corn sammeln; das berichtet
+      ein Tauchbericht von 2017 nur vom Hörensagen. Rechne nicht mit ihm.
+  - id: gruene-meeresschildkroete
+    group: [sand, freiwasser]
+    status: 1 Meldung
+    abundance: selten
+    text: >-
+      Nur 1 Meldung bei iNaturalist: im Januar 2022 nördlich von Little Corn. Eine
+      Inselseite nennt Meeresschildkröten unter den Tieren, die man am Riff sehen kann.
+  - id: echte-karettschildkroete
+    group: riff
+    status: Tauchbericht
+    abundance: selten
+    text: >-
+      Bei iNaturalist nicht gemeldet; ein Tauchbericht von 2017 nennt eine Echte
+      Karettschildkröte am Tauchplatz Suenos bei Little Corn.
+  - id: grosser-tuemmler
+    group: freiwasser
+    status: Tauchbericht
+    abundance: selten
+    text: >-
+      Bei iNaturalist nicht gemeldet. Ein Tauchbericht von 2017 nennt Delfine beim
+      Abtauchen am Tauchplatz Yellow Tail bei Little Corn, eine Inselseite Delfine
+      allgemein. Welche Delfinart, sagen beide nicht.
+
+# Karte & Orte. pin = Position auf map.svg. Die Pins liegen im Wasser vor den Riffen.
+places:
+  title: Karte & Gebiete
+  intro: >-
+    Drei Gebiete: die Riffe von Little Corn, die von Big Corn und alles weiter draußen.
+    Genauere Orte geben die Meldungen nicht her; die Tauchplätze haben in den Quellen
+    keine Koordinaten. Viele Meldungen heißen vor allem, dass dort viele Leute mit
+    Kamera getaucht sind.
+  map_label: Schematische Karte der Corn Islands
+  map_caption: >-
+    Schematische Karte. Beide Inseln im selben Maßstab, der Abstand dazwischen (ca.
+    13 km) ist verkürzt. Die Riffe sind nicht eingezeichnet. Umrisse nach OpenStreetMap,
+    vereinfacht.
+  sites:
+    - name: Little Corn
+      tagline: Flache Riffe vor der Nord- und Ostküste, rund 20 Tauchplätze
+      text: >-
+        Hier entstehen die meisten Meldungen: 526 der 623 Fischmeldungen. Vor der Nord-
+        und Ostküste kannst du direkt vom Strand schnorcheln; geführte Schnorcheltouren
+        kosten laut der Inselseite ab etwa 20 US$ für zwei Stunden. Rund 20 Tauchplätze
+        liegen eine kurze Bootsfahrt entfernt, die meisten nicht tiefer als 15 m und
+        meist ohne starke Strömung. Ein Tauchbericht von 2017 nennt Jeff's Rock (15–25
+        m, Ammenhaie, Stechrochen), White Holes (höchstens 9 m, Elch- und
+        Hirschgeweihkorallen, Adlerrochen), Yellow Tail (Durchschwimmröhren, Delfine,
+        Barrakudas) und Suenos (Sicht über 46 m, Riffhaie, Echte Karettschildkröte,
+        Riesenzackenbarsch). Am Tarpon Channel im Norden sollen sich Hammerhaie sammeln.
+      pin: [374, 100]
+      seacreatures:
+        - blaukopf-junker
+        - blauer-doktorfisch
+        - atlantischer-ammenhai
+        - gestreifter-papageifisch
+        - weisser-grunzer
+        - blaue-landkrabbe
+        - sparisoma-viride
+        - abudefduf-saxatilis
+        - amerikanischer-stechrochen
+        - genetzter-kissenstern
+        - venusfaecher
+        - elchgeweihkoralle
+        - braunband-hamletbarsch
+        - gelbschwanz-schnapper
+        - gepunkteter-igelfisch
+        - grauer-kaiserfisch
+        - vieraugen-falterfisch
+        - flamingozunge
+        - koenigs-feenbarsch
+        - spanischer-schweinslippfisch
+        - rote-klippenkrabbe
+        - grosser-barrakuda
+        - pazifischer-rotfeuerfisch
+        - westatlantischer-trompetenfisch
+        - schwarzer-zackenbarsch
+        - glatter-kofferfisch
+        - karibik-languste
+        - atlantischer-diademseeigel
+        - koenigin-engelfisch
+        - gefleckter-adlerrochen
+        - karibischer-riffkalmar
+        - gebaenderte-scherengarnele
+        - echte-karettschildkroete
+        - grosser-tuemmler
+    - name: Big Corn
+      tagline: Riff vor der Nordküste, Strände und Felsufer rund um die Insel
+      text: >-
+        Von Big Corn gibt es viel weniger Meldungen: 80 der 623 Fischmeldungen, verteilt
+        auf die Nord-, Ost- und Westküste. Das heißt vor allem, dass hier weniger Leute
+        mit Kamera tauchen. Auf der Insel gibt es Tauchbasen; Ausfahrten zum Tauchplatz
+        Blowing Rock, einem Unterwasserberg etwa eine Bootsstunde entfernt, starten von
+        beiden Inseln. Die meisten Meldungen von Diademseeigeln stammen von hier. An den
+        Felsufern leben Klippenkrabben, im feuchten Hinterland Blaue Landkrabben.
+      pin: [196, 112]
+      seacreatures:
+        - blaukopf-junker
+        - blauer-doktorfisch
+        - atlantischer-ammenhai
+        - weisser-grunzer
+        - blaue-landkrabbe
+        - sparisoma-viride
+        - abudefduf-saxatilis
+        - amerikanischer-stechrochen
+        - genetzter-kissenstern
+        - venusfaecher
+        - braunband-hamletbarsch
+        - gelbschwanz-schnapper
+        - gepunkteter-igelfisch
+        - grauer-kaiserfisch
+        - vieraugen-falterfisch
+        - flamingozunge
+        - spanischer-schweinslippfisch
+        - rote-klippenkrabbe
+        - glatter-kofferfisch
+        - atlantischer-diademseeigel
+        - gebaenderte-scherengarnele
+    - name: Weiter draußen
+      tagline: Außenriffe östlich von Little Corn, offenes Meer und Blowing Rock
+      text: >-
+        Mehr als 2 km vor der Küste: Hier stammen die meisten Meldungen von
+        Elchgeweihkorallen, Adlerrochen und Schwarzen Zackenbarschen, die einzige des
+        Großen Hammerhais und die einzige der Grünen Meeresschildkröte bei iNaturalist.
+        Die Punkte liegen vor allem östlich und nordöstlich von Little Corn, bis 13 km
+        entfernt, einige südwestlich von Big Corn. Der Tauchplatz Blowing Rock liegt
+        außerhalb der Karte: ein vulkanischer Felsgipfel etwa 26 km (16 Meilen) von
+        Little Corn, bei ruhigem Wetter erreichbar; genannt werden Stachelmakrelen,
+        Barrakudas und gelegentlich Goldmakrelen.
+      pin: [400, 34]
+      near: [Little Corn, Big Corn]
+      seacreatures:
+        - elchgeweihkoralle
+        - gefleckter-adlerrochen
+        - schwarzer-zackenbarsch
+        - grosser-barrakuda
+        - grosser-hammerhai
+        - gruene-meeresschildkroete
+
+# Monate als Bereich „12-4“ (Dezember bis April) oder als Liste [1, 8, 12].
+season:
+  title: Das Jahr unter Wasser
+  rows:
+    - label: Trockenere Zeit
+      detail: Dezember bis April
+      months: 12-4
+    - label: Regenzeit
+      detail: Mai bis November
+      months: 5-11
+    - label: Hurrikanzeit
+      detail: Juni bis November; die Boote können ausfallen
+      months: 6-11
+    - label: Warmes Wasser
+      detail: 29 °C im November, etwa 28 °C im August
+      months: 1-12
+    - label: Meldungen bei iNaturalist
+      detail: die meisten aus August, Dezember und Januar
+      months: [1, 8, 12]
+    - label: Blaue Landkrabbe
+      detail: 9 der 16 Meldungen aus Mai und Juni
+      months: 5-6
+  note: >-
+    Die Monate der Meldungen zeigen vor allem, wann Taucher mit Kamera da waren: 306 der
+    623 Fischmeldungen stammen von einer einzigen Person aus dem August 2019, weitere 201
+    von einer zweiten aus fünf Reisen. Die Rifftiere sind das ganze Jahr da. Zur Sicht
+    unter Wasser gibt es nur Einzelangaben: Ein Tauchbericht aus dem November nennt
+    18 m bei bewegter See und über 46 m an einem ruhigen Tag. Ob gerade Schonzeit für
+    Langusten ist, ließ sich nicht klären.
+
+tips:
+  title: So siehst du mehr
+  items:
+    - title: Vom Strand aus schnorcheln.
+      text: >-
+        Auf Little Corn geht das vor der Nord- und Ostküste direkt vom Strand. Bei einer
+        geführten Tour zeigt dir jemand die besten Stellen; die Ausrüstung ist dabei.
+    - title: Langsam schwimmen, oft anhalten.
+      text: >-
+        Viele Tiere verstecken sich: Ammenhaie und Kaiserfische unter Überhängen,
+        Feenbarsche kopfüber in Höhlen, Trompetenfische zwischen Seepeitschen, Langusten
+        in Spalten. Schau unter jeden Überhang.
+    - title: Auf den Sand schauen.
+      text: >-
+        Stechrochen liegen eingegraben im Sand, Kissensterne im Seegras, über dem Sand
+        ziehen Adlerrochen vorbei.
+    - title: Nicht stehen, nicht anfassen.
+      text: >-
+        Nicht auf Korallen stehen und mit den Flossen Abstand halten. Im flachen Wasser
+        über Sand die Füße schlurfen lassen, damit Rochen wegschwimmen; zwischen Felsen
+        auf Diademseeigel achten. Nichts füttern und nichts mitnehmen, auch keine
+        Schnecken und leeren Schalen.
+    - title: Nicht harpunieren.
+      text: >-
+        Harpunieren ist für Touristen verboten. Laut der Inselseite kostet es beim
+        ersten Mal 500 Córdoba, beim zweiten 5.000 Córdoba, und die Ausrüstung wird
+        eingezogen.
+    - title: Rotfeuerfisch essen, Schildkröte ablehnen.
+      text: >-
+        Der eingeschleppte Rotfeuerfisch ist ein guter Speisefisch, und jeder gefangene
+        hilft dem Riff. Schildkrötenfleisch und -eier dagegen nicht bestellen. Bei
+        Languste nachfragen, ob gerade Schonzeit ist.
+    - title: Ruhiges Wetter abwarten.
+      text: >-
+        Die Bootsfahrt zu Blowing Rock und zu den Außenriffen findet nur bei ruhiger See
+        statt. Bei Wind ist das Wasser trüber; die Sicht kann von Tag zu Tag stark
+        schwanken.
+    - title: Funde melden.
+      text: >-
+        Fotografieren und bei [iNaturalist](https://www.inaturalist.org) hochladen. Von
+        Big Corn gibt es kaum Meldungen, und viele Arten sind nur ein- oder zweimal
+        belegt: Jede Meldung verbessert diesen Führer.
+
+# Weitere Arten ohne eigene Karte. Deutscher Name nur, wo er gebräuchlich ist.
+more:
+  title: Weitere Arten
+  intro: >-
+    Weitere bei iNaturalist gemeldete Meerestiere (Abruf 09.12.2026), nach Zahl der
+    Meldungen. Für viele Rifffische gibt es keinen gebräuchlichen deutschen Namen.
+  groups:
+    - title: Weitere Fische
+      note: >-
+        Arten mit mindestens vier Meldungen. Insgesamt sind 134 Fischarten gemeldet, viele
+        nur ein- oder zweimal.
+      species:
+        - en: Barsnout Goby
+          sci: Elacatinus illecebrosus
+        - name: Rotband-Papageifisch
+          en: Redband Parrotfish
+          sci: Sparisoma aurofrenatum
+        - en: Yellowtail Parrotfish
+          sci: Sparisoma rubripinne
+        - en: Sand Diver
+          sci: Synodus intermedius
+        - en: Atlantic Bigeye
+          sci: Priacanthus arenatus
+        - en: Spotjaw Blenny
+          sci: Acanthemblemaria rivasi
+        - en: Yellowtail Damselfish
+          sci: Microspathodon chrysurus
+        - en: Tomtate
+          sci: Haemulon aurolineatum
+        - en: Threespot Damselfish
+          sci: Stegastes planifrons
+        - en: Glasseye
+          sci: Heteropriacanthus cruentatus
+        - name: Französischer Grunzer
+          en: French Grunt
+          sci: Haemulon flavolineatum
+        - en: Blackear Wrasse
+          sci: Halichoeres poeyi
+        - en: Oceanic Triggerfish
+          sci: Canthidermis sufflamen
+        - en: Caribbean Ocean Surgeonfish
+          sci: Acanthurus tractus
+        - en: Yellowhead Wrasse
+          sci: Halichoeres garnoti
+        - en: Rainbow Wrasse
+          sci: Halichoeres pictus
+        - en: Goldline Blenny
+          sci: Malacoctenus aurolineatus
+        - name: Gestreifter Schiffshalter
+          en: Sharksucker
+          sci: Echeneis naucrates
+        - en: Bluestriped Grunt
+          sci: Haemulon sciurus
+        - en: Glassy Sweeper
+          sci: Pempheris schomburgkii
+        - en: Longspine Squirrelfish
+          sci: Holocentrus rufus
+        - en: Porkfish
+          sci: Anisotremus virginicus
+        - en: Highhat
+          sci: Pareques acuminatus
+        - en: Graysby
+          sci: Cephalopholis cruentata
+        - en: Clown Wrasse
+          sci: Halichoeres maculipinna
+        - en: Spotted Goatfish
+          sci: Pseudupeneus maculatus
+        - en: Lane Snapper
+          sci: Lutjanus synagris
+        - name: Goldener Hamletbarsch
+          en: Golden Hamlet
+          sci: Hypoplectrus gummigutta
+        - en: Yellowbelly Hamlet
+          sci: Hypoplectrus aberrans
+        - en: Slippery Dick
+          sci: Halichoeres bivittatus
+        - en: Schoolmaster
+          sci: Lutjanus apodus
+        - name: Königin-Papageifisch
+          en: Queen Parrotfish
+          sci: Scarus vetula
+        - en: Colon Goby
+          sci: Coryphopterus dicrus
+        - en: Saucereye Porgy
+          sci: Calamus calamus
+        - en: Spinyhead Blenny
+          sci: Acanthemblemaria spinosa
+        - en: Sailor's Choice
+          sci: Haemulon parra
+        - en: Tan Hamlet
+          sci: Hypoplectrus randallorum
+    - title: Weitere Wirbellose und Korallen
+      note: Arten mit mindestens drei Meldungen.
+      species:
+        - en: Caribbean Land Hermit Crab
+          sci: Coenobita clypeatus
+        - en: Giant Anemone
+          sci: Condylactis gigantea
+        - en: Symmetrical Brain Coral
+          sci: Pseudodiploria strigosa
+        - en: Finger Coral
+          sci: Porites porites
+        - en: Mustard Hill Coral
+          sci: Porites astreoides
+        - en: Rock-boring Urchin
+          sci: Echinometra lucunter
+        - en: Donkey Dung Sea Cucumber
+          sci: Holothuria mexicana
+        - en: Four-toothed Nerite
+          sci: Nerita versicolor
+        - en: Knobby Brain Coral
+          sci: Pseudodiploria clivosa
+        - en: Blackback Land Crab
+          sci: Hartnollius lateralis
+        - name: Fleckenlanguste
+          en: Spotted Spiny Lobster
+          sci: Panulirus guttatus
+        - en: Guilding's Sea Star
+          sci: Linckia guildingi
+        - en: Beaded Periwinkle
+          sci: Cenchritis muricatus
+    - title: Selten gemeldet oder nur aus Berichten
+      note: >-
+        *Caretta caretta*: 2 Meldungen bei iNaturalist. *Urobatis jamaicensis*: 1
+        Meldung von Big Corn (2018). *Acropora cervicornis*: 2 Meldungen, dazu der
+        Tauchbericht von White Holes. *Epinephelus striatus*: nur zwei Tonaufnahmen
+        von Little Corn aus dem Mai 2006 (Macaulay Library über GBIF). *Epinephelus
+        itajara*: nur ein Tauchbericht (Suenos, 2017). *Coryphaena hippurus*: nur die
+        Beschreibung von Blowing Rock. Die Riffhaie des Tauchberichts sind nicht näher
+        bestimmt.
+      species:
+        - name: Unechte Karettschildkröte
+          en: Loggerhead Sea Turtle
+          sci: Caretta caretta
+        - name: Jamaika-Stechrochen
+          en: Yellow Stingray
+          sci: Urobatis jamaicensis
+        - name: Hirschgeweihkoralle
+          en: Staghorn Coral
+          sci: Acropora cervicornis
+        - name: Nassau-Zackenbarsch
+          en: Nassau Grouper
+          sci: Epinephelus striatus
+        - name: Riesenzackenbarsch
+          en: Atlantic Goliath Grouper
+          sci: Epinephelus itajara
+        - name: Goldmakrele
+          en: Mahi-mahi
+          sci: Coryphaena hippurus
+
+sources:
+  note: >-
+    Eine Artenliste der Riffe um die Corn Islands wurde nicht gefunden. Vorkommen,
+    Meldungszahlen und Gebiete stützen sich auf die Beobachtungen bei iNaturalist im
+    Rechteck 12,05–12,40° N, 82,85–83,20° W (Abruf 09.12.2026), dazu auf einen
+    Tauchbericht von Little Corn (Undercurrent, 2017), die Inselseite littlecornisland.net
+    und zwei Seiten von REEF zu einer Fischzählung im August 2019. Die Bestimmungen stammen
+    von der iNaturalist-Community und wurden nicht nachgeprüft. Größen, Lebensraum,
+    Lebensweise und Gefährdung stehen in den Quellen der Steckbriefe (vor allem FishBase
+    und SeaLifeBase).
+  list:
+    - title: >-
+        iNaturalist: Fische, Haie und Rochen im Rechteck um die Corn Islands (623
+        Meldungen, Abruf 09.12.2026)
+      url: https://www.inaturalist.org/observations?nelat=12.40&nelng=-82.85&swlat=12.05&swlng=-83.20&taxon_ids=47178,47273&verifiable=true
+    - title: >-
+        iNaturalist: Stachelhäuter, Kopffüßer, Krebse, Nesseltiere und Weichtiere im
+        selben Rechteck
+      url: https://www.inaturalist.org/observations?nelat=12.40&nelng=-82.85&swlat=12.05&swlng=-83.20&taxon_ids=47549,47459,47187,47534,47115&verifiable=true
+    - title: "Undercurrent (Januar 2017): Little Corn Island, Nicaragua (Tauchbericht, Reise im November)"
+      url: https://www.undercurrent.org/UCnow/dive_magazine/2017/LittleCornIslandNicaragua201701.html
+    - title: "littlecornisland.net: Snorkeling & Scuba Diving"
+      url: https://littlecornisland.net/activities/snorkeling-scuba-diving/
+    - title: "REEF (7.10.2019): Bericht zur Fischzählung auf Little Corn Island im August 2019"
+      url: https://www.reef.org/node/16476
+    - title: "REEF: Field Survey Trip Little Corn Island, 24.–31.8.2019 (Ausschreibung)"
+      url: https://www.reef.org/node/14875
+    - title: "Planet Scott: Site Report Corn Islands (Besuch im Februar 2009)"
+      url: https://planetscott.com/site/393/corn-islands-nicaragua
+    - title: "GBIF: Epinephelus striatus im Rechteck um die Corn Islands (2 Tonaufnahmen, 2006)"
+      url: https://www.gbif.org/occurrence/search?scientific_name=Epinephelus%20striatus&geometry=POLYGON((-83.20%2012.05,-82.85%2012.05,-82.85%2012.40,-83.20%2012.40,-83.20%2012.05))
+    - title: "Wikipedia: Corn Islands (Lage, Klima)"
+      url: https://en.wikipedia.org/wiki/Corn_Islands
+    - title: "OpenStreetMap: Umrisse und Ortsnamen der Karte (© OpenStreetMap-Mitwirkende, ODbL)"
+      url: https://www.openstreetmap.org/#map=12/12.2200/-83.0200
+    - title: "iNaturalist: Fotos unter CC BY 4.0, CC BY-SA 4.0 oder CC0 (Urheber und Lizenz je Foto)"
+      url: https://www.inaturalist.org
+  caveats:
+    - >-
+        Dass eine Art in diesem Führer fehlt, heißt nicht, dass sie an den Inseln fehlt:
+        Gemeldet ist vor allem, was wenige Taucher fotografiert haben. 306 der 623
+        Fischmeldungen stammen von einer Person aus dem August 2019, 201 von einer
+        zweiten.
+    - >-
+        Die Tauchplätze (Jeff's Rock, White Holes, Yellow Tail, Suenos, Tarpon Channel)
+        haben in den Quellen keine Koordinaten; deshalb stehen sie nur im Text von
+        Little Corn. Blowing Rock liegt außerhalb der Karte.
+    - >-
+        Echte Karettschildkröte, Großer Tümmler, Riesenzackenbarsch und die Riffhaie
+        stützen sich nur auf einen Tauchbericht von 2017; die Hammerhaie am Tarpon
+        Channel gibt der Bericht nur vom Hörensagen wieder.
+    - >-
+        Merkmale und Verwechslungsarten stammen aus eigener Kenntnis und wurden mit den
+        Fotos abgeglichen, nicht mit einem Bestimmungsbuch. Größen, Lebensraum,
+        Lebensweise und Gefährdung stammen aus den Quellen der Steckbriefe.
+    - >-
+        Die Längen sind übliche Größen bis zur Höchstlänge; die Untergrenze ist geschätzt.
+        Bei Rochen ist es die Breite, bei Schildkröten und Krabben die Panzerlänge
+        bzw. -breite, beim Diademseeigel der Durchmesser mit Stacheln (aus der
+        Stachellänge geschätzt).
+    - >-
+        Deutsche Namen: Für *Sparisoma viride* und *Abudefduf saxatilis* fand sich kein
+        gebräuchlicher deutscher Name. „Weißer Grunzer“ ist nur durch reeflex.net
+        belegt.
+    - >-
+        Ob und wann für Langusten eine Schonzeit gilt, ließ sich für Nicaragua nicht
+        verlässlich klären.
+    - >-
+        Nur zwei Fotos stammen von den Inseln (Amerikanischer Stechrochen und Blaue
+        Landkrabbe, beide Big Corn); die übrigen zeigen die Arten anderswo in der
+        Karibik oder im Atlantik.
+    - >-
+        Die Lebensraumgruppen sind eine redaktionelle Einteilung nach den
+        Lebensraumangaben der Quellen.

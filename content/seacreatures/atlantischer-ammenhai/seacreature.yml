@@ -1,0 +1,41 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Atlantischer Ammenhai
+english: Nurse Shark
+scientific: Ginglymostoma cirratum
+# Länge in cm (FishBase: häufig um 3 m, höchstens 4,3 m)
+length: 150-300
+colors: [braun, grau]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: VU
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Zwei Barteln an der Schnauze, vor dem Maul.
+  - Zwei fast gleich große, abgerundete Rückenflossen weit hinten am Körper.
+  - Lange Schwanzflosse ohne deutlichen unteren Lappen.
+  - Gelb- bis graubraun ohne Muster, kleine Augen.
+
+behavior: >-
+  Liegt tagsüber oft reglos auf dem Grund, unter Überhängen oder in Spalten. Jagt nachts
+  am Boden nach Langusten, Krabben, Garnelen, Seeigeln, Tintenfischen, Schnecken,
+  Muscheln und Fischen, auch nach Stechrochen. Lebt über flachen Sandflächen, in Kanälen
+  und an Riffen; meist allein.
+lookalikes: >-
+  Andere Haie am Riff, etwa der Karibische Riffhai, haben eine spitze Schnauze ohne
+  Barteln, eine hohe erste und eine viel kleinere zweite Rückenflosse.
+caution: >-
+  Gilt als träge, beißt aber, wenn man ihn bedrängt oder versehentlich auf ihn tritt
+  (FishBase). Nicht anfassen, nicht am Schwanz ziehen, nicht füttern.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/379827271
+  source: iNaturalist
+  caption: Atlantischer Ammenhai, Fernando de Noronha (Brasilien)
+  author: R Vasconcellos
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Ginglymostoma cirratum"
+    url: https://www.fishbase.se/summary/Ginglymostoma-cirratum.html

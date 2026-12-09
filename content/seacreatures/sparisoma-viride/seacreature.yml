@@ -1,0 +1,41 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Sparisoma viride
+english: Stoplight Parrotfish
+scientific: Sparisoma viride
+# Länge in cm (FishBase: häufig 38 cm, höchstens 64 cm)
+length: 30-64
+colors: [grün, rot, braun]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - "Männchen: grün mit orangen und rosa Zeichnungen am Kopf."
+  - "Männchen: gelber Fleck oben am Kiemendeckel (das „Ampellicht“ des englischen
+    Namens)."
+  - "Männchen: gelbes Feld an der Schwanzwurzel."
+  - "Weibchen und Jungtiere: grob braun-weiß geschuppt, Bauch und Flossen leuchtend
+    rot."
+
+behavior: >-
+  Lebt an Korallenriffen mit klarem Wasser, Jungtiere auch im Seegras. Weidet weiche
+  Algen ab, beißt aber auch lebende Korallen an und zerreibt dabei Kalk zu Sand. Nur
+  tagsüber aktiv; schläft nachts am Grund. Die Fische sind zuerst Weibchen und können
+  später zum Männchen werden.
+lookalikes: >-
+  Rotbäuchige Weibchen anderer *Sparisoma*-Arten sehen ähnlich aus; achte auf das grob
+  braun-weiß geschuppte Muster. Die Männchen erkennst du sicher am gelben Fleck am
+  Kiemendeckel.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/354766990
+  source: iNaturalist
+  caption: Sparisoma viride, Guantánamo (Kuba)
+  author: Robin White
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Sparisoma viride"
+    url: https://www.fishbase.se/summary/Sparisoma-viride.html
+  - title: "Florida Museum: Stoplight Parrotfish"
+    url: https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/stoplight-parrotfish

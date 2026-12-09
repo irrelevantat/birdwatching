@@ -1,14 +1,15 @@
-# Vogel- und Schmetterlingsführer
+# Vogel-, Schmetterlings- und Meeresführer
 
 Regionale Naturführer als statische Website für GitHub Pages. Oben auf jeder Seite
-wählt man die **Tiergruppe** (Vögel oder Schmetterlinge); jede hat eigene Seiten,
-gemischt wird nicht. Im Mittelpunkt jeder Region steht **„Vogel gesehen?“** bzw.
-**„Schmetterling gesehen?“**: Wer ein Tier gesehen hat, tippt Farben, Größe,
+wählt man die **Tiergruppe** (Vögel, Schmetterlinge oder Meerestiere); jede hat eigene
+Seiten, gemischt wird nicht. Im Mittelpunkt jeder Region steht **„Vogel gesehen?“**,
+**„Schmetterling gesehen?“** bzw. **„Meerestier gesehen?“**: Wer ein Tier gesehen hat, tippt Farben, Größe,
 Lebensraum, Ort, Monat und Häufigkeit an, und die passendsten Arten rücken nach oben. Jede Art hat
 einen Steckbrief mit Bestimmungszeichnung; dazu kommen Seiten für Karte und
 Beobachtungsorte, Jahreslauf und Tipps, weitere Arten und Quellen. Die erste Region
 ist **Ometepe** (Nicaraguasee) mit 72 Vogel- und 18 Schmetterlingsarten, die zweite sind
-die **Corn Islands** (Big Corn und Little Corn in der Karibik) mit 46 Vogelarten.
+die **Corn Islands** (Big Corn und Little Corn in der Karibik) mit 46 Vogelarten und 36
+Meerestieren: Fische, Haie, Rochen, Schildkröten, Krebse, Seeigel und Korallen.
 
 Alle Inhalte sind einfache Textdateien (YAML) und Zeichnungen (SVG). Daraus baut
 ein kleines Node.js-Skript die Seiten. Neue Arten und Regionen brauchen keinen
@@ -31,6 +32,7 @@ npm run dev        # Vorschau auf http://localhost:8080, lädt bei Änderungen n
 | `npm run neue-art -- "Kahnschnabel" --region ometepe --group wasser` | Legt eine Art an und trägt sie in eine Region ein |
 | `npm run neue-region -- "Neusiedler See"` | Legt eine neue Region an (zunächst als Entwurf) |
 | `… --type schmetterlinge` | Dasselbe für Schmetterlinge (bei `neue-art` und `neue-region`) |
+| `… --type meerestiere` | Dasselbe für Meerestiere |
 | `npm run fotos` | Lädt die angegebenen Fotos von Wikimedia Commons herunter |
 | `npm run grafiken` | Lädt CC-lizenzierte SVG-Illustrationen von Commons ins Repository |
 
@@ -46,8 +48,10 @@ content/
   birds/<art>/photo.jpg             optional: Foto (mit „npm run fotos“ laden und committen)
   birds/<art>/illustration.svg      optional: CC-lizenzierte SVG-Grafik
   butterflies/<art>/butterfly.yml   Steckbrief eines Schmetterlings (Zeichnung, Foto wie oben)
+  seacreatures/<art>/seacreature.yml  Steckbrief eines Meerestiers (Zeichnung, Foto wie oben)
   regions/<region>/region.yml       Vögel der Region: Arten, Lebensräume, Orte, Jahreszeiten, Tipps, Quellen
   regions/<region>/butterflies.yml  Schmetterlinge der Region (gleiche Felder)
+  regions/<region>/seacreatures.yml Meerestiere der Region (gleiche Felder)
   regions/<region>/map.svg          optional: schematische Karte (für alle Tiergruppen)
 vorlagen/                           Vorlagen für neue Arten, Regionen, Zeichnungen, Karten
 assets/                             Stylesheet, Skript, Schriften, Favicon
@@ -56,12 +60,13 @@ scripts/lib/kinds.mjs               Tiergruppen (Ordner, Dateinamen, Größenkla
 test/                               Tests
 ```
 
-Eine Art wird einmal unter `content/birds/` bzw. `content/butterflies/` beschrieben
+Eine Art wird einmal unter `content/birds/`, `content/butterflies/` bzw.
+`content/seacreatures/` beschrieben
 und kann in beliebig vielen Regionen vorkommen. Was nur für eine Region gilt (Name vor
 Ort, Status, Häufigkeit, Lebensraum, wo man sie findet), steht in der Regionsdatei.
 
 Daraus entstehen je Region und Tiergruppe diese Seiten, mit `<region>` = z. B.
-`ometepe/` (Vögel) oder `schmetterlinge/ometepe/`:
+`ometepe/` (Vögel), `schmetterlinge/ometepe/` oder `meerestiere/corn-islands/`:
 
 ```
 <region>/                 „Vogel gesehen?“ und alle Arten, nach Lebensraum geordnet
@@ -73,7 +78,7 @@ Daraus entstehen je Region und Tiergruppe diese Seiten, mit `<region>` = z. B.
 ```
 
 Unterseiten ohne Inhalt entfallen. Die Übersicht der Vögel ist die Startseite, die der
-Schmetterlinge liegt unter `schmetterlinge/`. Am Handy steht das Menü einer Region als
+Schmetterlinge liegt unter `schmetterlinge/`, die der Meerestiere unter `meerestiere/`. Am Handy steht das Menü einer Region als
 Leiste am unteren Rand, damit „Vogel gesehen?“ von jeder Seite aus erreichbar ist.
 
 ## Veröffentlichen
@@ -92,7 +97,8 @@ Einstellung schon gemergt, scheitert der Lauf mit „Get Pages site failed“; d
 
 ## Lizenzen
 
-- Texte, Vogel- und Falterzeichnungen und Karte wurden mit KI (Claude) erstellt.
+- Texte, Zeichnungen der Vögel, Falter und Meerestiere und Karte wurden mit KI (Claude)
+  erstellt.
 - Fotos stammen von Wikimedia Commons oder iNaturalist und stehen unter der jeweils
   genannten Creative-Commons-Lizenz; Urheber und Lizenz stehen im Steckbrief bei
   jedem Foto und auf der Seite „Bilder & Quellen“ jeder Region.

@@ -97,14 +97,17 @@ function navOf(html) {
   }));
 }
 
-/** Auswahl der Tiergruppe einer Seite: [{ href, current, label, count }] oder null. */
+/** Auswahl der Tiergruppe einer Seite: [{ href, current, label, short, count }] oder null. */
 function kindsOf(html) {
   const nav = /<nav class="kinds" aria-label="Tiergruppe wählen"><ul>([\s\S]*?)<\/ul><\/nav>/.exec(html);
   if (!nav) return null;
-  return [...nav[1].matchAll(/<li><a( [^>]*)>([^<]*?)(?: <b>(\d+)<\/b>)?<\/a><\/li>/g)].map(([, attrs, label, count]) => ({
+  // Name, auf schmalen Bildschirmen der Kurzname („Falter“), falls es einen gibt
+  const names = /^<span class="k-long">([^<]*)<\/span><span class="k-short">([^<]*)<\/span>$/;
+  return [...nav[1].matchAll(/<li><a( [^>]*)>(.*?)(?: <b>(\d+)<\/b>)?<\/a><\/li>/g)].map(([, attrs, inner, count]) => ({
     href: attr(attrs, 'href'),
     current: attr(attrs, 'aria-current'),
-    label: unescape(label),
+    label: unescape(names.exec(inner)?.[1] ?? inner),
+    short: unescape(names.exec(inner)?.[2] ?? inner),
     count: count === undefined ? undefined : Number(count),
   }));
 }
@@ -242,7 +245,7 @@ test('each animal type has its own overview listing only its regions', () => {
     const own = result.regions.filter((r) => r.kind === kind);
     assert.equal(links.length, own.length, kind.id);
     assert.deepEqual(links, own.map((r) => upFrom(kind.path) + r.path));
-    if (kinds.length > 1) assert.match(html, new RegExp(`aria-current="page">${kind.label} <b>`));
+    if (kinds.length > 1) assert.equal(kindsOf(html).find((s) => s.current === 'page')?.label, kind.label);
     // Die Karten der Regionen sind Bilder in einem Link, ohne eigene Links
     assert.doesNotMatch(html, /class="pin"/, kind.id);
   }
@@ -266,6 +269,8 @@ test('every page except 404 offers the animal types; an overview marks its own t
     // Auf den Übersichten führt jeder Eintrag zur Übersicht seiner Tiergruppe
     assert.deepEqual(sw.map((s) => target(rel, s.href).file), kinds.map((k) => `${k.path}index.html`), rel);
     assert.deepEqual(sw.map((s) => s.current), kinds.map((k) => (k === kind ? 'page' : undefined)), rel);
+    // Kurznamen für schmale Bildschirme sind nie länger als der Name
+    assert.ok(sw.every((s) => s.short && s.short.length <= s.label.length), rel);
     // Anzahl der Arten je Tiergruppe
     assert.deepEqual(sw.map((s) => s.count), kinds.map((k) => new Set(result.regions.filter((r) => r.kind === k).flatMap((r) => r.entries.map((e) => e.id))).size), rel);
   }
@@ -512,7 +517,8 @@ for (const region of result.regions || []) {
       [...html.matchAll(/<a class="site-find" href="([^"]+)">/g)].map((m) => unescape(m[1])),
       slugs.map((s) => `../?ort=${s}#finder`),
     );
-    assert.equal((html.match(new RegExp(`</svg>Hier einen ${kind.one} gesehen\\?</a>`, 'g')) || []).length, slugs.length);
+    // „Hier einen Vogel gesehen?“, „Hier ein Meerestier gesehen?“
+    assert.equal((html.match(new RegExp(`</svg>Hier ${kind.oneAcc} gesehen\\?</a>`, 'g')) || []).length, slugs.length);
     // Die Ortsangabe ist auf der Hauptseite auswählbar
     for (const s of slugs) assert.ok(home.includes(` data-o="${s}" `), s);
     // Nummern auf der Karte führen zum Ort

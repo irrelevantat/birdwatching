@@ -1,0 +1,45 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Elchgeweihkoralle
+english: Elkhorn Coral
+scientific: Acropora palmata
+# Länge in cm (Breite einer Kolonie. NOAA: bis mindestens 1,8 m hoch und 3,7 m breit)
+length: 50-370
+size: Kolonien bis 3,7 m breit
+colors: [braun, gelb]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: CR
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Breite, flache Äste wie ein Elchgeweih, von einem kräftigen Stamm schräg nach oben.
+  - Goldbraun bis hellbraun, die Spitzen weiß.
+  - Wächst im Flachwasser (meist 0,3–5 m) am Riffdach, in bewegtem Wasser.
+
+behavior: >-
+  Prägte früher die Riffkanten der ganzen Karibik. Seit den 1980er Jahren ist der
+  Bestand vor allem durch die Weißbandkrankheit um 97 % geschrumpft; dazu kommen
+  Korallenbleiche durch Hitzewellen, Verschmutzung und Überfischung (NOAA). Gesund
+  wachsen die Äste bis 13 cm im Jahr.
+lookalikes: >-
+  Die Hirschgeweihkoralle (*Acropora cervicornis*) hat dünne, runde Äste. Feuerkorallen
+  (*Millepora*) wachsen ebenfalls in Platten und Ästen, sind gelblich mit weißen Rändern
+  und nesseln stark.
+caution: >-
+  Nicht berühren, nicht darauf stehen und mit den Flossen Abstand halten: Schon leichte
+  Berührungen schädigen das Gewebe. Steinkorallen sind international geschützt (CITES,
+  Anhang II).
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/338807344
+  source: iNaturalist
+  caption: Elchgeweihkoralle, Jungferninseln
+  author: Pauline Walsh Jacobson
+  license: CC BY 4.0
+
+sources:
+  - title: "NOAA Fisheries: Elkhorn Coral"
+    url: https://www.fisheries.noaa.gov/species/elkhorn-coral
+  - title: "SeaLifeBase: Acropora palmata"
+    url: https://www.sealifebase.se/summary/Acropora-palmata.html

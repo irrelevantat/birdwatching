@@ -1,0 +1,41 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Pazifischer Rotfeuerfisch
+english: Red Lionfish
+scientific: Pterois volitans
+# Länge in cm (FishBase: höchstens 46 cm)
+length: 20-46
+colors: [rotbraun, weiß]
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Senkrechte rotbraune und weiße Streifen über Kopf und Körper.
+  - Lange, fächerartige Brustflossen.
+  - Lange, freistehende Stacheln der Rückenflosse, giftig.
+
+behavior: >-
+  Stammt aus dem Indopazifik und ist in der Karibik eingeschleppt: In Nicaragua seit
+  2010 belegt (USGS). Ruht tagsüber oft kopfunter unter Überhängen und jagt nachts
+  kleine Fische, Garnelen und Krabben, die er mit den gespreizten Brustflossen in die
+  Enge treibt.
+lookalikes: >-
+  Der Teufelsfeuerfisch (*Pterois miles*) sieht fast gleich aus; auch er ist in die
+  Karibik eingeschleppt worden.
+caution: >-
+  Die Stacheln sind giftig, ein Stich ist sehr schmerzhaft. Nicht anfassen. Nach einem
+  Stich die Stelle in heißes Wasser halten (FishBase) und ärztlich versorgen lassen. Als
+  Speisefisch ist er unbedenklich und wird in der Karibik vielerorts gezielt gefangen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/113880693
+  source: iNaturalist
+  caption: Pazifischer Rotfeuerfisch, Bocas del Toro (Panama)
+  author: Alexis Garretson
+  license: CC0
+
+sources:
+  - title: "FishBase: Pterois volitans"
+    url: https://www.fishbase.se/summary/Pterois-volitans.html
+  - title: "USGS Nonindigenous Aquatic Species: Red Lionfish (Pterois volitans/miles), Factsheet"
+    url: https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=963

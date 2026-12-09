@@ -1,0 +1,65 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Blaukopf-Junker" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#dfeaee"/>
+  <path d="M98 72 C104 65 114 62 126 61.5 C160 60 198 66 226 79 L230 90 L120 76 Z" fill="#2f9a78" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M140 117 C152 127 190 125 224 111 L230 100 L140 114 Z" fill="#2f9a78" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M234 89 C250 82 266 74 284 69 C275 80 269 88 267 95 C269 102 275 110 284 121 C266 116 250 108 234 101 Z" fill="#46b58c" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M234.0 93.7 L234.0 89.0 L264.5 75.7 L274.1 72.1 L284.0 69.0 L275.5 79.8 Z" fill="#22465c"/>
+  <path d="M234.0 96.3 L275.5 110.2 L284.0 121.0 L274.1 117.9 L264.5 114.3 L234.0 101.0 Z" fill="#22465c"/>
+  <path d="M234 89 C250 82 266 74 284 69 C275 80 269 88 267 95 C269 102 275 110 284 121 C266 116 250 108 234 101 Z" fill="none" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M30 97 C36 85 54 73 84 69 C120 65 170 68 206 80 C220 84 230 86 238 88 L238 102 C228 104 216 107 204 111 C170 120 120 124 84 121 C58 118 40 110 30 99 Z" fill="#3cb07a" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M30.0 97.0 L33.7 91.4 L39.1 86.0 L46.3 80.9 L53.4 77.3 L61.5 74.1 L70.8 71.4 L81.2 69.4 L92.2 68.2 L89.8 121.4 L81.6 120.7 L72.4 119.2 L64.0 117.3 L54.5 114.4 L47.7 111.5 L40.3 107.5 L35.3 103.9 L30.0 99.0 Z" fill="#3a8fe0"/>
+  <path d="M92.2 68.2 L103.2 67.6 L100.8 121.9 L89.8 121.4 Z" fill="#1d2823"/>
+  <path d="M103.2 67.6 L119.2 67.3 L116.8 121.9 L100.8 121.9 Z" fill="#e8f5fb"/>
+  <path d="M119.2 67.3 L130.2 67.6 L127.8 121.6 L116.8 121.9 Z" fill="#1d2823"/>
+  <path d="M30 97 C36 85 54 73 84 69 C120 65 170 68 206 80 C220 84 230 86 238 88 L238 102 C228 104 216 107 204 111 C170 120 120 124 84 121 C58 118 40 110 30 99 Z" fill="none" stroke="#1d2823" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M136 100 C144 93 158 93 166 97 C158 104 144 106 136 100 Z" fill="#a9dcc4" stroke="#1d2823" stroke-width="1.1199999999999999" stroke-linejoin="round"/>
+  <path d="M30 98 L39 99.6" stroke="#1d2823" stroke-width="1.26" stroke-linecap="round"/>
+  <circle cx="54" cy="88" r="4.4" fill="#ffffff" stroke="#1d2823" stroke-width="1.19"/>
+  <circle cx="54" cy="88" r="2.29" fill="#1d2823"/>
+  <g transform="translate(120 128) scale(0.5)">
+  <path d="M98 72 C104 65 114 62 126 61.5 C160 60 198 66 226 79 L230 90 L120 76 Z" fill="#e9cf6a" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M140 117 C152 127 190 125 224 111 L230 100 L140 114 Z" fill="#e9cf6a" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M234 90 L262 83 C266 91 266 99 262 107 L234 100 Z" fill="#e9cf6a" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M30 97 C36 85 54 73 84 69 C120 65 170 68 206 80 C220 84 230 86 238 88 L238 102 C228 104 216 107 204 111 C170 120 120 124 84 121 C58 118 40 110 30 99 Z" fill="#f2cf3c" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M35.5 103.9 L237.5 99.0 L237.5 102.1 L220.5 106.1 L201.0 111.8 L187.0 114.8 L172.0 117.4 L156.5 119.4 L137.0 121.1 L121.0 121.8 L105.5 122.0 L91.0 121.5 L81.5 120.7 L70.5 118.9 L60.0 116.2 L51.0 113.0 L43.0 109.1 L35.5 104.1 Z" fill="#fbf0c4"/>
+  <path d="M66.0 90.0 L237.5 92.0 L237.5 98.0 L66.0 96.0 Z" fill="#3d3a2c"/>
+  <path d="M100 70.5 C105 65 110 63 116 62.5 L118 71 Z" fill="#1d2823"/>
+  <path d="M30 97 C36 85 54 73 84 69 C120 65 170 68 206 80 C220 84 230 86 238 88 L238 102 C228 104 216 107 204 111 C170 120 120 124 84 121 C58 118 40 110 30 99 Z" fill="none" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M136 100 C144 93 158 93 166 97 C158 104 144 106 136 100 Z" fill="#f6e39a" stroke="#1d2823" stroke-width="2.08" stroke-linejoin="round"/>
+  <path d="M30 98 L39 99.6" stroke="#1d2823" stroke-width="2.3400000000000003" stroke-linecap="round"/>
+  <circle cx="54" cy="88" r="4.4" fill="#ffffff" stroke="#1d2823" stroke-width="2.21"/>
+  <circle cx="54" cy="88" r="2.29" fill="#1d2823"/>
+  </g>
+  <g class="mk">
+    <line x1="40" y1="42" x2="66" y2="92" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="40" y1="42" x2="66" y2="92" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="66" cy="92" r="3.6" fill="#ffffff"/>
+    <circle cx="66" cy="92" r="2.2" fill="#1d2823"/>
+    <circle cx="40" cy="42" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="40" y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="112" y1="30" x2="110" y2="80" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="112" y1="30" x2="110" y2="80" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="110" cy="80" r="3.6" fill="#ffffff"/>
+    <circle cx="110" cy="80" r="2.2" fill="#1d2823"/>
+    <circle cx="112" cy="30" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="112" y="34" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="196" y1="36" x2="182" y2="96" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="196" y1="36" x2="182" y2="96" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="182" cy="96" r="3.6" fill="#ffffff"/>
+    <circle cx="182" cy="96" r="2.2" fill="#1d2823"/>
+    <circle cx="196" cy="36" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="196" y="40" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="110" y1="198" x2="176" y2="175" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="110" y1="198" x2="176" y2="175" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="176" cy="175" r="3.6" fill="#ffffff"/>
+    <circle cx="176" cy="175" r="2.2" fill="#1d2823"/>
+    <circle cx="110" cy="198" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="110" y="202" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

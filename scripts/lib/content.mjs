@@ -255,7 +255,7 @@ function loadSpecies(kind, id, dir, problems, locators) {
   const sizeValue = bird[size.field];
   if (sizeValue !== undefined) {
     try {
-      bird.len = parseLength(sizeValue, size.hint);
+      bird.len = parseLength(sizeValue, size.hint, size.max);
     } catch (e) {
       problems.errors.push({ file, path: size.field, message: e.message });
     }

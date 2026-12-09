@@ -542,7 +542,7 @@ test('butterflies load from their own folder and region file', () => {
   const index = fs.readFileSync(path.join(out, 'schmetterlinge', 'index.html'), 'utf8');
   assert.match(index, /<h1>Schmetterlingsführer<\/h1>/);
   assert.match(index, /<a href="\.\.\/">Vögel <b>1<\/b><\/a>/);
-  assert.match(index, /<a href="\.\.\/schmetterlinge\/" aria-current="page">Schmetterlinge <b>1<\/b><\/a>/);
+  assert.match(index, /<a href="\.\.\/schmetterlinge\/" aria-current="page"><span class="k-long">Schmetterlinge<\/span><span class="k-short">Falter<\/span> <b>1<\/b><\/a>/);
   assert.doesNotMatch(index, /href="\.\.\/see\/"/);
   const birds = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
   assert.match(birds, /<h1>Vogelführer<\/h1>/);
@@ -562,11 +562,32 @@ test('the animal type switch leads to the overview when the other type lacks thi
   // Hauptseite: die eigene Tiergruppe ist die Seite selbst, die andere führt zu ihrer Übersicht
   assert.equal(
     kinds('see/index.html'),
-    '<li><a href="../see/" aria-current="page">Vögel <b>1</b></a></li><li><a href="../schmetterlinge/" aria-label="Schmetterlinge (andere Regionen)">Schmetterlinge</a></li>',
+    '<li><a href="../see/" aria-current="page">Vögel <b>1</b></a></li><li><a href="../schmetterlinge/" aria-label="Schmetterlinge (andere Regionen)"><span class="k-long">Schmetterlinge</span><span class="k-short">Falter</span></a></li>',
   );
   // Steckbriefe und Unterseiten gehören zur Tiergruppe, sind aber nicht ihre Hauptseite
   assert.match(kinds('see/arten/fischadler/index.html'), /^<li><a href="\.\.\/\.\.\/\.\.\/see\/" aria-current="true">Vögel <b>1<\/b><\/a><\/li><li><a href="\.\.\/\.\.\/\.\.\/schmetterlinge\/" aria-label="Schmetterlinge \(andere Regionen\)">/);
   assert.match(kinds('schmetterlinge/wald/quellen/index.html'), /^<li><a href="\.\.\/\.\.\/\.\.\/" aria-label="Vögel \(andere Regionen\)">Vögel<\/a><\/li><li><a href="\.\.\/\.\.\/\.\.\/schmetterlinge\/wald\/" aria-current="true">/);
+});
+
+test('short names in the animal type switch follow site.yml', () => {
+  const kinds = (siteYml) => {
+    const dir = fixture({
+      'content/site.yml': siteYml,
+      'content/butterflies/dryas-iulia/butterfly.yml': FALTER,
+      'content/regions/see/butterflies.yml': FALTER_REGION,
+    });
+    const out = path.join(dir, '_site');
+    assert.ok(build({ root: dir, out }).ok);
+    return /<nav class="kinds" aria-label="Tiergruppe wählen"><ul>(.*?)<\/ul><\/nav>/.exec(page(out, 'index.html'))[1];
+  };
+  // Ein eigener Name gilt ohne eigenen Kurznamen auch auf schmalen Bildschirmen
+  assert.match(kinds('title: Test\nanimals:\n  schmetterlinge:\n    label: Tagfalter\n'), /<a href="schmetterlinge\/">Tagfalter <b>1<\/b><\/a>/);
+  // … der Standardname dagegen behält den Kurznamen
+  assert.match(kinds('title: Test\nanimals:\n  schmetterlinge:\n    label: Schmetterlinge\n'), /<span class="k-short">Falter<\/span>/);
+  assert.match(
+    kinds('title: Test\nanimals:\n  voegel:\n    short: Vogel\n'),
+    /<a href="\.\/" aria-current="page"><span class="k-long">Vögel<\/span><span class="k-short">Vogel<\/span> <b>1<\/b><\/a>.*<span class="k-short">Falter<\/span>/,
+  );
 });
 
 test('a region file may not use species of another animal type', () => {
@@ -589,7 +610,7 @@ test('the folder name of an animal type cannot be a region', () => {
 
 test('a region folder without any region file is reported', () => {
   const r = loadContent(fixture({ 'content/regions/leer/notiz.txt': 'x' }));
-  assert.match(messages(r.errors), /keine Regionsdatei \(region\.yml, butterflies\.yml\)/);
+  assert.match(messages(r.errors), /keine Regionsdatei \(region\.yml, butterflies\.yml, seacreatures\.yml\)/);
 });
 
 test('a butterfly-only site has no switch and its overview at the root', () => {
@@ -607,6 +628,50 @@ test('a butterfly-only site has no switch and its overview at the root', () => {
   assert.match(root, /href="schmetterlinge\/see\/"/);
   assert.doesNotMatch(root, /class="kinds"/);
   assert.doesNotMatch(fs.readFileSync(path.join(out, 'schmetterlinge', 'see', 'index.html'), 'utf8'), /class="kinds"/);
+});
+
+const HAI = 'name: Ammenhai\nenglish: Nurse Shark\nscientific: Ginglymostoma cirratum\nlength: 150-308\ncolors: [braun, grau]\nmarks: [A]\ncaution: Beißt, wenn man ihn am Schwanz zieht.\n';
+const HAI_REGION = 'name: See\ntitle: Meerestiere am See\nseacreatures:\n  - id: ammenhai\n    status: 3 Meldungen\nplaces:\n  sites:\n    - name: Riff\n      seacreatures: [ammenhai]\n';
+
+test('sea creatures load from their own folder and region file, with lengths in metres and a caution paragraph', () => {
+  const dir = fixture({ 'content/seacreatures/ammenhai/seacreature.yml': HAI, 'content/regions/see/seacreatures.yml': HAI_REGION });
+  const r = loadContent(dir);
+  assert.equal(r.errors.length, 0, messages(r.errors));
+  assert.deepEqual(r.regions.map((g) => `${g.kind.id}:${g.path}`), ['voegel:see/', 'meerestiere:meerestiere/see/']);
+  assert.deepEqual(r.species.get('meerestiere').get('ammenhai').len, [150, 308]);
+
+  const out = path.join(dir, '_site');
+  assert.ok(build({ root: dir, out }).ok);
+  const home = page(out, 'meerestiere/see/index.html');
+  assert.match(home, /<h2 id="finder-h" tabindex="-1">Meerestier gesehen\?<\/h2>/);
+  assert.match(home, /<legend>Länge<\/legend><div class="opts o-sizes o-sizes-6">/);
+  assert.match(home, /data-s="mensch" data-min="100" data-max="200" data-say="menschengroß"/);
+  assert.match(home, /data-s="riesig" data-min="200" data-max="0" data-say="riesig"/);
+  assert.match(home, /<article class="bird" id="ammenhai" data-len="150 308" data-colors="braun grau" data-sites="0">/);
+  assert.match(home, /<p class="bird-sub"><span>1,5–3,08 m<\/span><\/p>/);
+  assert.match(home, /class="nav-find on" aria-current="page"><svg [^>]*>[\s\S]*?<\/svg><span>Tier gesehen\?<\/span>/);
+  const html = page(out, 'meerestiere/see/arten/ammenhai/index.html');
+  assert.match(html, /<ul class="chips"><li>1,5–3,08 m<\/li><li>3 Meldungen<\/li>/);
+  assert.match(html, /<h2 class="k">Vorsicht<\/h2><p>Beißt, wenn man ihn am Schwanz zieht\.<\/p>/);
+  assert.match(html, /inaturalist\.org\/taxa\/search\?q=Ginglymostoma\+cirratum/);
+  assert.match(page(out, 'meerestiere/see/orte/index.html'), /<a class="site-find" href="\.\.\/\?ort=riff#finder"><svg [^>]*>[\s\S]*?<\/svg>Hier ein Meerestier gesehen\?<\/a>/);
+  for (const rel of ['meerestiere/see/index.html', 'meerestiere/see/arten/ammenhai/index.html', 'meerestiere/see/orte/index.html']) {
+    assert.doesNotMatch(page(out, rel), /xeno-canto|Fischadler|Vogel gesehen/, rel);
+  }
+  const index = page(out, 'meerestiere/index.html');
+  assert.match(index, /<h1>Meeresführer<\/h1>/);
+  assert.match(index, /<a href="\.\.\/meerestiere\/" aria-current="page"><span class="k-long">Meerestiere<\/span><span class="k-short">Meer<\/span> <b>1<\/b><\/a>/);
+});
+
+test('sea creatures may be up to 10 m long; the folder name „meerestiere“ is reserved', () => {
+  const long = (len) => loadContent(fixture({
+    'content/seacreatures/ammenhai/seacreature.yml': HAI.replace('150-308', len),
+    'content/regions/see/seacreatures.yml': HAI_REGION,
+  }));
+  assert.equal(long('400-1000').errors.length, 0, messages(long('400-1000').errors));
+  assert.match(messages(long('1200').errors), /length/);
+  const r = loadContent(fixture({ 'content/regions/meerestiere/region.yml': 'name: M\ntitle: M\nbirds:\n  - id: fischadler\n' }));
+  assert.match(messages(r.errors), /„meerestiere“ ist für die Seiten der Tiergruppe Meerestiere reserviert/);
 });
 
 test('more species need a name or a scientific name; scientific names alone are italic', () => {

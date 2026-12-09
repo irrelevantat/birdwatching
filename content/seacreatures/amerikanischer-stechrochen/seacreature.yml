@@ -1,0 +1,45 @@
+# Art-Steckbrief (Meerestier). Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Amerikanischer Stechrochen
+english: Southern Stingray
+scientific: Hypanus americanus
+# Länge in cm (Breite der Scheibe. FishBase: häufig 90 cm, höchstens 2 m)
+length: 90-200
+size: 0,9–2 m breit
+colors: [grau, braun]
+# Rote Liste der IUCN (über FishBase/SeaLifeBase, Stand 2025)
+iucn: NT
+
+# Bestimmungsmerkmale. Die Reihenfolge entspricht den Nummern in plate.svg.
+marks:
+  - Rautenförmige Scheibe mit spitzen seitlichen Ecken.
+  - Oberseite grau bis olivbraun, ohne Punkte; Unterseite weiß.
+  - Augen und Spritzlöcher erhöht auf der Oberseite.
+  - Langer, peitschenartiger Schwanz mit gesägtem Giftstachel.
+
+behavior: >-
+  Lebt auf Sand, in Seegraswiesen, Lagunen und am Riffhang, allein, paarweise oder in
+  Gruppen. Gräbt sich tagsüber in den Sand ein und sucht nachts Futter, meist in
+  Seegraswiesen: Er wedelt Mulden in den Boden und frisst Muscheln, Würmer, Garnelen,
+  Krabben und kleine Fische. Lässt sich an Putzerstationen von Blaukopf-Junkern und
+  Spanischen Schweinslippfischen putzen.
+lookalikes: >-
+  Der Gefleckte Adlerrochen schwimmt im Freiwasser und hat weiße Punkte auf dunklem
+  Rücken. Der Jamaika-Stechrochen (*Urobatis jamaicensis*) ist viel kleiner, fast rund
+  und hat einen kurzen Schwanz mit Schwanzflosse.
+caution: >-
+  Der Stachel im Schwanz ist giftig, ein Stich ist sehr schmerzhaft. Rochen stechen,
+  wenn man auf sie tritt oder sie bedrängt: Im flachen Wasser über Sand die Füße
+  schlurfen lassen und nicht von oben an einen Rochen heranschwimmen.
+
+# Foto von iNaturalist (npm run fotos lädt es herunter)
+photo:
+  url: https://www.inaturalist.org/photos/282892107
+  source: iNaturalist
+  caption: Amerikanischer Stechrochen, Big Corn Island
+  author: Martin Gutewort
+  license: CC BY 4.0
+
+sources:
+  - title: "FishBase: Hypanus americanus"
+    url: https://www.fishbase.se/summary/Hypanus-americanus.html
