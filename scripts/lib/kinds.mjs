@@ -71,7 +71,7 @@ export const KINDS = [
     // Liste der Arten bei einem Ort (für Screenreader)
     siteSpecies: 'Typische Arten',
     // Beispiele in den Hinweisen der Skripte: eine vorhandene Art und eine, die es noch nicht gibt
-    examples: { existing: 'fischadler', new: 'Kahnschnabel' },
+    examples: { existing: 'fischadler', new: 'Schneckenweih' },
     links: (sp) => [link(`https://xeno-canto.org/explore?query=${queryValue(sp.xenocanto || sp.english || sp.scientific)}`, 'Rufe bei xeno-canto')],
     mediaNote: 'Tonaufnahmen bei xeno-canto tragen ebenfalls je eigene CC-Lizenzen.',
     placeholder: BIRD_PLACEHOLDER,

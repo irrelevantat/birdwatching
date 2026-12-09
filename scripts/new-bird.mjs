@@ -3,9 +3,9 @@
 // bei --type schmetterlinge content/butterflies/<id>/butterfly.yml) und trägt sie auf
 // Wunsch gleich in eine Region ein.
 //
-//   npm run neue-art -- "Kahnschnabel"
-//   npm run neue-art -- "Kahnschnabel" --region ometepe --group wasser
-//   npm run neue-art -- "Kahnschnabel" --english "Boat-billed Heron" --scientific "Cochlearius cochlearius"
+//   npm run neue-art -- "Schneckenweih"
+//   npm run neue-art -- "Schneckenweih" --region ometepe --group wasser
+//   npm run neue-art -- "Schneckenweih" --english "Snail Kite" --scientific "Rostrhamus sociabilis"
 //   npm run neue-art -- "Heliconius hecale" --type schmetterlinge --region ometepe --group garten-waldrand
 //
 // --group ist der Lebensraum (eine id unter „groups“ in der Regionsdatei). Weitere Lebensräume
@@ -40,7 +40,7 @@ if (!kind) fail(`Tiergruppe „${args.type}“ gibt es nicht. Erlaubt: ${KINDS.m
 const typeFlag = kind === DEFAULT_KIND ? '' : ` --type ${kind.id}`;
 const parsed = nameAndId(args._.join(' '));
 if (!parsed) {
-  fail('Bitte einen Namen angeben, z. B.: npm run neue-art -- "Kahnschnabel" [--region ometepe] [--group wasser] [--type schmetterlinge]');
+  fail('Bitte einen Namen angeben, z. B.: npm run neue-art -- "Schneckenweih" [--region ometepe] [--group wasser] [--type schmetterlinge]');
 }
 const { id, name, guessed } = parsed;
 const dir = path.join(ROOT, 'content', kind.dir, id);

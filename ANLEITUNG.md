@@ -105,17 +105,17 @@ im Zwischenspeicher und Abgleich von
 1. Art anlegen und gleich in eine Region eintragen:
 
    ```bash
-   npm run neue-art -- "Kahnschnabel" --region ometepe --group wasser
+   npm run neue-art -- "Schneckenweih" --region ometepe --group wasser
    ```
 
-   Optional mit `--english "Boat-billed Heron" --scientific "Cochlearius cochlearius"`
+   Optional mit `--english "Snail Kite" --scientific "Rostrhamus sociabilis"`
    (Werte mit Leerzeichen in Anführungszeichen). Hat die Region Lebensräume
-   (`groups`), ist `--group` Pflicht. Das legt `content/birds/kahnschnabel/bird.yml`
+   (`groups`), ist `--group` Pflicht. Das legt `content/birds/schneckenweih/bird.yml`
    aus der Vorlage an und ergänzt in `content/regions/ometepe/region.yml` unter
    `birds` einen Eintrag. Weitere Lebensräume dort als Liste ergänzen, z. B.
    `group: [wasser, himmel]`.
 
-   *Ohne Skript:* Ordner `content/birds/kahnschnabel/` anlegen, `vorlagen/bird.yml`
+   *Ohne Skript:* Ordner `content/birds/schneckenweih/` anlegen, `vorlagen/bird.yml`
    hineinkopieren und in der `region.yml` unter `birds:` einen Eintrag ergänzen.
 
 2. `bird.yml` ausfüllen (Pflicht sind nur `name` und `scientific`; `length` und
@@ -553,7 +553,7 @@ content/regions/ometepe/region.yml
   ✖ Fehler  Zeile 122 · birds[9].group: Art „nacktkehlreiher“: Gruppe „wassr“ ist oben unter groups nicht definiert. Meintest du „wasser“?
 content/birds/fischadler/bird.yml
   ✖ Fehler  Zeile 11 · behaviour: Unbekanntes Feld „behaviour“. Meintest du „behavior“?
-content/birds/kahnschnabel
+content/birds/schneckenweih
   ⚠ Hinweis Noch keine Zeichnung (plate.svg); es wird ein Platzhalter angezeigt
 ```
 
@@ -584,7 +584,7 @@ Kleine Änderungen gehen auch auf github.com: Datei öffnen, auf den Stift
 branch … and start a pull request“** auswählen und bestätigen. GitHub Actions prüft
 die Änderung im Pull Request; ist alles grün, kann er gemergt werden. Neue Ordner
 legst du mit „Add file → Create new file“ an, indem du den Pfad mit `/` eintippst,
-z. B. `content/birds/kahnschnabel/bird.yml`.
+z. B. `content/birds/schneckenweih/bird.yml`.
 
 ### Schriften
 
