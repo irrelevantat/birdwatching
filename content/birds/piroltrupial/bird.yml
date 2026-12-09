@@ -1,0 +1,27 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Piroltrupial
+english: Streak-backed Oriole
+scientific: Icterus pustulatus
+length: 19-23
+colors: [orange, schwarz, weiß]
+marks:
+  - Kopf leuchtend orange, kleiner schwarzer Kehllatz und schwarzer Zügel
+  - Orangefarbener Rücken mit schwarzen Strichen
+  - Schwarze Flügel mit breiter weißer Binde und weißen Säumen
+  - Schwarzer Schwanz
+behavior: >-
+  In Trockenwald, Gärten, Alleen und Weiden mit Bäumen. Besucht blühende Bäume wegen des
+  Nektars und flicht lange, hängende Beutelnester an dünne Zweige. Weibchen und
+  Jungvögel sind gelblicher, ihr Rücken ist olivgrün und weniger gestrichelt.
+lookalikes: >-
+  Der Baltimoretrupial (Wintergast) hat beim Männchen einen schwarzen Kopf. Der
+  Tropfentrupial (Spot-breasted Oriole) hat schwarze Tupfen an den Brustseiten und
+  einen ungestrichelten schwarzen Rücken, der größere Schwarzkehltrupial (Altamira
+  Oriole) einen schwarzen Rücken und eine orange Schulter.
+photo:
+  url: https://www.inaturalist.org/photos/485214962
+  source: iNaturalist
+  caption: Piroltrupial-Männchen bei La Paz Centro, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Großer Gelbschenkel
+english: Greater Yellowlegs
+scientific: Tringa melanoleuca
+length: 29-33
+colors: [grau, weiß, gelb]
+marks:
+  - Langer, leicht aufgebogener Schnabel, etwa anderthalbmal so lang wie der Kopf
+  - Oberseite grau mit hellen Tupfen, Hals fein gestrichelt
+  - Lange, leuchtend gelbe Beine
+behavior: >-
+  Watet aktiv durch Lagunen, Salinen und Flussmündungen und rennt kleinen Fischen
+  hinterher. Ruft beim Auffliegen laut und meist dreisilbig „tjü-tjü-tjü“. Im Flug zeigt
+  er einen weißen Bürzel und keine Flügelbinde.
+lookalikes: >-
+  Der Kleine Gelbschenkel (Lesser Yellowlegs) ist kleiner und zierlicher, sein
+  Schnabel ist gerade, dünn und nur etwa kopflang, und er ruft weicher, meist ein- bis
+  zweisilbig. Beide stehen oft nebeneinander. Der Schlammtreter hat graue Beine.
+photo:
+  url: https://www.inaturalist.org/photos/762625458
+  source: iNaturalist
+  caption: Großer Gelbschenkel bei Tola, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

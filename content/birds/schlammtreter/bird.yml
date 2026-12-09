@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Schlammtreter
+english: Willet
+scientific: Tringa semipalmata
+length: 33-41
+colors: [grau, weiß, schwarz]
+marks:
+  - Kräftiger, gerader grauer Schnabel
+  - Im Winter schlicht hellgrau, ohne deutliche Zeichnung
+  - Graublaue Beine
+  - Im Flug breites weißes Band auf schwarzen Flügeln
+behavior: >-
+  Großer, eher unscheinbarer Watvogel, der im Flug plötzlich auffällt: Dann leuchtet das
+  schwarz-weiße Flügelmuster, und er ruft laut und gellend. Sucht an Stränden,
+  Schlickflächen und Lagunenufern mit dem Schnabel im Boden nach Krabben und Würmern.
+lookalikes: >-
+  Der Große Gelbschenkel ist schlanker, hat leuchtend gelbe Beine, einen dünneren Schnabel
+  und im Flug nur einen weißen Bürzel ohne Flügelband. Der Hudsonbrachvogel hat einen
+  gebogenen Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/248931016
+  source: iNaturalist
+  caption: Schlammtreter an der Riviera Maya, Mexiko
+  author: Daniel Pineda Vera
+  license: CC BY 4.0

@@ -1,0 +1,58 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Amerikanischer Scherenschnabel im Flug" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#dbe7ec"/>
+  <path d="M0 170 H320 V240 H0 Z" fill="#9fc3cb"/>
+  <path d="M86 172 q16 2 40 -2" stroke="#ffffff" stroke-width="1.6" fill="none"/>
+  <path d="M126 172 C170 170 220 172 300 168" stroke="#ffffff" stroke-width="1.2" fill="none" opacity=".8"/>
+  <path d="M20 196 h40 M150 220 h50 M240 204 h40" stroke="#ffffff" stroke-width="1.4" opacity=".7"/>
+  <path d="M166 140 L206 70 L240 46 L228 72 L190 146 Z" fill="#1d2823" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M166 140 L206 70 L240 46 L228 72 L190 146 Z" fill="#3a3a3e"/>
+  <path d="M124 145 L82 176 L86 178 L126 150 Z" fill="#e2452e" stroke="#1d2823" stroke-width="1"/>
+  <path d="M100 163 L82 176 L86 178 L102 166 Z" fill="#1d1d1d"/>
+  <path d="M124 142 L104 147 L124 147 Z" fill="#e2452e" stroke="#1d2823" stroke-width="1"/>
+  <path d="M112 144.5 L104 147 L112 147 Z" fill="#1d1d1d"/>
+  <path d="M206 145 L240 139 L230 150 L240 157 L206 157 Z" fill="#1d2823" stroke="#1d2823" stroke-width="2.8" stroke-linejoin="round"/>
+  <ellipse cx="172" cy="150" rx="42" ry="13" fill="#1d2823" stroke="#1d2823" stroke-width="2.8" stroke-linejoin="round"/>
+  <circle cx="132" cy="146" r="12" fill="#1d2823" stroke="#1d2823" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M206 145 L240 139 L230 150 L240 157 L206 157 Z" fill="#f7f7f4"/>
+  <ellipse cx="172" cy="150" rx="42" ry="13" fill="#f7f7f4"/>
+  <circle cx="132" cy="146" r="12" fill="#f7f7f4"/>
+  <clipPath id="c2"><path d="M206 145 L240 139 L230 150 L240 157 L206 157 Z"/><ellipse cx="172" cy="150" rx="42" ry="13"/><circle cx="132" cy="146" r="12"/></clipPath>
+  <g clip-path="url(#c2)"><path d="M120 144 Q150 132 210 140 L210 146 Q160 142 120 148 Z" fill="#1a1a1c"/><path d="M124 136 Q140 132 210 138 L212 132 L120 130 Z" fill="#1a1a1c"/><path d="M204 142 L236 136 L232 146 L204 148 Z" fill="#9a9a9a"/></g>
+  <path d="M150 148 Q196 170 262 214 Q214 196 186 184 Q176 166 184 152 Z" fill="#1d2823" stroke="#1d2823" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M150 148 Q196 170 262 214 Q214 196 186 184 Q176 166 184 152 Z" fill="#1a1a1c"/>
+  <clipPath id="c3"><path d="M150 148 Q196 170 262 214 Q214 196 186 184 Q176 166 184 152 Z"/></clipPath>
+  <g clip-path="url(#c3)"><path d="M184 152 Q176 166 186 184 L194 180 Q186 168 192 154 Z" fill="#f7f7f4"/></g>
+  <circle cx="128" cy="143" r="2" fill="#2a1a12"/><circle cx="127.4" cy="142.4" r="0.7" fill="#fff"/>
+  <g class="mk">
+    <line x1="60" y1="136" x2="96" y2="166" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="60" y1="136" x2="96" y2="166" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="96" cy="166" r="3.6" fill="#ffffff"/>
+    <circle cx="96" cy="166" r="2.2" fill="#1d2823"/>
+    <circle cx="60" cy="136" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="60" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="176" y1="104" x2="174" y2="138" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="176" y1="104" x2="174" y2="138" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="174" cy="138" r="3.6" fill="#ffffff"/>
+    <circle cx="174" cy="138" r="2.2" fill="#1d2823"/>
+    <circle cx="176" cy="104" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="176" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="282" y1="184" x2="236" y2="200" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="282" y1="184" x2="236" y2="200" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="236" cy="200" r="3.6" fill="#ffffff"/>
+    <circle cx="236" cy="200" r="2.2" fill="#1d2823"/>
+    <circle cx="282" cy="184" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="282" y="188" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="140" y1="214" x2="186" y2="176" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="140" y1="214" x2="186" y2="176" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="186" cy="176" r="3.6" fill="#ffffff"/>
+    <circle cx="186" cy="176" r="2.2" fill="#1d2823"/>
+    <circle cx="140" cy="214" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="140" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Buschorganist, Männchen" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#e3ecd6"/>
+  <path d="M30 176 C98 168 158 172 236 164" stroke="#7a5a3c" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="44" cy="150" rx="11" ry="4.5" transform="rotate(-25 44 150)" fill="#6f9a4a"/>
+  <ellipse cx="226" cy="140" rx="11" ry="4.5" transform="rotate(-30 226 140)" fill="#6f9a4a"/>
+  <circle cx="214" cy="146" r="4" fill="#f2f0e0" stroke="#9a9a7a"/><circle cx="222" cy="150" r="4" fill="#f2f0e0" stroke="#9a9a7a"/><circle cx="216" cy="155" r="4" fill="#f2f0e0" stroke="#9a9a7a"/>
+  <path d="M96 99 Q88 100 82 104 Q88 108 96 108 Z" fill="#2a2a2e" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M140 156 V172 M152 156 V171 M136 172 h8 M148 171 h8" stroke="#4a4a4a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M170 140 L204 160 L196 168 L164 152 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="146" cy="132" rx="38" ry="28" transform="rotate(20 146 132)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="124" cy="112" rx="22" ry="20" transform="rotate(20 124 112)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="112" cy="104" r="20" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M170 140 L204 160 L196 168 L164 152 Z" fill="#1e2433"/>
+  <ellipse cx="146" cy="132" rx="38" ry="28" transform="rotate(20 146 132)" fill="#f4cc1c"/>
+  <ellipse cx="124" cy="112" rx="22" ry="20" transform="rotate(20 124 112)" fill="#1e2433"/>
+  <circle cx="112" cy="104" r="20" fill="#1e2433"/>
+  <clipPath id="c1"><path d="M170 140 L204 160 L196 168 L164 152 Z"/><ellipse cx="146" cy="132" rx="38" ry="28" transform="rotate(20 146 132)"/><ellipse cx="124" cy="112" rx="22" ry="20" transform="rotate(20 124 112)"/><circle cx="112" cy="104" r="20"/></clipPath>
+  <g clip-path="url(#c1)"><path d="M100 84 Q150 86 190 126 L186 150 Q150 124 128 116 L96 110 Z" fill="#1e2433"/><path d="M90 98 Q94 86 106 84 Q110 92 104 100 Z" fill="#f4cc1c"/><path d="M94 106 Q104 126 128 128 L132 112 Q116 112 104 104 Z" fill="#151820"/><path d="M120 96 Q150 104 176 128" stroke="#3a4a7a" stroke-width="3" fill="none" opacity=".8"/></g>
+  <circle cx="106" cy="101" r="2.4" fill="#2a1a12"/><circle cx="105.3" cy="100.2" r="0.8" fill="#fff"/>
+  <g class="mk">
+    <line x1="52" y1="60" x2="98" y2="92" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="52" y1="60" x2="98" y2="92" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="98" cy="92" r="3.6" fill="#ffffff"/>
+    <circle cx="98" cy="92" r="2.2" fill="#1d2823"/>
+    <circle cx="52" cy="60" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="52" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="160" y1="56" x2="150" y2="106" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="160" y1="56" x2="150" y2="106" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="150" cy="106" r="3.6" fill="#ffffff"/>
+    <circle cx="150" cy="106" r="2.2" fill="#1d2823"/>
+    <circle cx="160" cy="56" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="160" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="60" y1="168" x2="112" y2="122" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="60" y1="168" x2="112" y2="122" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="112" cy="122" r="3.6" fill="#ffffff"/>
+    <circle cx="112" cy="122" r="2.2" fill="#1d2823"/>
+    <circle cx="60" cy="168" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="60" y="172" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+</svg>

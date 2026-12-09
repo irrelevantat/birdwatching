@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Rostschwanzammer
+english: Stripe-headed Sparrow
+scientific: Peucaea ruficauda
+length: 15-18
+colors: [braun, schwarz, weiß, grau]
+marks:
+  - Kopf schwarz mit weißem Scheitelstreif und weißem Überaugenstreif
+  - Kräftiger Schnabel, oben dunkel, unten hell
+  - Weiße Kehle, graue Brust
+  - Rücken braun gestreift, Schwanz rostbraun
+behavior: >-
+  Lebt in kleinen, lärmenden Familiengruppen am Boden und in niedrigem Gebüsch von
+  Trockenwald, Weiden und verbuschten Feldern. Die Gruppe hält mit schwatzenden Rufen
+  Kontakt und sitzt oft eng nebeneinander auf einem Zweig.
+lookalikes: >-
+  Kaum zu verwechseln. Der Haussperling hat keinen gestreiften Kopf und bleibt in den
+  Orten.
+photo:
+  url: https://www.inaturalist.org/photos/485215701
+  source: iNaturalist
+  caption: Rostschwanzammer bei La Paz Centro, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

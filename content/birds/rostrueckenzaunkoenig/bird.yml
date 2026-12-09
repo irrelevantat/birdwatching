@@ -1,0 +1,27 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Rostrückenzaunkönig
+english: Rufous-backed Wren
+scientific: Campylorhynchus capistratus
+length: 16-19
+colors: [rotbraun, weiß, schwarz]
+marks:
+  - Schwarze Kappe, breiter weißer Überaugenstreif und schwarzer Augenstreif
+  - Nacken und Rücken leuchtend rotbraun
+  - Unterseite weiß bis cremefarben, ungefleckt
+  - Flügel und Schwanz schwarz-weiß gebändert
+behavior: >-
+  Lebt in Paaren und Familiengruppen in Trockenwald, Gärten und Hecken. Die Partner
+  singen laute, gurgelnde Duette, die man oft schon von weitem hört. Baut kugelige
+  Nester mit seitlichem Eingang, gern in Akazien, deren Ameisen das Nest schützen. Bis
+  vor kurzem hieß die Art mit ihren nördlichen Verwandten Rotnackenzaunkönig
+  (Campylorhynchus rufinucha).
+lookalikes: >-
+  Der Akazienzaunkönig ist kleiner, hat keine schwarze Kappe und kräftig schwarz
+  gebänderte Flanken.
+photo:
+  url: https://www.inaturalist.org/photos/620674036
+  source: iNaturalist
+  caption: Rostrückenzaunkönig in Nicaragua
+  author: Rancho Los Ángeles
+  license: CC0

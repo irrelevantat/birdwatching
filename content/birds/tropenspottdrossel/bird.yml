@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Tropenspottdrossel
+english: Tropical Mockingbird
+scientific: Mimus gilvus
+length: 23-25
+colors: [grau, weiß, schwarz]
+marks:
+  - Grauer Kopf mit dunklem Augenstreif und hellem Überaugenstreif
+  - Unterseite schmutzig weiß
+  - Dunkle Flügel mit zwei schmalen weißen Binden
+  - Langer, dunkler Schwanz mit weißen Ecken
+behavior: >-
+  Sitzt offen auf Leitungen, Zäunen, Dächern und Büschen und singt laut, abwechslungsreich
+  und ausdauernd. Läuft auf Rasen und Plätzen umher und hebt dabei den Schwanz. Breitet sich an der Pazifikküste Mittelamerikas aus.
+lookalikes: >-
+  Kaum zu verwechseln. Tyrannen wie der Trauertyrann sind gelb und sitzen aufrechter,
+  der Langschwanzhäher ist viel größer und blau-weiß.
+photo:
+  url: https://www.inaturalist.org/photos/216292476
+  source: iNaturalist
+  caption: Tropenspottdrossel in Quintana Roo, Mexiko
+  author: Anthony Batista
+  license: CC BY 4.0

@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Rosttäubchen
+english: Ruddy Ground Dove
+scientific: Columbina talpacoti
+length: 15-18
+colors: [rotbraun, grau]
+marks:
+  - Kopf des Männchens hellgrau
+  - Körper zimtrot, ohne Schuppenzeichnung
+  - Wenige schwarze Flecken auf dem Flügel
+behavior: >-
+  Paare und kleine Trupps picken in Gärten, auf Wegen, Feldern und Plätzen Samen auf und
+  fliegen mit leise klapperndem Flügelschlag nur kurz auf. Ruft ein gleichförmiges,
+  zweisilbiges Gurren, oft stundenlang aus einem Busch. Weibchen sind schlicht graubraun,
+  nur Flügel und Bürzel sind rötlich.
+lookalikes: >-
+  Das Sperlingstäubchen ist grauer, hat Kopf und Brust geschuppt und einen rötlichen
+  Schnabelgrund. Das Inkatäubchen ist überall geschuppt und hat einen langen Schwanz mit
+  weißen Seiten.
+photo:
+  url: https://www.inaturalist.org/photos/327229622
+  source: iNaturalist
+  caption: Rosttäubchen-Männchen in Nicaragua
+  author: Rancho Los Ángeles
+  license: CC0

@@ -1,0 +1,1279 @@
+# Region León (Stadt und Umgebung bis zur Pazifikküste und zum Cerro Negro).
+# Alle Felder sind in ANLEITUNG.md erklärt. Texte dürfen *kursiv*, **fett** und
+# [Links](https://example.org) enthalten.
+#
+# Grundlage sind die bei GBIF gesammelten Beobachtungen (vor allem eBird) im Rechteck
+# 87,10° bis 86,55° W und 12,20° bis 12,65° N. Häufigkeit (abundance) ist geschätzt
+# aus dem Anteil der Beobachtungslisten mit der Art am passenden Ort; Monate (months)
+# sind die Monate, in denen eine Art regelmäßig gemeldet wird (fehlt die Angabe:
+# ganzjährig).
+
+name: León
+title: Vögel in León und Umgebung
+local_heading: Rund um León
+eyebrow: León & Umgebung · Pazifikküste, Nicaragua
+summary: >-
+  Kolonialstadt, Pazifikstrand, Mangroven, Salinen und Vulkane: {arten} Arten mit
+  Bestimmungszeichnungen für León und Umgebung, von der Dohlengrackel im Park bis zum
+  Kahnschnabel in den Mangroven von Juan Venado.
+lead: >-
+  León, die zweitgrößte Stadt Nicaraguas, liegt rund 18 km vom Pazifik entfernt am Fuß
+  der Vulkankette der Maribios. Wenige Dutzend Kilometer trennen ganz verschiedene
+  Lebensräume: Gärten und Parks in der Stadt, den Strand von Las Peñitas und Poneloya,
+  die Mangroven des Naturreservats Isla Juan Venado, die Salinen und Lagunen von
+  Salinas Grandes und den trockenen Buschwald am Cerro Negro. Dieser Führer zeigt
+  {arten} Arten, die hier regelmäßig gemeldet werden: Stadtvögel, Reiher, Watvögel und
+  Seevögel der Küste, Arten des pazifischen Trockenwalds und die Zugvögel aus
+  Nordamerika, die von September bis April hier überwintern.
+updated: Dezember 2026
+order: 3
+
+facts:
+  - value: "343"
+    label: Vogelarten bei GBIF gemeldet (ganzes Gebiet)
+  - value: rund 2.900
+    label: Beobachtungslisten, fast alle bei eBird
+  - value: 18 km
+    label: von der Stadt bis zum Pazifik
+  - value: "1850"
+    label: entstand der Cerro Negro, der jüngste Vulkan Mittelamerikas
+
+groups:
+  - id: stadt
+    label: Stadt, Gärten & Parks
+  - id: trockenwald
+    label: Trockenwald, Buschland & Vulkane
+  - id: kueste
+    label: Strand, Salinen & Lagunen
+  - id: mangrove
+    label: Mangroven & Flussmündungen
+  - id: himmel
+    label: Am Himmel & über dem Meer
+
+birds:
+  # Stadt, Gärten & Parks
+  - id: weissfluegeltaube
+    group: [stadt, trockenwald]
+    local: Tórtola aliblanca
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Der am häufigsten gemeldete Vogel der Stadt: auf Leitungen, Dächern und in den
+      Bäumen der Parks, morgens oft in kleinen Trupps. Auch an der Küste und in Salinas
+      Grandes überall.
+  - id: dohlengrackel
+    group: [stadt, kueste]
+    local: Zanate
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      In jedem Park, an Märkten und Strandbars und abends lärmend an den Schlafbäumen.
+      In Salinas Grandes und an der Mündung bei Las Peñitas ebenso häufig wie in der
+      Stadt.
+  - id: trauertyrann
+    group: [stadt, kueste]
+    local: Tirano tropical
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Sitzt gut sichtbar auf Leitungen, Zäunen und kahlen Zweigen, in der Stadt wie an
+      der Küste. Im Nordwinter kommt der Scherenschwanz-Königstyrann dazu.
+  - id: schwefelmaskentyrann
+    group: [stadt, mangrove]
+    local: Güis
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Überall, wo Wasser in der Nähe ist: am häufigsten an den Lagunen von Salinas
+      Grandes und am Estero von Juan Venado, aber auch in Gärten der Stadt.
+  - id: gilbdrossel
+    group: stadt
+    local: Cenzontle
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In Gärten, Innenhöfen und Parks der Stadt in mehr als jeder zweiten
+      Beobachtungsliste, an der Küste deutlich seltener. Am meisten gemeldet im Mai und
+      Juni, wenn sie singt.
+  - id: rotscheitel-maskentyrann
+    group: stadt
+    local: Güis chico
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In der Stadt häufiger gemeldet als der Schwefelmaskentyrann, oft paarweise in
+      Baumkronen von Gärten und Parks. Auch an der Küste.
+  - id: bischofstangare
+    group: stadt
+    local: Tángara azulada
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Ein typischer Gartenvogel der Stadt, in fast jeder zweiten Liste aus León: in
+      fruchtenden Bäumen, Palmen und an Futterstellen. Außerhalb der Stadt viel
+      seltener.
+  - id: rosttaeubchen
+    group: stadt
+    local: Tortolita rojiza
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In der Stadt das häufigste Täubchen: am Boden in Gärten, auf Wegen und Rasen.
+      Inkatäubchen und Sperlingstäubchen sind eher am Stadtrand und in Salinas Grandes
+      zu finden.
+  - id: goldwaldsaenger
+    group: [stadt, mangrove]
+    local: Reinita amarilla
+    status: Wintergast
+    abundance: häufig
+    months: 9-5
+    text: >-
+      Von September bis Anfang Mai in Gärten und Parks der Stadt der häufigste
+      Wintergast. Im Juni und Juli fehlt er ganz. In den Mangroven lebt das ganze Jahr
+      der verwandte Mangrovewaldsänger.
+  - id: zimtamazilie
+    group: stadt
+    local: Colibrí canela
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der häufigste Kolibri der Stadt, an blühenden Sträuchern und Bäumen in Gärten
+      und Parks. Verteidigt seine Blüten lautstark gegen andere Kolibris.
+  - id: rostrueckenzaunkoenig
+    group: [stadt, trockenwald]
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Laut und kaum zu überhören: in Gärten, Hecken und Buschland am Stadtrand, oft in
+      Familiengruppen, die im Duett singen. Auch in Salinas Grandes und am Cerro Negro.
+  - id: hoffmannspecht
+    group: [stadt, trockenwald]
+    local: Carpintero nuquiamarillo
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der einzige häufige Specht: an Bäumen in Gärten und Parks, an Strommasten und im
+      Trockenwald. Sein ratternder Ruf ist oft das Erste, was du von ihm hörst.
+  - id: tovisittich
+    group: stadt
+    local: Chocoyo barbinaranja
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Kleine Trupps fliegen kreischend über die Stadt und fressen in blühenden und
+      fruchtenden Bäumen. In der Stadt häufiger gemeldet als an der Küste.
+  - id: mexikosaltator
+    group: stadt
+    local: Saltator grisáceo
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Fast nur aus der Stadt gemeldet, dort aber in jeder vierten Liste: in dichten
+      Hecken und Gärten am grünen Stadtrand. Leichter zu hören als zu sehen.
+  - id: trauerstaerling
+    group: stadt
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Paarweise in Gärten und an Stadträndern, auch am Cerro Negro. Singt laut und
+      abwechslungsreich, oft von Dachfirsten und Leitungen.
+  - id: buschorganist
+    group: [stadt, trockenwald]
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Klein und leicht zu übersehen: in Baumkronen mit Misteln und Feigen, in der Stadt
+      ebenso wie in den Gärten von Las Peñitas und am Rand von Juan Venado.
+  - id: graugelb-todityrann
+    group: [stadt, mangrove]
+    local: Espatulilla común
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      In Gärten von Las Peñitas und León und am Rand der Mangroven: winzig, gelb und
+      ständig in Bewegung, mit seitlich wippendem Schwanz.
+  - id: brauenwaldsaenger
+    group: stadt
+    local: Reinita verduzca
+    status: Wintergast
+    abundance: gelegentlich
+    months: 10-4
+    text: >-
+      Von Oktober bis April in blühenden Bäumen der Stadt, oft gemeinsam mit
+      Goldwaldsängern. Am häufigsten von November bis Januar.
+  - id: baltimoretrupial
+    group: stadt
+    local: Chichiltote norteño
+    status: Wintergast
+    abundance: gelegentlich
+    months: 9-4
+    text: >-
+      Von September bis April in blühenden Bäumen in Stadt und Umgebung. Der heimische
+      Piroltrupial ist das ganze Jahr da.
+  - id: sommertangare
+    group: stadt
+    local: Tángara veranera
+    status: Wintergast
+    abundance: gelegentlich
+    months: 10-4
+    text: >-
+      Von Oktober bis April einzeln in Baumkronen von Gärten und Parks, fast nur aus
+      der Stadt gemeldet.
+
+  # Trockenwald, Buschland & Vulkane
+  - id: inkataeubchen
+    group: [trockenwald, stadt]
+    local: Tortolita colilarga
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Am Boden in trockenem, offenem Gelände: am häufigsten in Salinas Grandes, wo es in
+      mehr als jeder zweiten Liste steht, dazu am Stadtrand und am Cerro Negro.
+  - id: elfenbeinsittich
+    group: [trockenwald, stadt]
+    local: Perico frentinaranja
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der häufigste Sittich, in kleinen lauten Trupps. Am Cerro Negro steht er in vier
+      von zehn Listen, aber auch über der Stadt und an der Küste fliegt er
+      regelmäßig.
+  - id: brauenmotmot
+    group: [trockenwald, stadt]
+    local: Guardabarranco
+    chips:
+      - Nationalvogel Nicaraguas
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Am Cerro Negro in jeder dritten Liste: in schattigem Trockenwald, an Wegböschungen
+      und Bachrinnen, wo er in Erdhöhlen brütet. Auch in Gärten am Stadtrand und in
+      Salinas Grandes. Achte auf den pendelnden Schwanz.
+  - id: riefenschnabelani
+    group: [trockenwald, kueste]
+    local: Pijul
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In Trupps in Buschland, an Weiden und Zäunen. Am häufigsten in Salinas Grandes und
+      am Cerro Negro.
+  - id: piroltrupial
+    group: [trockenwald, stadt]
+    local: Chichiltote
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der häufigste Trupial der Gegend, das ganze Jahr: in Buschland und lichten
+      Bäumen in Salinas Grandes, am Cerro Negro und in der Stadt. Seine langen,
+      hängenden Nester sind in der Trockenzeit gut zu sehen.
+  - id: langschwanzhaeher
+    group: [trockenwald, mangrove]
+    local: Urraca
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Laute Trupps im Trockenwald und an Waldrändern. Am Cerro Negro der am häufigsten
+      gemeldete Vogel nach den Geiern, auch in Salinas Grandes und am Rand von Juan
+      Venado. In der Stadt selten.
+  - id: scherenschwanz-koenigstyrann
+    group: [trockenwald, stadt]
+    local: Tijereta rosada
+    status: Wintergast
+    abundance: häufig
+    months: 10-4
+    text: >-
+      Von Oktober bis April auf Zäunen, Leitungen und Büschen in offenem Land, am
+      Stadtrand und an den Straßen zur Küste. Am häufigsten von November bis Januar.
+  - id: rotschnabeltaube
+    group: trockenwald
+    local: Paloma piquirroja
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Eine große Taube in Baumkronen von Trockenwald und Baumreihen, am Cerro Negro und
+      am Rand von Juan Venado. Ihr tiefes Gurren ist weit zu hören.
+  - id: blauringtaube
+    group: trockenwald
+    local: Paloma coliblanca
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Läuft am Boden im Schatten von Buschwald, vor allem am Cerro Negro (jede vierte
+      Liste). Fliegt bei Störung mit klatschenden Flügeln auf.
+  - id: akazienzaunkoenig
+    group: trockenwald
+    local: Charralero fajeado
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In dichtem, trockenem Buschwald, vor allem am Cerro Negro; laut singend, aber
+      versteckt. In Gärten am Stadtrand seltener.
+  - id: sperlingstaeubchen
+    group: [trockenwald, kueste]
+    local: Tortolita común
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Vor allem in Salinas Grandes: am Boden in kargem Buschland und an den Dämmen der
+      Salinen, oft zusammen mit Inkatäubchen.
+  - id: tropenspottdrossel
+    group: [trockenwald, kueste]
+    local: Sinsonte tropical
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In Salinas Grandes in jeder zweiten Liste: auf Büschen, Zäunen und Dächern im
+      offenen Gelände rund um die Salinen. Anderswo im Gebiet deutlich seltener.
+  - id: weisszuegel-mueckenfaenger
+    group: trockenwald
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In Akazien und trockenem Buschwerk, in Salinas Grandes, am Cerro Negro und in
+      Las Peñitas. Achte auf feine, nasale Rufe und den wippenden schwarz-weißen
+      Schwanz.
+  - id: rostschwanzammer
+    group: trockenwald
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In Trupps am Boden und in niedrigem Gebüsch, vor allem im trockenen Buschland
+      rund um Salinas Grandes und am Cerro Negro. In der Stadt kaum.
+  - id: schwarzkopftrogon
+    group: trockenwald
+    local: Trogón cabecinegro
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Sitzt still im Halbschatten von Trockenwald, am häufigsten am Cerro Negro. Ein
+      gelber Bauch und blauer Augenring verraten ihn.
+  - id: weissstirnamazone
+    group: [trockenwald, mangrove]
+    local: Loro frentiblanco
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Paare und Trupps fliegen morgens und abends laut rufend über Juan Venado, Las
+      Peñitas und den Cerro Negro, zwischen Schlafbäumen und Fressplätzen.
+  - id: drosselkuckuck
+    group: [trockenwald, kueste]
+    local: Cuclillo sabanero
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Am Cerro Negro und in Salinas Grandes, jeweils in jeder vierten bis fünften Liste:
+      fast immer gehört, selten gesehen. Er ruft aus dichtem, trockenem Gebüsch und
+      läuft am Boden.
+  - id: braunschopftyrann
+    group: trockenwald
+    local: Güis crestipardo mayor
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Im lichten Trockenwald am Cerro Negro und am Rand von Juan Venado und Salinas
+      Grandes. Im Nordwinter kommt der ähnliche Gelbbauch-Schopftyrann dazu.
+  - id: starkschnabel-maskentyrann
+    group: trockenwald
+    local: Güis picudo
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Vor allem am Cerro Negro. Wirkt wie ein Schwefelmaskentyrann, hat aber einen
+      breiteren Schnabel und einen anderen Ruf.
+  - id: wegebussard
+    group: trockenwald
+    local: Gavilán chapulinero
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Neben den Geiern der häufigste Greifvogel abseits der Küste: auf Masten und
+      Bäumen an Feldern und
+      Waldrändern, am Cerro Negro und an den Straßen zur Küste.
+  - id: brasil-sperlingskauz
+    group: [trockenwald, stadt]
+    local: Mochuelo herrumbroso
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Am Cerro Negro in jeder sechsten Liste, auch in Gärten der Stadt. Ruft am Tag:
+      Achte auf eine lange Reihe gleicher Pfiffe und auf kleine Vögel, die ihn
+      beschimpfen.
+  - id: pauraquenachtschwalbe
+    group: [trockenwald, stadt]
+    local: Pocoyo
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Ruft in der Dämmerung und nachts von Wegen und Lichtungen, auch am Stadtrand.
+      Tagsüber gut getarnt am Boden.
+
+  # Strand, Salinen & Lagunen
+  - id: silberreiher
+    group: [kueste, mangrove]
+    local: Garzón grande
+    status: ganzjährig, im Nordwinter mehr
+    abundance: sehr häufig
+    text: >-
+      An allen Gewässern der Küste: in Salinas Grandes, am Estero von Juan Venado und an
+      der Mündung bei Las Peñitas. Fast immer stehen Schmuckreiher daneben, und
+      Kuhreiher folgen dem Vieh auf den Weiden.
+  - id: hudsonbrachvogel
+    group: [kueste, mangrove]
+    local: Zarapito trinador
+    status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
+    text: >-
+      Am Strand von Las Peñitas, auf den Schlammbänken von Juan Venado und in Salinas
+      Grandes in etwa jeder zweiten Liste. Einzelne bleiben auch im Sommer.
+  - id: schlammtreter
+    group: kueste
+    local: Playero pihuiuí
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      In Salinas Grandes und am Strand von Las Peñitas regelmäßig, am meisten von
+      Juli bis März. Im Flug zeigt er ein auffälliges schwarz-weißes Flügelband.
+  - id: drosseluferlaeufer
+    group: [kueste, mangrove]
+    local: Andarríos maculado
+    status: Wintergast
+    abundance: häufig
+    months: 7-5
+    text: >-
+      Von Juli bis Mai einzeln an jedem Ufer: an den Salinen, auf Steinen an der
+      Mündung und an den Mangrovenrändern. Im Juni fast ganz verschwunden.
+  - id: wiesenstrandlaeufer
+    group: kueste
+    local: Playerito diminuto
+    status: Wintergast
+    abundance: sehr häufig
+    months: 7-5
+    text: >-
+      In Salinas Grandes in fast jeder Liste, oft in Trupps an den flachen Rändern der
+      Salinen. An Strand und Estero weniger. Der ähnliche Bergstrandläufer ist im
+      Nordwinter ebenfalls hier.
+  - id: schwarznacken-stelzenlaeufer
+    group: kueste
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Das ganze Jahr in den Salinen und Lagunen von Salinas Grandes, dort in fast jeder
+      Liste und oft in größerer Zahl. Am Strand selten.
+  - id: grosser-gelbschenkel
+    group: kueste
+    local: Patiamarillo mayor
+    status: Wintergast
+    abundance: häufig
+    months: 7-5
+    text: >-
+      Vor allem in Salinas Grandes, von Juli bis Mai. Der Kleine Gelbschenkel ist fast
+      so häufig: Achte auf den längeren, leicht aufgebogenen Schnabel.
+  - id: amerika-sandregenpfeifer
+    group: kueste
+    local: Chorlito semipalmeado
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      An den Salinen und am Strand von Las Peñitas, am häufigsten auf dem Herbstzug von
+      August bis Oktober.
+  - id: steinwaelzer
+    group: kueste
+    local: Vuelvepiedras rojizo
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      Vor allem in Salinas Grandes, an Dämmen, Pfählen und angespültem Tang, dazu an
+      den Felsen und Sandbänken bei Las Peñitas.
+  - id: sanderling
+    group: kueste
+    local: Playero blanco
+    status: Wintergast
+    abundance: häufig
+    months: 7-5
+    text: >-
+      Rennt an der Wasserlinie der Strände von Las Peñitas und Poneloya mit den Wellen
+      hin und her. Von Juli bis Mai.
+  - id: kiebitzregenpfeifer
+    group: kueste
+    local: Chorlito gris
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      Auf Schlammbänken und Salinen, einzeln oder in kleinen Gruppen, vor allem von
+      August bis Mai.
+  - id: rosaloeffler
+    group: kueste
+    local: Espátula rosada
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der Ort für den Rosalöffler ist Salinas Grandes: Dort steht er in mehr als jeder
+      zweiten Liste, oft in Gruppen an den flachen Lagunen. Am Estero von Juan Venado
+      seltener, an der Mündung bei Las Peñitas nur ab und zu.
+  - id: waldstorch
+    group: [kueste, mangrove]
+    local: Cigüeña americana
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Vor allem in Salinas Grandes, wo Gruppen in den Lagunen nach Fischen tasten oder
+      hoch über den Salinen kreisen. Auch am Estero von Juan Venado.
+  - id: humboldtscharbe
+    group: [kueste, mangrove]
+    local: Cormorán neotropical
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Auf Pfählen und Dämmen in Salinas Grandes und am Estero, oft mit ausgebreiteten
+      Flügeln zum Trocknen. Auch am Ufer des Managuasees bei León Viejo.
+  - id: braunpelikan
+    group: [kueste, himmel]
+    local: Pelícano pardo
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Reihen von Pelikanen ziehen dicht über den Wellen an Las Peñitas und Poneloya
+      vorbei und stoßen kopfüber ins Meer. An der Mündung und am Estero sitzen sie auf
+      Sandbänken.
+  - id: koenigsseeschwalbe
+    group: [kueste, himmel]
+    local: Charrán real
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Die häufigste Seeschwalbe an der Küste, rastend auf Sandbänken an der Mündung bei
+      Las Peñitas und in Salinas Grandes. Daneben stehen oft Brandseeschwalben (mit
+      schwarzem Schnabel) und im Nordwinter Schmuckseeschwalben.
+  - id: aztekenmoewe
+    group: [kueste, himmel]
+    local: Gaviota reidora
+    status: ganzjährig, vor allem November bis Mai
+    abundance: häufig
+    text: >-
+      An Strand, Mündung und Salinen, vor allem von November bis Mai. Im Sommer viel
+      seltener. Die ähnliche Präriemöwe zieht im Herbst und Frühjahr durch.
+  - id: amerikanischer-scherenschnabel
+    group: kueste
+    local: Rayador americano
+    status: ganzjährig, Trupps rasten
+    abundance: gelegentlich
+    text: >-
+      Rastet in Trupps auf Sandbänken in Salinas Grandes, an der Mündung bei Las
+      Peñitas und am Estero. Bei ruhigem Wasser, oft in der Dämmerung, pflügt er mit
+      dem Unterschnabel durchs Wasser.
+  - id: roetelreiher
+    group: kueste
+    local: Garza rojiza
+    status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
+    text: >-
+      Im Flachwasser der Salinen und an der Mündung bei Las Peñitas. Er jagt
+      auffällig: rennt, springt und spannt die Flügel wie einen Schirm auf.
+  - id: blaufluegelente
+    group: kueste
+    local: Cerceta aliazul
+    status: Wintergast
+    abundance: häufig
+    months: 9-4
+    text: >-
+      Von September bis April fast nur in Salinas Grandes, dort in Trupps auf den
+      Lagunen und flachen Teichen.
+  - id: herbstpfeifgans
+    group: kueste
+    local: Piche
+    status: vor allem in der Regenzeit
+    abundance: häufig
+    months: 6-10
+    text: >-
+      Vor allem von Juni bis Oktober in Salinas Grandes, wenn die Regenzeit die
+      Lagunen füllt. Trupps fliegen pfeifend über die Teiche. In der Trockenzeit kaum
+      gemeldet.
+  - id: gelbstirn-blatthuehnchen
+    group: kueste
+    local: Jacana
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Auf Süßwasserteichen mit Schwimmpflanzen in Salinas Grandes, einzeln auch am Ufer
+      des Managuasees.
+
+  # Mangroven & Flussmündungen
+  - id: dreifarbenreiher
+    group: [mangrove, kueste]
+    local: Garceta tricolor
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Am Estero von Juan Venado und in Salinas Grandes in etwa zwei von drei Listen, an
+      der Mündung bei Las Peñitas in fast jeder zweiten. Jagt im Flachwasser mit
+      schnellen Schritten.
+  - id: blaureiher
+    group: [mangrove, kueste]
+    local: Garceta azul
+    status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
+    text: >-
+      An Mangrovenrändern und in Salinas Grandes. Junge Blaureiher sind weiß; achte auf
+      den zweifarbigen Schnabel und die grünlichen Beine.
+  - id: gruenreiher
+    group: mangrove
+    local: Garcilla capiverde
+    status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
+    text: >-
+      Auf Wurzeln und Ästen am Rand der Mangroven: Bei einer Bootsfahrt durch Juan
+      Venado siehst du ihn meist. Auch an den Lagunen von Salinas Grandes.
+  - id: schneesichler
+    group: [mangrove, kueste]
+    local: Ibis blanco
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Gruppen stochern im Schlamm des Esteros und in Salinas Grandes und fliegen abends
+      in Reihen zu ihren Schlafplätzen in den Mangroven.
+  - id: kahnschnabel
+    group: mangrove
+    local: Pico cuchara
+    status: ganzjährig
+    abundance: häufig
+    chips:
+      - Bei der Bootsfahrt
+    text: >-
+      Die Art, für die sich die Bootsfahrt durch Juan Venado besonders lohnt: In mehr
+      als jeder zweiten Liste vom Estero sitzen tagsüber Kahnschnäbel versteckt in den
+      Mangroven. Anderswo im Gebiet wird er kaum gemeldet.
+  - id: krabbenreiher
+    group: mangrove
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Am Estero von Juan Venado in mehr als jeder dritten Liste: tagsüber auf Ästen in
+      den Mangroven, in der Dämmerung auf Krabbenjagd im Schlick.
+  - id: nachtreiher
+    group: mangrove
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Ruht tagsüber in dichten Mangroven von Juan Venado, oft in der Nähe von
+      Krabbenreihern. Abends fliegt er zu den Jagdplätzen.
+  - id: nacktkehlreiher
+    group: mangrove
+    local: Garza tigre
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Steht reglos am Rand der Kanäle von Juan Venado und wird bei der Bootsfahrt oft
+      aus der Nähe gesehen. Anderswo im Gebiet selten.
+  - id: kanadareiher
+    group: [mangrove, kueste]
+    local: Garzón azul
+    status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
+    text: >-
+      Der größte Reiher, am Estero von Juan Venado und in Salinas Grandes. Am meisten
+      von Oktober bis März, einzelne bleiben über den Sommer.
+  - id: krabbenbussard
+    group: mangrove
+    local: Gavilán cangrejero
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der Greifvogel der Mangroven: Am Estero von Juan Venado sitzt er in mehr als jeder
+      dritten Liste auf einem Ast über dem Wasser und jagt Krabben.
+  - id: rotbrustfischer
+    group: mangrove
+    local: Martín pescador collarejo
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Laut ratternd über den Kanälen von Juan Venado, sitzt auf hohen Ästen über dem
+      Wasser. Im Nordwinter kommt der kleinere Gürtelfischer dazu.
+  - id: guertelfischer
+    group: mangrove
+    local: Martín pescador norteño
+    status: Wintergast
+    abundance: häufig
+    months: 9-4
+    text: >-
+      Von September bis April am Estero von Juan Venado und an der Mündung bei Las
+      Peñitas, oft auf Pfählen und Leitungen.
+  - id: gruenfischer
+    group: mangrove
+    local: Martín pescador verde
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Klein und niedrig über dem Wasser: an ruhigen Kanälen in den Mangroven von Juan
+      Venado. Der noch kleinere Erzfischer wird im Gebiet ebenfalls gemeldet.
+  - id: amerika-schlangenhalsvogel
+    group: mangrove
+    local: Pato aguja
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Am Estero von Juan Venado in jeder vierten Liste: schwimmt mit eingetauchtem
+      Körper oder sitzt mit ausgebreiteten Flügeln auf Ästen über dem Wasser.
+  - id: mangrovewaldsaenger
+    group: mangrove
+    local: Reinita de manglar
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Lebt nur in den Mangroven: am Estero von Juan Venado und an den Mangroven von
+      Salinas Grandes. Das Männchen hat einen rotbraunen Kopf.
+  - id: drosselwaldsaenger
+    group: mangrove
+    local: Reinita acuática norteña
+    status: Wintergast
+    abundance: gelegentlich
+    months: 8-5
+    text: >-
+      Von August bis Mai am Boden im Schatten der Mangroven und an schlammigen Ufern,
+      ständig mit dem Hinterteil wippend.
+  - id: schnaepperwaldsaenger
+    group: [mangrove, stadt]
+    status: Wintergast
+    abundance: gelegentlich
+    months: 9-4
+    text: >-
+      Von September bis April vor allem in den Mangroven von Juan Venado, wo er mit
+      gespreiztem Schwanz Insekten aufscheucht. Einzelne auch in Gärten.
+  - id: mangroveschwalbe
+    group: [mangrove, himmel]
+    local: Golondrina rabiblanca
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Dicht über dem Wasser von Estero, Mündung und Salinen; sitzt auf Pfählen und
+      Bootsstegen. Der weiße Bürzel leuchtet im Flug.
+
+  # Am Himmel & über dem Meer
+  - id: rabengeier-truthahngeier
+    group: himmel
+    local: Zopilote negro, Zopilote cabecirrojo
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Über der Küste, den Salinen und dem Cerro Negro fast immer in der Luft. In der
+      Stadt sitzen Rabengeier auf Dächern und an Märkten.
+  - id: prachtfregattvogel
+    group: [himmel, kueste]
+    local: Rabihorcado magno
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      An der ganzen Küste in mehr als jeder zweiten Liste: Fregattvögel segeln über
+      Strand, Mündung und Salinen und jagen Seeschwalben und Pelikanen die Beute ab. Im
+      Binnenland kaum.
+  - id: rauchschwalbe
+    group: himmel
+    local: Golondrina común
+    status: Durchzügler und Wintergast
+    abundance: häufig
+    months: 8-5
+    text: >-
+      Von August bis Mai, auf dem Zug oft in großen Trupps über den Salinen, dem Strand
+      und den Feldern. Von Juni bis Juli fehlt sie.
+  - id: texasnachtschwalbe
+    group: [himmel, kueste]
+    local: Chotacabras menor
+    status: ganzjährig, von April bis August mehr
+    abundance: häufig
+    text: >-
+      In der Abenddämmerung jagend über den Salinen von Salinas Grandes, über dem
+      Estero und am Strand. Am häufigsten von April bis August.
+  - id: fischadler
+    group: [himmel, mangrove]
+    local: Águila pescadora
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      Vor allem von September bis April über dem Estero von Juan Venado und den
+      Lagunen von Salinas Grandes, oft auf kahlen Bäumen mit einem Fisch.
+  - id: wanderfalke
+    group: [himmel, kueste]
+    local: Halcón peregrino
+    status: Wintergast
+    abundance: gelegentlich
+    months: 10-4
+    text: >-
+      Von Oktober bis April an der Küste, vor allem in Salinas Grandes, wo er die
+      Watvögel jagt.
+
+places:
+  intro: >-
+    Fünf Orte mit den meisten Meldungen. León Viejo und das Ufer des Managuasees fehlen
+    als eigener Ort: Von dort stammen die meisten Meldungen aus einer Reihe kurzer
+    Zählungen, die wenig über die Vögel vor Ort sagen.
+  map_label: Schematische Karte von León und Umgebung
+  map_caption: >-
+    Schematische Karte. Küste, Isla Juan Venado und Managuasee nach OpenStreetMap,
+    vereinfacht; die Straßen sind nur angedeutet.
+  sites:
+    - name: León
+      tagline: Gärten, Parks und grüne Stadtränder
+      text: >-
+        Die Stadt selbst ist ein guter Ort für Vögel. In Innenhöfen, Parks und Gärten
+        leben Weißflügeltauben, Dohlengrackeln, Gilbdrosseln, Bischofstangaren,
+        Rosttäubchen und Zimtbauchamazilien; im Nordwinter kommen Goldwaldsänger,
+        Brauenwaldsänger und Sommertangaren dazu. Viele Listen stammen vom grünen
+        Westrand der Stadt, wo Gärten in Felder und Buschland übergehen. Dort
+        sind auch Mexikosaltator, Rostrückenzaunkönig und Brauenmotmot regelmäßig.
+        Gemeldet sind 204 Arten in 845 Listen.
+      pin: [160.7, 163.4]
+      near: [Las Peñitas & Poneloya, Cerro Negro, Salinas Grandes]
+      birds:
+        - weissfluegeltaube
+        - dohlengrackel
+        - gilbdrossel
+        - bischofstangare
+        - trauertyrann
+        - rotscheitel-maskentyrann
+        - rosttaeubchen
+        - goldwaldsaenger
+        - zimtamazilie
+        - rostrueckenzaunkoenig
+        - hoffmannspecht
+        - tovisittich
+        - mexikosaltator
+        - schwefelmaskentyrann
+        - elfenbeinsittich
+        - brauenmotmot
+        - trauerstaerling
+        - inkataeubchen
+        - scherenschwanz-koenigstyrann
+        - piroltrupial
+        - buschorganist
+        - brauenwaldsaenger
+        - rotschnabeltaube
+        - akazienzaunkoenig
+        - graugelb-todityrann
+        - riefenschnabelani
+        - sommertangare
+        - baltimoretrupial
+        - pauraquenachtschwalbe
+        - brasil-sperlingskauz
+        - rauchschwalbe
+        - rabengeier-truthahngeier
+    - name: Las Peñitas & Poneloya
+      tagline: Strand, Felsen und die Mündung am Nordende von Juan Venado
+      text: >-
+        Die beiden Badeorte liegen rund 20 km westlich von León am Pazifik. Am Strand
+        laufen Hudsonbrachvögel, Schlammtreter und Sanderlinge, über dem Wasser segeln
+        Prachtfregattvögel und ziehen Braunpelikane vorbei, und auf Sandbänken rasten
+        Königsseeschwalben und Aztekenmöwen. Am Südende von Las Peñitas öffnet sich der
+        Estero von Juan Venado zum Meer: Hier jagen Reiher im Flachwasser, und hier
+        legen die Boote ins Reservat ab. Der Hotspot an dieser Mündung hat die meisten
+        Listen des ganzen Gebiets. Gemeldet sind 225 Arten in 513 Listen.
+      pin: [74, 197]
+      near: [León, Isla Juan Venado]
+      birds:
+        - silberreiher
+        - prachtfregattvogel
+        - hudsonbrachvogel
+        - dreifarbenreiher
+        - drosseluferlaeufer
+        - gruenreiher
+        - schlammtreter
+        - braunpelikan
+        - mangroveschwalbe
+        - koenigsseeschwalbe
+        - blaureiher
+        - aztekenmoewe
+        - amerika-sandregenpfeifer
+        - sanderling
+        - grosser-gelbschenkel
+        - wiesenstrandlaeufer
+        - kiebitzregenpfeifer
+        - steinwaelzer
+        - roetelreiher
+        - amerikanischer-scherenschnabel
+        - guertelfischer
+        - krabbenbussard
+        - krabbenreiher
+        - rotbrustfischer
+        - weissstirnamazone
+        - graugelb-todityrann
+        - buschorganist
+        - weisszuegel-mueckenfaenger
+        - texasnachtschwalbe
+        - schwefelmaskentyrann
+        - dohlengrackel
+        - rabengeier-truthahngeier
+    - name: Isla Juan Venado
+      tagline: Mangrovenkanal zwischen Insel und Festland, mit dem Boot
+      text: >-
+        Das Naturreservat umfasst eine rund 18 km lange, schmale Sandinsel vor der
+        Küste und den Mangrovenkanal dahinter, den Estero. Die meisten Besucher fahren
+        von Las Peñitas mit dem Boot hinein. In den Mangroven ruhen tagsüber
+        Kahnschnäbel, Krabbenreiher und Nachtreiher. Nacktkehlreiher, Grünreiher und
+        Blaureiher jagen am Ufer, Krabbenbussarde sitzen in den Bäumen, und
+        Mangroveschwalben fliegen dicht über dem Wasser. Auf den Schlammbänken rasten
+        Watvögel. Gemeldet sind 206 Arten in 231 Listen, die meisten vom Nordende
+        nahe Las Peñitas.
+      pin: [125, 256]
+      near: [Las Peñitas & Poneloya, Salinas Grandes]
+      birds:
+        - kahnschnabel
+        - krabbenreiher
+        - nachtreiher
+        - nacktkehlreiher
+        - gruenreiher
+        - blaureiher
+        - dreifarbenreiher
+        - silberreiher
+        - schneesichler
+        - krabbenbussard
+        - rotbrustfischer
+        - guertelfischer
+        - gruenfischer
+        - mangroveschwalbe
+        - mangrovewaldsaenger
+        - amerika-schlangenhalsvogel
+        - kanadareiher
+        - hudsonbrachvogel
+        - drosseluferlaeufer
+        - schlammtreter
+        - prachtfregattvogel
+        - braunpelikan
+        - koenigsseeschwalbe
+        - waldstorch
+        - fischadler
+        - weissstirnamazone
+        - langschwanzhaeher
+        - drosselwaldsaenger
+        - schnaepperwaldsaenger
+        - rosaloeffler
+        - amerikanischer-scherenschnabel
+    - name: Salinas Grandes
+      tagline: Salinen und Lagunen, der beste Ort für Watvögel
+      text: >-
+        Rund 20 km südlich von León liegen um das Dorf Salzgärten, flache Teiche,
+        Lagunen und Mangroven. Hier werden die meisten Watvögel des Gebiets gemeldet:
+        Wiesenstrandläufer, Stelzenläufer, Schlammtreter und Gelbschenkel, dazu
+        Rosalöffler, Waldstörche, Scharben und im Nordwinter Blauflügelenten. Im
+        trockenen Buschland am Rand leben Tropenspottdrossel, Rostschwanzammer und
+        Drosselkuckuck. Gemeldet sind 209 Arten in 277 Listen.
+      pin: [197, 279]
+      near: [Isla Juan Venado, León]
+      birds:
+        - wiesenstrandlaeufer
+        - schwarznacken-stelzenlaeufer
+        - schlammtreter
+        - grosser-gelbschenkel
+        - drosseluferlaeufer
+        - hudsonbrachvogel
+        - steinwaelzer
+        - amerika-sandregenpfeifer
+        - kiebitzregenpfeifer
+        - sanderling
+        - silberreiher
+        - dreifarbenreiher
+        - rosaloeffler
+        - waldstorch
+        - schneesichler
+        - humboldtscharbe
+        - blaufluegelente
+        - herbstpfeifgans
+        - gelbstirn-blatthuehnchen
+        - roetelreiher
+        - amerikanischer-scherenschnabel
+        - aztekenmoewe
+        - koenigsseeschwalbe
+        - tropenspottdrossel
+        - rostschwanzammer
+        - drosselkuckuck
+        - sperlingstaeubchen
+        - inkataeubchen
+        - piroltrupial
+        - riefenschnabelani
+        - texasnachtschwalbe
+        - wanderfalke
+        - mangroveschwalbe
+        - rauchschwalbe
+    - name: Cerro Negro
+      tagline: Trockenwald und Buschland am Fuß des jüngsten Vulkans
+      text: >-
+        Der schwarze Aschekegel entstand erst 1850 und ist 728 m hoch. Die meisten
+        Besucher kommen zum Aufstieg oder zum Vulkanboarden. Für Vögel interessanter
+        ist der trockene Busch- und Laubwald am Fuß des Kegels und an den Zufahrten:
+        Langschwanzhäher, Elfenbeinsittiche, Brauenmotmots, Akazienzaunkönige und
+        Blauringtauben gehören zu den häufigsten Arten, dazu Drosselkuckuck,
+        Schwarzkopftrogon und der Brasil-Sperlingskauz, der auch tagsüber ruft. Von
+        hier gibt es erst 75 Listen mit 145 Arten.
+      pin: [305, 95]
+      near: [León]
+      birds:
+        - langschwanzhaeher
+        - elfenbeinsittich
+        - brauenmotmot
+        - akazienzaunkoenig
+        - blauringtaube
+        - drosselkuckuck
+        - rotschnabeltaube
+        - schwarzkopftrogon
+        - brasil-sperlingskauz
+        - braunschopftyrann
+        - starkschnabel-maskentyrann
+        - piroltrupial
+        - hoffmannspecht
+        - riefenschnabelani
+        - tovisittich
+        - weissstirnamazone
+        - rostschwanzammer
+        - weisszuegel-mueckenfaenger
+        - wegebussard
+        - inkataeubchen
+        - goldwaldsaenger
+        - rauchschwalbe
+        - rabengeier-truthahngeier
+
+season:
+  title: Das Vogeljahr
+  rows:
+    - label: Trockenzeit
+      detail: November bis April
+      months: 11-4
+    - label: Regenzeit
+      detail: Mai bis Oktober
+      months: 5-10
+    - label: Wintergäste aus Nordamerika
+      detail: etwa September bis April
+      months: 9-4
+    - label: Herbstzug (Watvögel, Schwalben, Waldsänger)
+      detail: August bis Oktober
+      months: 8-10
+    - label: Frühjahrszug
+      detail: März bis Mai
+      months: 3-5
+  note: >-
+    Von September bis April ist am meisten los: Zu den heimischen Arten kommen
+    Watvögel, Waldsänger, Schwalben und Enten aus Nordamerika. In der Trockenzeit
+    verlieren viele Bäume des Trockenwalds ihr Laub, und Vögel sind leichter zu sehen.
+    Von Juni bis August gibt es die wenigsten Beobachtungslisten; dann sind die
+    Herbstpfeifgänse in Salinas Grandes und die Texasnachtschwalben am häufigsten, und
+    einige Watvögel übersommern an der Küste.
+tips:
+  title: So siehst du mehr
+  items:
+    - title: Früh raus.
+      text: >-
+        Die ersten Stunden nach Sonnenaufgang bringen die meisten Vögel, und die Hitze
+        ist noch erträglich. Ab dem späten Vormittag wird es im Trockenwald und an den
+        Salinen still.
+    - title: Die Tide beachten.
+      text: >-
+        Bei Ebbe suchen Watvögel auf Schlammbänken nach Futter und verteilen sich weit.
+        Bei steigendem Wasser rücken sie zusammen und rasten auf Sandbänken und Dämmen.
+        Wie weit ein Boot in den Estero von Juan Venado kommt, hängt ebenfalls von der
+        Tide ab.
+    - title: Eine Bootsfahrt durch Juan Venado.
+      text: >-
+        Kahnschnabel, Nacktkehlreiher und Krabbenbussard siehst du am leichtesten vom
+        Boot aus. Boote fahren in Las Peñitas ab; am besten früh am Morgen oder am
+        späten Nachmittag.
+    - title: Am Cerro Negro nicht nur auf den Gipfel schauen.
+      text: >-
+        Die Vögel leben im Buschwald am Fuß des Vulkans. Wer zum Aufstieg fährt, kann
+        an der Zufahrt und am Parkplatz eine Stunde für Vögel einplanen.
+    - title: Ausrüstung.
+      text: >-
+        Fernglas, Sonnenschutz und viel Wasser; für die Salinen hilft ein Spektiv.
+        Als Bestimmungsbuch eignet sich etwa „Birds of Central America“ von Vallely und
+        Dyer.
+    - title: Melden hilft.
+      text: >-
+        Vom Cerro Negro gibt es erst 75 Listen, aus den Monaten Juni bis August
+        insgesamt wenige. Jede Meldung bei eBird oder iNaturalist verbessert das Bild.
+
+more:
+  intro: >-
+    Ohne Zeichnung. Deutscher Name, soweit gebräuchlich, sonst englischer und
+    wissenschaftlicher Name.
+  groups:
+    - title: Regelmäßig gemeldet
+      note: >-
+        Arten mit mehr als 100 Nachweisen bei GBIF im Gebiet (vor allem eBird).
+      species:
+        - name: Straßentaube
+          en: Rock Pigeon
+          sci: Columba livia
+        - name: Haussperling
+          en: House Sparrow
+          sci: Passer domesticus
+        - name: Kleiner Gelbschenkel
+          en: Lesser Yellowlegs
+          sci: Tringa flavipes
+        - name: Carolinataube
+          en: Mourning Dove
+          sci: Zenaida macroura
+        - name: Bergstrandläufer
+          en: Western Sandpiper
+          sci: Calidris mauri
+        - name: Schwarzkappen-Schopftyrann
+          en: Dusky-capped Flycatcher
+          sci: Myiarchus tuberculifer
+        - name: Erzfischer
+          en: American Pygmy Kingfisher
+          sci: Chloroceryle aenea
+        - name: Rotaugen-Kuhstärling
+          en: Bronzed Cowbird
+          sci: Molothrus aeneus
+        - name: Bindenstrandläufer
+          en: Stilt Sandpiper
+          sci: Calidris himantopus
+        - name: Rosenkehlbekarde
+          en: Rose-throated Becard
+          sci: Pachyramphus aglaiae
+        - en: Spot-bellied Bobwhite
+          sci: Colinus leucopogon
+        - name: Kleiner Schlammläufer
+          en: Short-billed Dowitcher
+          sci: Limnodromus griseus
+        - name: Bindenameisenwürger
+          en: Barred Antshrike
+          sci: Thamnophilus doliatus
+        - en: Morelet's Seedeater
+          sci: Sporophila morelleti
+        - name: Brandseeschwalbe
+          en: Sandwich Tern
+          sci: Thalasseus sandvicensis
+        - name: Sandstrandläufer
+          en: Semipalmated Sandpiper
+          sci: Calidris pusilla
+        - name: Altamiratrupial
+          en: Altamira Oriole
+          sci: Icterus gularis
+        - name: Eichhornkuckuck
+          en: Squirrel Cuckoo
+          sci: Piaya cayana
+        - name: Tropfentrupial
+          en: Spot-breasted Oriole
+          sci: Icterus pectoralis
+        - name: Uferschwalbe
+          en: Bank Swallow
+          sci: Riparia riparia
+        - name: Wilsonwassertreter
+          en: Wilson's Phalarope
+          sci: Phalaropus tricolor
+        - name: Gartentrupial
+          en: Orchard Oriole
+          sci: Icterus spurius
+    - title: Gelegentlich gemeldet
+      note: >-
+        Arten mit 45 bis 100 Nachweisen. Viele sind Durchzügler oder leben nur an
+        einzelnen Stellen.
+      species:
+        - name: Perlweih
+          en: Pearl Kite
+          sci: Gampsonyx swainsonii
+        - en: Mangrove Rail
+          sci: Rallus longirostris
+        - name: Trauerseeschwalbe
+          en: Black Tern
+          sci: Chlidonias niger
+        - en: Rufous-browed Peppershrike
+          sci: Cyclarhis gujanensis
+        - name: Graubrustschwalbe
+          en: Gray-breasted Martin
+          sci: Progne chalybea
+        - name: Rubinkehlkolibri
+          en: Ruby-throated Hummingbird
+          sci: Archilochus colubris
+        - name: Jakarinifink
+          en: Blue-black Grassquit
+          sci: Volatinia jacarina
+        - en: Sulphur-bellied Flycatcher
+          sci: Myiodynastes luteiventris
+        - name: Schmuckseeschwalbe
+          en: Elegant Tern
+          sci: Thalasseus elegans
+        - name: Präriemöwe
+          en: Franklin's Gull
+          sci: Leucophaeus pipixcan
+        - name: Fahlstirnschwalbe
+          en: Cliff Swallow
+          sci: Petrochelidon pyrrhonota
+        - name: Präriebussard
+          en: Swainson's Hawk
+          sci: Buteo swainsoni
+        - name: Arkansastyrann
+          en: Western Kingbird
+          sci: Tyrannus verticalis
+        - name: Gabelschwanz-Smaragdkolibri
+          en: Canivet's Emerald
+          sci: Cynanthus canivetii
+        - name: Gelbgrünvireo
+          en: Yellow-green Vireo
+          sci: Vireo flavoviridis
+        - en: Western Tanager
+          sci: Piranga ludoviciana
+        - name: Mexikotagschläfer
+          en: Northern Potoo
+          sci: Nyctibius jamaicensis
+        - name: Raubseeschwalbe
+          en: Caspian Tern
+          sci: Hydroprogne caspia
+        - name: Amerikanische Zwergseeschwalbe
+          en: Least Tern
+          sci: Sternula antillarum
+        - name: Flussseeschwalbe
+          en: Common Tern
+          sci: Sterna hirundo
+
+sources:
+  note: >-
+    Vorkommen, Monate und Häufigkeit stützen sich auf die bei GBIF gesammelten
+    Beobachtungen, fast alle aus eBird, dazu iNaturalist: rund 44.000 Vogelnachweise
+    aus rund 2.900 Beobachtungslisten im Rechteck um León (87,10° bis 86,55° W, 12,20°
+    bis 12,65° N). Für jeden Ort wurde ausgezählt, in welchem Anteil der Listen eine
+    Art vorkommt. Größen, Merkmale und Verhalten sind Standardwissen aus der
+    Bestimmungsliteratur.
+  caveats:
+    - >-
+      Die Häufigkeit ist geschätzt: Wer eine Liste meldet, notiert auffällige Arten
+      eher als heimliche, und an der Küste wird mehr beobachtet als im Hinterland.
+      Nachtaktive Arten wie Nachtschwalben und Eulen sind häufiger, als die Listen
+      zeigen.
+    - >-
+      Die Orte sind Rechtecke um die Hotspots mit den meisten Listen. Wie viele
+      Meldungen ein Ort hat, hängt davon ab, wie oft er besucht wird: Vom Cerro Negro
+      gibt es nur 75 Listen.
+    - >-
+      Die Monatsangaben zeigen, wann eine Art gemeldet wurde. Von Juni bis August gibt
+      es nur etwa halb so viele Listen wie im Rest des Jahres.
+    - >-
+      Die lokalen Namen sind gebräuchliche spanische Namen; vor Ort sind auch andere
+      Namen üblich. Wo kein verlässlicher Name bekannt ist, fehlt er.
+    - >-
+      Brutnachweise liegen nicht vor: „ganzjährig“ heißt, dass die Art in den meisten
+      Monaten gemeldet wird, nicht, dass sie hier brütet.
+  list:
+    - title: >-
+        GBIF: Vogelnachweise im Gebiet um León (eBird, iNaturalist u. a.; Abfrage vom
+        09.12.2026)
+      url: >-
+        https://www.gbif.org/occurrence/search?taxon_key=212&geometry=POLYGON((-87.10%2012.20,-86.55%2012.20,-86.55%2012.65,-87.10%2012.65,-87.10%2012.20))
+    - title: "eBird: Hotspot an der Mündung bei Las Peñitas (meiste Listen im Gebiet)"
+      url: https://ebird.org/hotspot/L4913349
+    - title: "eBird: Hotspot am Estero von Juan Venado"
+      url: https://ebird.org/hotspot/L2180415
+    - title: "eBird: Hotspot in Salinas Grandes"
+      url: https://ebird.org/hotspot/L1256273
+    - title: "eBird: Hotspot am Cerro Negro"
+      url: https://ebird.org/hotspot/L4915527
+    - title: "eBird: Hotspot am Westrand von León (meiste Listen der Stadt)"
+      url: https://ebird.org/hotspot/L5621136
+    - title: "Wikipedia: León, Nicaragua (Lage, Entfernung zur Küste)"
+      url: https://en.wikipedia.org/wiki/Le%C3%B3n,_Nicaragua
+    - title: "Wikipedia: Cerro Negro (Höhe, Entstehung 1850)"
+      url: https://en.wikipedia.org/wiki/Cerro_Negro
+    - title: "Wikipedia: Momotombo (Höhe)"
+      url: https://en.wikipedia.org/wiki/Momotombo
+    - title: >-
+        OpenStreetMap: Küstenlinie, Isla Juan Venado, Managuasee und Ortsnamen der Karte
+        (© OpenStreetMap-Mitwirkende, ODbL)
+      url: https://www.openstreetmap.org/#map=11/12.4300/-86.8200
+    - title: >-
+        iNaturalist: Fotos unter CC BY 4.0 oder CC0 (Urheber und Lizenz je Foto)
+      url: https://www.inaturalist.org

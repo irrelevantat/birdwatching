@@ -1,0 +1,24 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Kahnschnabel
+english: Boat-billed Heron
+scientific: Cochlearius cochlearius
+length: 45-51
+colors: [grau, schwarz, weiß, rotbraun]
+marks:
+  - Breiter, kahnförmiger Schnabel
+  - Sehr große dunkle Augen
+  - Schwarze Kappe mit Haube, Stirn und Brust hell
+  - Bauch rotbraun mit schwarzen Flanken, Rücken hellgrau
+behavior: >-
+  Sitzt tagsüber versteckt und oft in kleinen Gruppen in dichten Mangroven und
+  Ufergehölz. Jagt in der Nacht und schöpft Garnelen, Fische und Krebse mit dem breiten
+  Schnabel. Ruft quakend und knackt mit dem Schnabel.
+lookalikes: >-
+  Nacht- und Krabbenreiher haben einen spitzen Schnabel und keinen rotbraunen Bauch.
+photo:
+  url: https://www.inaturalist.org/photos/2201984
+  source: iNaturalist
+  caption: Kahnschnabel in Nayarit, Mexiko
+  author: Nigel Voaden
+  license: CC BY 4.0

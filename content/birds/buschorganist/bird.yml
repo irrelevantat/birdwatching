@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Buschorganist
+english: Scrub Euphonia
+scientific: Euphonia affinis
+length: 9-10
+colors: [gelb, schwarz]
+marks:
+  - Kleiner gelber Stirnfleck, der nur bis über das Auge reicht
+  - Oberseite des Männchens glänzend blauschwarz
+  - Schwarze Kehle, Unterseite leuchtend gelb
+behavior: >-
+  Winzige, kompakte Vögel, die paarweise oder in kleinen Trupps in Baumkronen
+  sitzen und vor allem Mistelbeeren fressen. Verraten sich durch helle, klare Rufe
+  „dii-dii-dii“. Häufig in Gärten mit Mistelbüschen und im Trockenwald. Weibchen sind olivgrün und
+  unten gelblich.
+lookalikes: >-
+  Ähnliche Organisten haben eine gelbe Kehle (Yellow-throated Euphonia) oder einen ganz
+  gelben Scheitel (Yellow-crowned Euphonia).
+photo:
+  url: https://www.inaturalist.org/photos/184254778
+  source: iNaturalist
+  caption: Buschorganist-Männchen bei Ticuantepe, Nicaragua
+  author: Paul Hoekman
+  license: CC BY 4.0

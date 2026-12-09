@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Texasnachtschwalbe
+english: Lesser Nighthawk
+scientific: Chordeiles acutipennis
+length: 19-23
+colors: [braun, grau, weiß]
+marks:
+  - Lange, spitze Flügel
+  - Weißes Band nahe der Flügelspitze (beim Weibchen gelblich)
+  - Leicht gegabelter Schwanz, beim Männchen mit weißer Binde
+  - Rindenartig grau-braun gesprenkeltes Gefieder
+behavior: >-
+  Jagt ab der Dämmerung in flatterndem, niedrigem Flug über Lagunen, Strände, Salinen
+  und Felder nach Insekten, oft mehrere zusammen. Ruht tagsüber gut getarnt am Boden oder
+  längs auf einem Ast. Ruft ein leises, langes Trillern.
+lookalikes: >-
+  Die Pauraquenachtschwalbe hat runde Flügel, einen langen Schwanz und sitzt nachts auf
+  Wegen. Die Nordamerikanische Nachtschwalbe (Common Nighthawk), ein Durchzügler, fliegt
+  höher, ihr weißes Flügelband liegt weiter von der Spitze entfernt.
+photo:
+  url: https://www.inaturalist.org/photos/484406906
+  source: iNaturalist
+  caption: Texasnachtschwalbe im Flug bei Tisma, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0

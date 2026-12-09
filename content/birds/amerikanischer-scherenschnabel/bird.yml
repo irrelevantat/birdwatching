@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Amerikanischer Scherenschnabel
+english: Black Skimmer
+scientific: Rynchops niger
+length: 40-50
+colors: [schwarz, weiß, rot]
+marks:
+  - Rot-schwarzer Schnabel, Unterschnabel deutlich länger als der Oberschnabel
+  - Oberseite schwarz, Stirn und Unterseite weiß
+  - Lange, schmale Flügel
+  - Weißer Hinterrand der Armschwingen
+behavior: >-
+  Fliegt dicht über ruhigem Wasser und pflügt mit dem eingetauchten Unterschnabel durch
+  die Oberfläche; berührt er einen Fisch, klappt der Schnabel zu. Rastet in dichten
+  Trupps auf Sandbänken, oft zwischen Seeschwalben, und steht dort auf kurzen roten
+  Beinen. Jagt viel in der Dämmerung.
+lookalikes: >-
+  Seeschwalben haben gleich lange Schnabelhälften und eine hellgraue Oberseite.
+photo:
+  url: https://www.inaturalist.org/photos/176696760
+  source: iNaturalist
+  caption: Amerikanischer Scherenschnabel im Flug
+  author: Bill Levine
+  license: CC BY 4.0

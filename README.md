@@ -9,7 +9,9 @@ einen Steckbrief mit Bestimmungszeichnung; dazu kommen Seiten für Karte und
 Beobachtungsorte, Jahreslauf und Tipps, weitere Arten und Quellen. Die erste Region
 ist **Ometepe** (Nicaraguasee) mit 72 Vogel- und 18 Schmetterlingsarten, die zweite sind
 die **Corn Islands** (Big Corn und Little Corn in der Karibik) mit 46 Vogelarten und 36
-Meerestieren: Fische, Haie, Rochen, Schildkröten, Krebse, Seeigel und Korallen.
+Meerestieren: Fische, Haie, Rochen, Schildkröten, Krebse, Seeigel und Korallen. Die
+dritte ist **León** mit Umgebung (Pazifikküste, Mangroven von Juan Venado, Salinas
+Grandes, Cerro Negro) mit 88 Vogelarten.
 
 Alle Inhalte sind einfache Textdateien (YAML) und Zeichnungen (SVG). Daraus baut
 ein kleines Node.js-Skript die Seiten. Neue Arten und Regionen brauchen keinen
@@ -29,7 +31,7 @@ npm run dev        # Vorschau auf http://localhost:8080, lädt bei Änderungen n
 | `npm run dev` | Lokale Vorschau mit automatischem Neuladen (zeigt auch Entwürfe und Fehler). Anderer Port: `PORT=3000 npm run dev` |
 | `npm run build` | Baut die Website nach `_site/` und prüft alle Inhalte |
 | `npm test` | Automatische Tests |
-| `npm run neue-art -- "Kahnschnabel" --region ometepe --group wasser` | Legt eine Art an und trägt sie in eine Region ein |
+| `npm run neue-art -- "Schneckenweih" --region ometepe --group wasser` | Legt eine Art an und trägt sie in eine Region ein |
 | `npm run neue-region -- "Neusiedler See"` | Legt eine neue Region an (zunächst als Entwurf) |
 | `… --type schmetterlinge` | Dasselbe für Schmetterlinge (bei `neue-art` und `neue-region`) |
 | `… --type meerestiere` | Dasselbe für Meerestiere |
