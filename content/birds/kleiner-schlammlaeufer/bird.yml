@@ -1,0 +1,29 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Kleiner Schlammläufer
+english: Short-billed Dowitcher
+scientific: Limnodromus griseus
+length: 25-29
+colors: [grau, weiß, braun]
+marks:
+  - Sehr langer, gerader Schnabel, etwa doppelt so lang wie der Kopf
+  - Heller Überaugenstreif und dunkler Zügel
+  - Im Nordwinter schlicht grau, Bauch weiß
+  - Kurze, grünlich gelbe Beine
+behavior: >-
+  Sucht in Trupps im flachen Wasser nach Würmern und stochert dabei mit schnellen
+  Auf-und-ab-Bewegungen wie eine Nähmaschine im Schlamm, oft bis zum Bauch im Wasser.
+  Im Flug fällt ein weißer Keil auf, der vom Schwanz bis auf den Rücken reicht. Im
+  Prachtkleid, das man im April und August noch sehen kann, sind Brust und Bauch
+  orangebraun.
+lookalikes: >-
+  Der Große Schlammläufer (Long-billed Dowitcher) sieht fast gleich aus und ist an der
+  Pazifikküste selten; sicher trennt man beide nur an der Stimme. Die Amerikanische
+  Pfuhlschnepfe ist viel größer, zimtbraun und hat einen leicht aufgebogenen Schnabel.
+  Der Wiesenstrandläufer ist winzig und hat einen kurzen Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/323935282
+  source: iNaturalist
+  caption: Kleiner Schlammläufer in Dunedin, Florida
+  author: Taylor DiTarando
+  license: CC BY 4.0

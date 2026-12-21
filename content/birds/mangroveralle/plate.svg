@@ -1,0 +1,53 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Mangroveralle mit gestelztem Schwanz" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#e3ecd6"/>
+  <path d="M0 196 H320 V240 H0 Z" fill="#b9a684"/>
+  <path d="M26 214 h22 M128 226 h30 M232 212 h26" stroke="#9a8866" stroke-width="2" stroke-linecap="round"/>
+  <path d="M232 196 Q244 150 268 128 M246 196 Q252 168 268 150 M260 196 Q270 160 296 140 M276 196 Q284 172 300 164 M12 196 Q20 160 40 140 M28 196 Q30 176 44 160" stroke="#7d6c50" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="282" cy="118" rx="34" ry="14" fill="#7d9a5a"/><ellipse cx="30" cy="130" rx="30" ry="12" fill="#7d9a5a"/>
+  <path d="M98 103 Q74 106 50 120 Q74 113 98 112 Z" fill="#e0893a" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M74 108 Q62 112 50 120 Q62 114 74 111 Z" fill="#6a5a48"/>
+  <path d="M150 158 L144 196 M166 158 L172 196 M134 196 h12 M168 196 h12" fill="none" stroke="#c09a72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M194 124 L214 104 L224 112 L206 136 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="158" cy="138" rx="42" ry="24" transform="rotate(-8 158 138)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="124" cy="119" rx="17" ry="15" transform="rotate(-20 124 119)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="110" cy="106" r="14" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M194 124 L214 104 L224 112 L206 136 Z" fill="#7a6a56"/>
+  <ellipse cx="158" cy="138" rx="42" ry="24" transform="rotate(-8 158 138)" fill="#a08a6c"/>
+  <ellipse cx="124" cy="119" rx="17" ry="15" transform="rotate(-20 124 119)" fill="#b49a7a"/>
+  <circle cx="110" cy="106" r="14" fill="#a68e70"/>
+  <clipPath id="c1"><path d="M194 124 L214 104 L224 112 L206 136 Z"/><ellipse cx="158" cy="138" rx="42" ry="24" transform="rotate(-8 158 138)"/><ellipse cx="124" cy="119" rx="17" ry="15" transform="rotate(-20 124 119)"/><circle cx="110" cy="106" r="14"/></clipPath>
+  <g clip-path="url(#c1)"><ellipse cx="166" cy="152" rx="34" ry="12" transform="rotate(-8 166 152)" fill="#8e8e8a"/><path d="M138 148 l4 14 M148 146 l4 14 M158 144 l4 14 M168 142 l4 14 M178 140 l4 14 M188 138 l4 14" fill="none" stroke="#f2f0e8" stroke-width="2.6"/><ellipse cx="166" cy="126" rx="34" ry="12" transform="rotate(-8 166 126)" fill="#7a6a56"/><path d="M144 124 l8 -3 M158 122 l8 -3 M172 120 l8 -3 M186 118 l8 -3 M150 130 l8 -3 M164 128 l8 -3 M178 126 l8 -3" fill="none" stroke="#3e3426" stroke-width="3" stroke-linecap="round"/><ellipse cx="112" cy="122" rx="12" ry="8" fill="#c8ad8a"/><ellipse cx="206" cy="128" rx="9" ry="7" transform="rotate(-30 206 128)" fill="#f6f4ee"/></g>
+  <circle cx="106" cy="103" r="2.4" fill="#7a2a1a"/><circle cx="105.2" cy="102.2" r="0.85" fill="#fff"/>
+  <g class="mk">
+    <line x1="46" y1="78" x2="66" y2="113" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="46" y1="78" x2="66" y2="113" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="66" cy="113" r="3.6" fill="#ffffff"/>
+    <circle cx="66" cy="113" r="2.2" fill="#1d2823"/>
+    <circle cx="46" cy="78" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="46" y="82" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="176" y1="62" x2="170" y2="121" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="176" y1="62" x2="170" y2="121" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="170" cy="121" r="3.6" fill="#ffffff"/>
+    <circle cx="170" cy="121" r="2.2" fill="#1d2823"/>
+    <circle cx="176" cy="62" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="176" y="66" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="142" y1="214" x2="160" y2="152" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="142" y1="214" x2="160" y2="152" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="160" cy="152" r="3.6" fill="#ffffff"/>
+    <circle cx="160" cy="152" r="2.2" fill="#1d2823"/>
+    <circle cx="142" cy="214" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="142" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+  <g class="mk">
+    <line x1="262" y1="84" x2="214" y2="116" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="262" y1="84" x2="214" y2="116" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="214" cy="116" r="3.6" fill="#ffffff"/>
+    <circle cx="214" cy="116" r="2.2" fill="#1d2823"/>
+    <circle cx="262" cy="84" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="262" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">4</text>
+  </g>
+</svg>

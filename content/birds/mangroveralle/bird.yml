@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Mangroveralle
+english: Mangrove Rail
+scientific: Rallus longirostris
+length: 31-40
+colors: [braun, grau, weiß, orange]
+marks:
+  - Langer, leicht gebogener Schnabel, an der Basis orange
+  - Rücken graubraun mit dunklen Federmitten
+  - Flanken grau und weiß gebändert
+  - Kurzer, oft gestelzter Schwanz mit weißen Unterschwanzdecken
+behavior: >-
+  Lebt versteckt zwischen den Stelzwurzeln der Mangroven und läuft bei Ebbe über den
+  Schlick, wo sie Krabben fängt. Man hört sie viel öfter, als man sie sieht: ein lautes,
+  klapperndes „kek-kek-kek“, das oft mehrere Rallen im Wechsel rufen, vor allem in der
+  Dämmerung und bei steigender Flut.
+lookalikes: >-
+  Kaum zu verwechseln. Junge Nachtreiher sind ebenfalls braun gefleckt, aber viel
+  größer, stehen frei und haben einen dicken, geraden Schnabel.
+photo:
+  url: https://www.inaturalist.org/photos/698713476
+  source: iNaturalist
+  caption: Mangroveralle bei Riohacha, Kolumbien
+  author: tomas_kay
+  license: CC BY 4.0

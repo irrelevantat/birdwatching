@@ -1141,7 +1141,7 @@ more:
         - name: Sandstrandläufer
           en: Semipalmated Sandpiper
           sci: Calidris pusilla
-        - name: Altamiratrupial
+        - name: Schwarzkehltrupial
           en: Altamira Oriole
           sci: Icterus gularis
         - name: Eichhornkuckuck
@@ -1164,7 +1164,7 @@ more:
         Arten mit 45 bis 100 Nachweisen. Viele sind Durchzügler oder leben nur an
         einzelnen Stellen.
       species:
-        - name: Perlweih
+        - name: Perlaar
           en: Pearl Kite
           sci: Gampsonyx swainsonii
         - en: Mangrove Rail

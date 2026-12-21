@@ -1,0 +1,27 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Schwarzkehltrupial
+english: Altamira Oriole
+scientific: Icterus gularis
+length: 23-26
+colors: [orange, schwarz, weiß]
+marks:
+  - Groß, mit dickem Schnabel und schwarzem Kehllatz
+  - Rücken einfarbig schwarz, ohne Striche
+  - Schulter orange, darunter eine weiße Flügelbinde
+  - Kopf und Unterseite leuchtend orange
+behavior: >-
+  Der größte Trupial der Region lebt in lichtem Trockenwald, an Waldrändern, auf Weiden
+  mit Bäumen und in Gärten. Sein hängendes Beutelnest ist das längste aller Trupiale und
+  kann mehr als einen halben Meter lang werden. Ruft ein raues Schnarren und singt
+  einzelne, klare Pfiffe. Männchen und Weibchen sehen gleich aus.
+lookalikes: >-
+  Der Piroltrupial ist kleiner, hat einen schwarz gestrichelten orangen Rücken und einen
+  schlankeren Schnabel. Der Tropfentrupial hat schwarze Tupfen an den Brustseiten und
+  einen weißen Fleck mitten auf dem Flügel statt der orangen Schulter.
+photo:
+  url: https://www.inaturalist.org/photos/762629628
+  source: iNaturalist
+  caption: Schwarzkehltrupial bei Tola, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0
