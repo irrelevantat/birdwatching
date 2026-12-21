@@ -1,0 +1,1144 @@
+# Region Nagarote (Gemeinde zwischen Managuasee und Pazifikküste, Departamento León).
+# Alle Felder sind in ANLEITUNG.md erklärt. Texte dürfen *kursiv*, **fett** und
+# [Links](https://example.org) enthalten.
+#
+# Grundlage sind die bei GBIF gesammelten Beobachtungen (vor allem eBird) innerhalb der
+# Gemeindegrenze von Nagarote (nach OpenStreetMap). Häufigkeit (abundance) ist geschätzt
+# aus dem Anteil der Beobachtungslisten mit der Art am passenden Ort; für die Stadt ohne
+# die 274 Listen, die ein einzelner Beobachter 2020 geführt hat. Monate (months) sind die
+# Monate, in denen eine Art regelmäßig gemeldet wird (fehlt die Angabe: ganzjährig).
+
+name: Nagarote
+title: Vögel in Nagarote und an seiner Küste
+local_heading: Rund um Nagarote
+eyebrow: Nagarote & Puerto Sandino · Pazifikküste, Nicaragua
+summary: >-
+  Kleinstadt, Weideland, Salinen und Mangroven am Pazifik: {arten} Arten mit
+  Bestimmungszeichnungen für die Gemeinde Nagarote, von der Bischofstangare im Garten bis
+  zur Mangroveralle am Estero von Puerto Sandino.
+lead: >-
+  Nagarote liegt an der Straße von Managua nach León, rund 42 km von der Hauptstadt
+  entfernt, zwischen dem Managuasee (Lago Xolotlán) im Norden und dem Pazifik im
+  Südwesten. Die Gemeinde lebt vor allem von Viehzucht und Ackerbau. Ihre rund 24 km
+  lange Küste ist geprägt von Mangroven, Flussmündungen und den Salinen um Puerto
+  Sandino, in denen Meersalz gewonnen wird. Dieser Führer zeigt {arten} Arten, die hier
+  regelmäßig gemeldet werden: Vögel der Gärten und Weiden in und um die Stadt, Arten des
+  pazifischen Trockenwalds, Reiher, Watvögel und Seevögel der Küste und die Zugvögel aus
+  Nordamerika, die von September bis April hier überwintern.
+updated: Dezember 2026
+order: 4
+
+facts:
+  - value: "219"
+    label: Vogelarten bei GBIF gemeldet (Gemeinde Nagarote)
+  - value: rund 600
+    label: Beobachtungslisten, fast alle bei eBird
+  - value: 24 km
+    label: Pazifikküste mit Mangroven, Stränden und Salinen
+  - value: über 20
+    label: Salinen allein um Puerto Sandino
+
+groups:
+  - id: stadt
+    label: Stadt, Dörfer & Gärten
+  - id: trockenwald
+    label: Weiden, Buschland & Trockenwald
+  - id: salinen
+    label: Salinen, Lagunen & Mangroven
+  - id: kueste
+    label: Strand, Felsen & Meer
+  - id: himmel
+    label: Am Himmel & über dem Meer
+
+birds:
+  # Stadt, Dörfer & Gärten
+  - id: weissfluegeltaube
+    group: [stadt, trockenwald]
+    local: Tórtola aliblanca
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Der häufigste Vogel der Stadt: auf Leitungen, Dächern und in den Bäumen von
+      Plätzen und Gärten, morgens oft in kleinen Trupps. Auch in den Dörfern an der Küste
+      fast überall.
+  - id: dohlengrackel
+    group: [stadt, kueste]
+    local: Zanate
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      In der Stadt wie an der Küste überall: auf Plätzen, an Marktständen und an den
+      Strandbuden. An der Mündung von Puerto Sandino steht sie in zwei von drei Listen.
+  - id: trauertyrann
+    group: [stadt, trockenwald]
+    local: Tirano tropical
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Sitzt gut sichtbar auf Leitungen und Zaunpfählen, in der Stadt und an den Weiden
+      ebenso wie in den Küstendörfern. Im Nordwinter kommt der
+      Scherenschwanz-Königstyrann dazu.
+  - id: schwefelmaskentyrann
+    group: [stadt, salinen]
+    local: Güis
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Überall, wo Wasser in der Nähe ist: an der Mündung von Puerto Sandino in fast zwei
+      von drei Listen, aber auch in Gärten der Stadt und im Dorf El Tránsito.
+  - id: goldwaldsaenger
+    group: stadt
+    local: Reinita amarilla
+    status: Wintergast
+    abundance: häufig
+    months: 9-5
+    text: >-
+      Der häufigste Wintergast in den Gärten von Nagarote: Von September bis Mai sucht er
+      in Bäumen und Hecken nach Insekten. In den Mangroven an der Küste lebt dagegen der
+      verwandte Mangrovewaldsänger.
+  - id: bischofstangare
+    group: stadt
+    local: Tángara azulada
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In Gärten und Baumreihen der Stadt in mehr als jeder dritten Liste, oft paarweise
+      an reifen Früchten. An der Küste deutlich seltener.
+  - id: hoffmannspecht
+    group: [stadt, trockenwald]
+    local: Carpintero nuquiamarillo
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der Specht der Stadt: hämmert an Strommasten und Bäumen in den Gärten und ruft
+      laut. Auch in den Baumreihen der Weiden und in den Küstendörfern.
+  - id: elfenbeinsittich
+    group: [stadt, trockenwald]
+    local: Perico frentinaranja
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Lärmende Trupps fliegen über die Dächer und fressen in blühenden Bäumen. In der
+      Stadt und in El Tránsito in jeder vierten Liste.
+  - id: rosttaeubchen
+    group: [stadt, trockenwald]
+    local: Tortolita rojiza
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Pickt auf Wegen, in Höfen und an Feldrändern nach Samen. Bei Puerto Sandino in
+      jeder dritten Liste, in der Stadt in jeder fünften.
+  - id: inkataeubchen
+    group: [stadt, trockenwald]
+    local: Tortolita colilarga
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Das kleine, wie geschuppt wirkende Täubchen lebt in Dorfstraßen, Höfen und Gärten.
+      In Puerto Sandino steht es in fast jeder zweiten Liste.
+  - id: gilbdrossel
+    group: stadt
+    local: Cenzontle
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      In Gärten und Höfen der Stadt und der Küstendörfer, meist am Boden unter Bäumen.
+      Ihr Gesang ist vor allem gegen Ende der Trockenzeit zu hören.
+  - id: zimtamazilie
+    group: stadt
+    local: Colibrí canela
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Der am häufigsten gemeldete Kolibri der Gemeinde: an blühenden Hecken und Bäumen in
+      den Gärten der Stadt, an der Küste seltener.
+  - id: rotscheitel-maskentyrann
+    group: [stadt, trockenwald]
+    local: Güis chico
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Ähnelt dem Schwefelmaskentyrann, ist aber kleiner und hat einen kurzen Schnabel.
+      Sitzt oft in Baumkronen am Rand der Dörfer, vor allem bei Puerto Sandino.
+  - id: baltimoretrupial
+    group: stadt
+    local: Chichiltote norteño
+    status: Wintergast
+    abundance: gelegentlich
+    months: 9-4
+    text: >-
+      Wintergast aus Nordamerika in blühenden Bäumen der Stadt, oft zusammen mit den
+      heimischen Trupialen.
+  - id: brauenwaldsaenger
+    group: stadt
+    local: Reinita verduzca
+    status: Wintergast
+    abundance: gelegentlich
+    months: 10-4
+    text: >-
+      Ein unauffälliger Wintergast in dichten Hecken und Gärten. Bisher fast nur aus der
+      Stadt gemeldet, dort aber in jeder achten Liste.
+  - id: sommertangare
+    group: stadt
+    local: Tángara veranera
+    status: Wintergast
+    abundance: gelegentlich
+    months: 10-4
+    text: >-
+      Das rote Männchen und das gelbliche Weibchen fangen im Nordwinter Insekten in den
+      Baumkronen von Gärten und am Ortsrand, auch in El Tránsito.
+  - id: gelbkehlvireo
+    group: stadt
+    local: Vireo pechiamarillo
+    status: Wintergast
+    abundance: selten
+    months: 10-4
+    text: >-
+      Ein seltener Wintergast in den Baumkronen von Gärten. Fast alle Meldungen stammen
+      von einem einzelnen Beobachter aus der Stadt.
+  - id: tovisittich
+    group: [stadt, trockenwald]
+    local: Chocoyo barbinaranja
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Kleiner grüner Sittich mit orangem Kinnfleck. Fliegt in Trupps über die Stadt und
+      die Küstendörfer, etwa El Tránsito und Puerto Sandino.
+  - id: trauerstaerling
+    group: [stadt, trockenwald]
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Ganz schwarzer Stärling, der laut und wohlklingend ruft. Paarweise in Gärten, an
+      Weiden und in den Küstendörfern.
+  - id: mexikosaltator
+    group: [stadt, trockenwald]
+    local: Saltator grisáceo
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Singt aus Hecken und Gebüsch am Ortsrand und im Buschland, meist gut versteckt.
+  - id: buschorganist
+    group: [stadt, trockenwald]
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Der kleine Organist frisst Mistelbeeren in den Baumkronen. Bisher vor allem aus
+      Puerto Sandino gemeldet.
+  - id: brasil-sperlingskauz
+    group: [stadt, trockenwald]
+    local: Mochuelo herrumbroso
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Kleiner Kauz, der auch tagsüber ruft. Kleinvögel, die ihn lautstark umschwärmen,
+      verraten ihn. In El Tránsito in jeder achten Liste.
+  - id: tropfentrupial
+    group: [stadt, trockenwald]
+    local: Bolsero pechimanchado
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Orangefarbener Trupial mit schwarzen Tupfen an den Brustseiten. In Baumkronen von
+      Gärten, Baumreihen und Küstendörfern, oft paarweise.
+  - id: schwarzkehltrupial
+    group: [stadt, trockenwald]
+    local: Bolsero de Altamira
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Der größte Trupial der Gegend. Sein langes Beutelnest hängt oft an Leitungen oder
+      Astspitzen über Straßen. In der Stadt und in El Tránsito am häufigsten.
+
+  # Weiden, Buschland & Trockenwald
+  - id: langschwanzhaeher
+    group: [trockenwald, stadt]
+    local: Urraca
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Laute Trupps in Baumreihen und Buschland, auch in den Dörfern an der Küste. Bei
+      Puerto Sandino und El Velero in jeder vierten Liste.
+  - id: scherenschwanz-koenigstyrann
+    group: [trockenwald, stadt]
+    local: Tijereta rosada
+    status: Wintergast
+    abundance: häufig
+    months: 10-4
+    text: >-
+      Wintergast auf Zäunen und Leitungen an Weiden und Feldern, bei Puerto Sandino in
+      jeder dritten Liste. Im Frühjahr ziehen viele nach Norden durch.
+  - id: riefenschnabelani
+    group: trockenwald
+    local: Pijul
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      In lockeren Gruppen auf Weiden und an Feldrändern, oft zwischen dem Vieh. Überall
+      in der Gemeinde.
+  - id: piroltrupial
+    group: [trockenwald, stadt]
+    local: Chichiltote
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der häufigste Trupial an der Küste: in Bäumen und Büschen bei Puerto Sandino, El
+      Velero und El Tránsito, in der Stadt seltener.
+  - id: rostschwanzammer
+    group: [trockenwald, salinen]
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Hüpft am Boden unter Büschen, auch am Rand der Salinen. Bei Puerto Sandino in
+      jeder dritten Liste.
+  - id: tropenspottdrossel
+    group: [trockenwald, stadt]
+    local: Sinsonte tropical
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Singt von Zaunpfählen und Buschspitzen. Vor allem um Puerto Sandino, wo sie in
+      jeder dritten Liste steht.
+  - id: drosselkuckuck
+    group: [trockenwald, salinen]
+    local: Cuclillo sabanero
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Langschwänziger Kuckuck mit lautem Ruf. Im Buschland zwischen den Salinen von
+      Puerto Sandino in jeder dritten Liste.
+  - id: brauenmotmot
+    group: trockenwald
+    local: Guardabarranco
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Nicaraguas Nationalvogel sitzt still im Schatten und pendelt mit dem Schwanz. In
+      Baumreihen, Buschland und an Hohlwegen, auch am Rand der Stadt.
+  - id: rostrueckenzaunkoenig
+    group: trockenwald
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Laut rufende Zaunkönige in dichten Hecken und Gebüsch, paarweise oder in kleinen
+      Familiengruppen. Überall in der Gemeinde.
+  - id: akazienzaunkoenig
+    group: trockenwald
+    local: Charralero fajeado
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Im dornigen Buschland, oft in Akazien. Vor allem bei Puerto Sandino und im
+      Hinterland zwischen Stadt und Küste.
+  - id: blauringtaube
+    group: trockenwald
+    local: Paloma coliblanca
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Läuft am Boden unter Büschen und im Schatten von Baumreihen und fliegt erst spät
+      auf.
+  - id: rotschnabeltaube
+    group: trockenwald
+    local: Paloma piquirroja
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Große Taube, die oft hoch in Bäumen sitzt und tief gurrt. An Weiden, in Baumreihen
+      und im Buschland.
+  - id: weisszuegel-mueckenfaenger
+    group: trockenwald
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Kleiner graublauer Vogel, der mit gestelztem Schwanz durch die Büsche turnt. Im
+      Buschland bei Puerto Sandino und El Velero.
+  - id: fleckenwachtel
+    group: trockenwald
+    local: Codorniz
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Kleine Trupps laufen an Weg- und Feldrändern und fliegen erst im letzten Moment
+      auf. Am Stadtrand von Nagarote und im Buschland bei El Velero.
+  - id: perlaar
+    group: trockenwald
+    local: Elanio enano
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Ein winziger Greifvogel, der auf einzelnen Bäumen und Leitungen über offenem Land
+      sitzt. Meist im Hinterland zwischen Stadt und Küste.
+  - id: schwarzkopftrogon
+    group: trockenwald
+    local: Trogón cabecinegro
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Sitzt lange still in Baumkronen. In schattigen Baumreihen und Waldresten, etwa bei
+      El Velero und El Tránsito.
+  - id: weissstirnamazone
+    group: trockenwald
+    local: Loro frentiblanco
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Paare und kleine Trupps fliegen morgens und abends laut rufend über das Land, vor
+      allem bei Puerto Sandino und El Velero.
+  - id: wegebussard
+    group: trockenwald
+    local: Gavilán chapulinero
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Der häufigste Bussard: sitzt auf Pfosten und Bäumen am Straßenrand und an den
+      Weiden.
+  - id: schopfkarakara
+    group: [trockenwald, salinen]
+    local: Caracara crestado
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Läuft auf Weiden und Feldern und sucht nach Aas und Kleintieren, auch an den
+      Salinen bei Puerto Sandino.
+  - id: pauraquenachtschwalbe
+    group: trockenwald
+    local: Pocoyo
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Sitzt nachts auf Feldwegen; im Licht einer Lampe leuchten die Augen rot auf. Bei
+      Puerto Sandino und El Tránsito.
+  - id: braunschopftyrann
+    group: trockenwald
+    local: Güis crestipardo mayor
+    status: ganzjährig
+    abundance: selten
+    text: >-
+      Großer Schopftyrann mit rotbraunem Schwanz. Ruft aus Baumkronen am Rand von Weiden
+      und Dörfern.
+  - id: rosenkehlbekarde
+    group: trockenwald
+    local: Cabezón gorgirrosado
+    status: ganzjährig
+    abundance: selten
+    text: >-
+      Sucht in Baumkronen nach Insekten. Ihr großes, kugeliges Nest hängt an Astspitzen.
+      Im Hinterland und bei El Tránsito.
+  - id: eichhornkuckuck
+    group: trockenwald
+    local: Cuco ardilla
+    status: ganzjährig
+    abundance: selten
+    text: >-
+      Rotbrauner Kuckuck mit sehr langem Schwanz, der wie ein Eichhörnchen durch das
+      Geäst klettert. In Waldresten und dichten Baumreihen.
+  - id: sperlingstaeubchen
+    group: trockenwald
+    local: Tortolita común
+    status: ganzjährig
+    abundance: selten
+    text: >-
+      Das kleinste Täubchen der Gegend, auf Wegen und an Feldrändern, oft zusammen mit
+      Rosttäubchen.
+
+  # Salinen, Lagunen & Mangroven
+  - id: silberreiher
+    group: [salinen, kueste]
+    local: Garzón grande
+    status: ganzjährig, im Nordwinter mehr
+    abundance: sehr häufig
+    text: >-
+      In Lagunen, Salinen und Gräben und auf feuchten Weiden. Bei Puerto Sandino in drei
+      von vier Listen. Der Schmuckreiher ist hier fast ebenso häufig; der Kuhreiher folgt
+      dem Vieh auf den Weiden.
+  - id: dreifarbenreiher
+    group: salinen
+    local: Garceta tricolor
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Jagt in flachen Lagunen und Gräben der Salinen, oft mit raschen Schritten. Bei
+      Puerto Sandino in fast zwei von drei Listen.
+  - id: schneesichler
+    group: salinen
+    local: Ibis blanco
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Trupps stochern im Schlick der Mangroven und Salinen. Morgens und abends ziehen sie
+      in langen Ketten zu ihren Schlafplätzen.
+  - id: schwarznacken-stelzenlaeufer
+    group: salinen
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Mit den langen roten Beinen unverkennbar. In allen Salinen der Küste, oft in
+      Gruppen und laut rufend, wenn sich jemand nähert.
+  - id: schlammtreter
+    group: [salinen, kueste]
+    local: Playero pihuiuí
+    status: Wintergast, einzelne ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Großer grauer Watvogel an Salinen, Lagunen und am Strand. Zeigt im Flug ein
+      auffälliges schwarz-weißes Flügelmuster und ruft dabei laut.
+  - id: gruenreiher
+    group: salinen
+    local: Garcilla capiverde
+    status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
+    text: >-
+      Lauert geduckt am Rand von Mangroven und Gräben. Bei Puerto Sandino in jeder zweiten
+      Liste.
+  - id: blaureiher
+    group: salinen
+    local: Garceta azul
+    status: ganzjährig, im Nordwinter mehr
+    abundance: häufig
+    text: >-
+      Jagt langsam schreitend in Lagunen und an Mangrovenrändern. Junge Vögel sind weiß
+      und leicht mit Schmuckreihern zu verwechseln.
+  - id: kiebitzregenpfeifer
+    group: [salinen, kueste]
+    local: Chorlito gris
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      Großer Regenpfeifer auf Schlickflächen und Salinendämmen. Bei Puerto Sandino in
+      jeder zweiten Liste.
+  - id: wiesenstrandlaeufer
+    group: salinen
+    local: Playerito diminuto
+    status: Wintergast
+    abundance: häufig
+    months: 8-5
+    text: >-
+      Der kleinste Strandläufer, in Trupps an den Rändern der Salinen. Oft gemischt mit
+      Berg- und Sandstrandläufern, die hier ebenfalls überwintern.
+  - id: kleiner-schlammlaeufer
+    group: salinen
+    local: Agujeta piquicorta
+    status: Wintergast
+    abundance: häufig
+    months: 8-4
+    text: >-
+      Stochert mit dem langen Schnabel im Schlick wie eine Nähmaschine. In Trupps in den
+      Lagunen und an der Mündung bei Puerto Sandino.
+  - id: grosser-gelbschenkel
+    group: salinen
+    local: Patiamarillo mayor
+    status: Wintergast
+    abundance: häufig
+    months: 8-4
+    text: >-
+      Watet in Lagunen und Gräben und ruft schrill, wenn er auffliegt. Der Kleine
+      Gelbschenkel ist hier ebenfalls regelmäßig.
+  - id: amerika-sandregenpfeifer
+    group: [salinen, kueste]
+    local: Chorlito semipalmeado
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      Kleiner Regenpfeifer auf Schlick und Salinendämmen, oft in gemischten Trupps mit
+      Strandläufern.
+  - id: rosaloeffler
+    group: salinen
+    local: Espátula rosada
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Seiht mit dem Löffelschnabel das flache Wasser der Salinen und Lagunen durch. Bei
+      Puerto Sandino in mehr als jeder dritten Liste, auch in El Tránsito.
+  - id: blaufluegelente
+    group: salinen
+    local: Cerceta aliazul
+    status: Wintergast
+    abundance: häufig
+    months: 9-4
+    text: >-
+      Die häufigste Ente im Nordwinter: in Trupps auf den Lagunen und Salinen bei Puerto
+      Sandino.
+  - id: mangroveschwalbe
+    group: [salinen, kueste]
+    local: Golondrina rabiblanca
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Fliegt tief über Lagunen und Mündungen und sitzt auf Pfählen und Ästen über dem
+      Wasser.
+  - id: mangrovewaldsaenger
+    group: salinen
+    local: Reinita de manglar
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Der heimische Verwandte des Goldwaldsängers lebt nur in den Mangroven, etwa am
+      Estero Real bei Puerto Sandino.
+  - id: mangroveralle
+    group: salinen
+    local: Rascón de manglar
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Viel öfter zu hören als zu sehen: ruft laut klappernd aus den Mangroven, vor allem
+      morgens und abends. Bei Puerto Sandino in fast jeder vierten Liste.
+  - id: waldstorch
+    group: salinen
+    local: Cigüeña americana
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Steht in Gruppen in Lagunen und Salinen oder kreist hoch in der Thermik. Bei Puerto
+      Sandino und El Velero in jeder fünften Liste.
+  - id: drosselwaldsaenger
+    group: salinen
+    local: Reinita acuática norteña
+    status: Wintergast
+    abundance: gelegentlich
+    months: 8-5
+    text: >-
+      Wippt am Rand von Mangroven und Gräben ständig mit dem Hinterleib. Wintergast vor
+      allem an der Mündung von Puerto Sandino.
+  - id: amerikanische-pfuhlschnepfe
+    group: [salinen, kueste]
+    local: Aguja canela
+    status: Wintergast
+    abundance: gelegentlich
+    months: 8-5
+    text: >-
+      Großer zimtbrauner Watvogel mit langem, leicht aufgebogenem Schnabel. Bisher nur an
+      der Mündung und auf den Schlickflächen bei Puerto Sandino gemeldet.
+  - id: krabbenreiher
+    group: salinen
+    status: ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Gedrungener Reiher, der vor allem in der Dämmerung und nachts in den Mangroven
+      Krabben jagt.
+  - id: herbstpfeifgans
+    group: salinen
+    local: Piche
+    status: vor allem in der Regenzeit
+    abundance: gelegentlich
+    months: 6-11
+    text: >-
+      Laut pfeifende Trupps über Lagunen und überschwemmten Weiden, vor allem in der
+      Regenzeit.
+  - id: roetelreiher
+    group: salinen
+    local: Garza rojiza
+    status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
+    text: >-
+      Rennt und tanzt mit halb geöffneten Flügeln durch das flache Wasser der Salinen.
+      Bei Miramar und El Velero am häufigsten.
+  - id: fischadler
+    group: [salinen, kueste]
+    local: Águila pescadora
+    status: Wintergast, einzelne ganzjährig
+    abundance: gelegentlich
+    text: >-
+      Stößt in Lagunen, Esteros und im Meer nach Fischen und sitzt gern auf Pfählen und
+      toten Bäumen.
+
+  # Strand, Felsen & Meer
+  - id: hudsonbrachvogel
+    group: [kueste, salinen]
+    local: Zarapito trinador
+    status: ganzjährig, im Nordwinter mehr
+    abundance: sehr häufig
+    text: >-
+      Großer Watvogel mit gebogenem Schnabel, am Strand, an der Mündung und am Rand der
+      Mangroven. Bei Puerto Sandino in drei von fünf Listen.
+  - id: drosseluferlaeufer
+    group: [kueste, salinen]
+    local: Andarríos maculado
+    status: Wintergast
+    abundance: sehr häufig
+    months: 8-5
+    text: >-
+      Wippt mit dem Hinterleib und fliegt mit steifen Flügelschlägen dicht über dem
+      Wasser. An Ufern aller Art; bei Puerto Sandino in drei von vier Listen.
+  - id: braunpelikan
+    group: kueste
+    local: Pelícano pardo
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Fliegt in Reihen dicht über die Wellen und stürzt sich kopfüber ins Meer. In El
+      Tránsito in jeder dritten Liste.
+  - id: steinwaelzer
+    group: [kueste, salinen]
+    local: Vuelvepiedras rojizo
+    status: Wintergast, einzelne ganzjährig
+    abundance: häufig
+    text: >-
+      Dreht am Spülsaum und auf Steinen Algen und Muscheln um. Bei Puerto Sandino in
+      jeder zweiten Liste.
+  - id: humboldtscharbe
+    group: [kueste, salinen]
+    local: Cormorán neotropical
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Sitzt mit ausgebreiteten Flügeln auf Pfählen und Bojen. Im Estero und an der Mündung
+      von Puerto Sandino in mehr als jeder dritten Liste.
+  - id: koenigsseeschwalbe
+    group: kueste
+    local: Charrán real
+    status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
+    text: >-
+      Rastet auf Sandbänken und stößt im Meer nach Fischen. In El Tránsito in fast jeder
+      fünften Liste.
+  - id: aztekenmoewe
+    group: kueste
+    local: Gaviota reidora
+    status: ganzjährig, im Nordwinter mehr
+    abundance: gelegentlich
+    text: >-
+      Die einzige häufige Möwe: am Strand von El Tránsito und an der Mündung von Puerto
+      Sandino.
+  - id: sanderling
+    group: kueste
+    local: Playero blanco
+    status: Wintergast
+    abundance: selten
+    months: 8-5
+    text: >-
+      Rennt am Spülsaum den Wellen hinterher. An den Sandstränden von Miramar, El Velero
+      und El Tránsito.
+
+  # Am Himmel & über dem Meer
+  - id: rabengeier-truthahngeier
+    group: himmel
+    local: Zopilote negro, Zopilote cabecirrojo
+    status: ganzjährig
+    abundance: sehr häufig
+    text: >-
+      Kreisen über Stadt, Weiden und Küste. Rabengeier sammeln sich an Märkten und
+      Müllplätzen; Truthahngeier segeln mit V-förmig gehaltenen Flügeln tief über das
+      Land.
+  - id: prachtfregattvogel
+    group: [himmel, kueste]
+    local: Rabihorcado magno
+    status: ganzjährig
+    abundance: häufig
+    text: >-
+      Segelt mit langen, spitzen Flügeln und Gabelschwanz über der Küste, in El Tránsito
+      in mehr als jeder dritten Liste. Oft auch hoch über der Stadt.
+  - id: rauchschwalbe
+    group: himmel
+    local: Golondrina común
+    status: Durchzügler und Wintergast
+    abundance: häufig
+    months: 8-5
+    text: >-
+      Zieht im Herbst in großer Zahl durch. Über Weiden und Feldern um die Stadt oft
+      zusammen mit Uferschwalben.
+  - id: texasnachtschwalbe
+    group: himmel
+    local: Chotacabras menor
+    status: ganzjährig, von April bis August mehr
+    abundance: gelegentlich
+    text: >-
+      Jagt in der Dämmerung niedrig über Salinen und offenem Land nach Insekten, vor
+      allem bei Puerto Sandino.
+
+places:
+  intro: >-
+    Vier Orte mit den meisten Meldungen: die Stadt und drei Abschnitte der Küste. Vom
+    Ufer des Managuasees und aus dem Hinterland zwischen Stadt und Küste gibt es nur
+    wenige Listen.
+  map_label: Schematische Karte von Nagarote und seiner Küste
+  map_caption: >-
+    Schematische Karte. Küste, Mangroven, Salinen, Managuasee und Straßen nach
+    OpenStreetMap, vereinfacht.
+  sites:
+    - name: Nagarote
+      tagline: Gärten, Baumreihen und Weiden am Stadtrand
+      text: >-
+        Die Kleinstadt an der Straße von Managua nach León hat Gärten, Plätze und alte
+        Bäume; am Rand gehen sie in Weiden und Felder über. Weißflügeltauben,
+        Dohlengrackeln, Trauertyrannen, Hoffmannspechte und Bischofstangaren sind hier
+        fast immer zu sehen. Im Nordwinter kommen Goldwaldsänger, Baltimoretrupiale und
+        Brauenwaldsänger dazu, und über den Weiden jagen Rauch- und Uferschwalben.
+        Gemeldet sind 123 Arten in 390 Listen; 274 davon hat ein einzelner Beobachter im
+        Jahr 2020 geführt.
+      pin: [292, 146]
+      near: [Puerto Sandino]
+      birds:
+        - weissfluegeltaube
+        - dohlengrackel
+        - trauertyrann
+        - rabengeier-truthahngeier
+        - goldwaldsaenger
+        - bischofstangare
+        - hoffmannspecht
+        - schwefelmaskentyrann
+        - elfenbeinsittich
+        - scherenschwanz-koenigstyrann
+        - rosttaeubchen
+        - gilbdrossel
+        - zimtamazilie
+        - silberreiher
+        - prachtfregattvogel
+        - langschwanzhaeher
+        - riefenschnabelani
+        - baltimoretrupial
+        - inkataeubchen
+        - brauenwaldsaenger
+        - sommertangare
+        - rauchschwalbe
+        - rotscheitel-maskentyrann
+        - rostrueckenzaunkoenig
+        - brauenmotmot
+        - trauerstaerling
+        - schwarzkehltrupial
+        - fleckenwachtel
+    - name: Puerto Sandino
+      tagline: Mündung, Mangroven und Salinen am alten Hafen
+      text: >-
+        Der Hafenort liegt an der Bocana, wo die Esteros hinter der Küste ins Meer
+        münden. Landeinwärts erstrecken sich die Mangroven des Estero Real und mehr als
+        20 Salinen, in denen Meersalz gewonnen wird. Kein Ort der Gemeinde hat mehr
+        Wasservögel: Silberreiher, Schmuckreiher, Dreifarbenreiher, Schneesichler und
+        Stelzenläufer in den Lagunen, im Nordwinter Schlammtreter, Kiebitzregenpfeifer,
+        Kleine Schlammläufer und Steinwälzer auf dem Schlick. Aus den Mangroven ruft die
+        Mangroveralle, und im Buschland zwischen den Salinen leben Drosselkuckuck und
+        Tropenspottdrossel. Gemeldet sind 126 Arten in 47 Listen.
+      pin: [140, 187]
+      near: [Nagarote, Miramar & El Velero]
+      birds:
+        - silberreiher
+        - drosseluferlaeufer
+        - dohlengrackel
+        - schwefelmaskentyrann
+        - schneesichler
+        - dreifarbenreiher
+        - schlammtreter
+        - schwarznacken-stelzenlaeufer
+        - rabengeier-truthahngeier
+        - hudsonbrachvogel
+        - trauertyrann
+        - kiebitzregenpfeifer
+        - gruenreiher
+        - blaureiher
+        - wiesenstrandlaeufer
+        - steinwaelzer
+        - weissfluegeltaube
+        - inkataeubchen
+        - kleiner-schlammlaeufer
+        - humboldtscharbe
+        - grosser-gelbschenkel
+        - rosaloeffler
+        - amerika-sandregenpfeifer
+        - rosttaeubchen
+        - prachtfregattvogel
+        - piroltrupial
+        - mangroveschwalbe
+        - blaufluegelente
+        - tropenspottdrossel
+        - drosselkuckuck
+        - scherenschwanz-koenigstyrann
+        - rostschwanzammer
+        - mangrovewaldsaenger
+        - langschwanzhaeher
+        - riefenschnabelani
+        - mangroveralle
+        - waldstorch
+        - drosselwaldsaenger
+        - amerikanische-pfuhlschnepfe
+        - krabbenreiher
+    - name: Miramar & El Velero
+      tagline: Salinen, Lagunen und lange Sandstrände
+      text: >-
+        Südlich von Puerto Sandino liegen die Salinen von Miramar und El Perico hinter
+        einem schmalen Mangrovensaum am Estero Brasil; El Velero ist ein Badeort am
+        offenen Strand. In den Salinen stehen Silberreiher, Stelzenläufer, Waldstörche
+        und Rosalöffler, am Ufer laufen Hudsonbrachvögel und Drosseluferläufer, und über
+        dem Wasser fliegen Braunpelikane und Prachtfregattvögel. Im Buschland an der
+        Straße leben Piroltrupiale, Langschwanzhäher und Fleckenwachteln. Gemeldet sind
+        127 Arten in 57 Listen.
+      pin: [147, 228]
+      near: [Puerto Sandino, El Tránsito]
+      birds:
+        - silberreiher
+        - rabengeier-truthahngeier
+        - dohlengrackel
+        - trauertyrann
+        - drosseluferlaeufer
+        - schwarznacken-stelzenlaeufer
+        - schwefelmaskentyrann
+        - prachtfregattvogel
+        - inkataeubchen
+        - hudsonbrachvogel
+        - weissfluegeltaube
+        - piroltrupial
+        - langschwanzhaeher
+        - braunpelikan
+        - blaureiher
+        - schlammtreter
+        - humboldtscharbe
+        - hoffmannspecht
+        - elfenbeinsittich
+        - waldstorch
+        - schneesichler
+        - scherenschwanz-koenigstyrann
+        - riefenschnabelani
+        - wiesenstrandlaeufer
+        - rostschwanzammer
+        - rostrueckenzaunkoenig
+        - rosaloeffler
+        - gruenreiher
+        - dreifarbenreiher
+        - grosser-gelbschenkel
+        - steinwaelzer
+        - herbstpfeifgans
+        - fischadler
+        - brauenmotmot
+        - roetelreiher
+        - fleckenwachtel
+        - wegebussard
+        - perlaar
+    - name: El Tránsito
+      tagline: Fischerdorf mit Strand, Felsen und Estero
+      text: >-
+        Das Fischerdorf liegt am Südende der Gemeinde an einer Bucht mit Sandstrand und
+        Felsen; dahinter münden die Esteros El Guineo und Tibocoyo. Hier ist die Küste am
+        offensten: Braunpelikane, Prachtfregattvögel, Königsseeschwalben und
+        Aztekenmöwen sind häufiger als anderswo in der Gemeinde, und auf den Felsen
+        rastet gelegentlich ein Wanderwasserläufer. Im Dorf und im Buschland dahinter
+        leben Elfenbeinsittiche, Piroltrupiale, Rostrückenzaunkönige und der
+        Brasil-Sperlingskauz. Gemeldet sind 115 Arten in 68 Listen.
+      pin: [182, 300]
+      near: [Miramar & El Velero]
+      birds:
+        - rabengeier-truthahngeier
+        - dohlengrackel
+        - schwefelmaskentyrann
+        - prachtfregattvogel
+        - braunpelikan
+        - weissfluegeltaube
+        - trauertyrann
+        - inkataeubchen
+        - elfenbeinsittich
+        - silberreiher
+        - piroltrupial
+        - drosseluferlaeufer
+        - langschwanzhaeher
+        - koenigsseeschwalbe
+        - aztekenmoewe
+        - rostrueckenzaunkoenig
+        - hoffmannspecht
+        - riefenschnabelani
+        - gilbdrossel
+        - rotscheitel-maskentyrann
+        - rosaloeffler
+        - trauerstaerling
+        - gruenreiher
+        - brasil-sperlingskauz
+        - tovisittich
+        - schwarznacken-stelzenlaeufer
+        - mangroveschwalbe
+        - humboldtscharbe
+        - schwarzkehltrupial
+        - tropfentrupial
+        - sommertangare
+
+season:
+  title: Das Vogeljahr
+  rows:
+    - label: Trockenzeit
+      detail: November bis April
+      months: 11-4
+    - label: Regenzeit
+      detail: Mai bis Oktober
+      months: 5-10
+    - label: Wintergäste aus Nordamerika
+      detail: etwa September bis April
+      months: 9-4
+    - label: Herbstzug (Watvögel, Schwalben, Waldsänger)
+      detail: August bis Oktober
+      months: 8-10
+    - label: Frühjahrszug
+      detail: März bis Mai
+      months: 3-5
+  note: >-
+    Von September bis April ist am meisten los: Zu den heimischen Arten kommen Watvögel,
+    Waldsänger, Schwalben und Enten aus Nordamerika, und die Salinen bei Puerto Sandino
+    sind voller Strandläufer und Regenpfeifer. In der Trockenzeit verlieren viele Bäume
+    ihr Laub, und Vögel sind leichter zu sehen. Von Juni bis August gibt es die wenigsten
+    Beobachtungslisten; dann ziehen Herbstpfeifgänse über die Lagunen, und einige
+    Watvögel übersommern an der Küste.
+
+tips:
+  title: So siehst du mehr
+  items:
+    - title: Früh raus.
+      text: >-
+        Die ersten Stunden nach Sonnenaufgang bringen die meisten Vögel, und die Hitze ist
+        noch erträglich. Ab dem späten Vormittag wird es an den Salinen und im Buschland
+        still.
+    - title: Die Tide beachten.
+      text: >-
+        Bei Ebbe verteilen sich die Watvögel weit über die Schlickflächen an der Mündung
+        von Puerto Sandino. Bei steigendem Wasser rücken sie zusammen und rasten auf
+        Sandbänken, Dämmen und in den Salinen.
+    - title: Die Salinen sind Arbeitsplätze.
+      text: >-
+        Die meisten Salinen sind Privatgrund. Frag, bevor du die Dämme betrittst, und
+        beobachte vom Weg oder vom Damm aus, ohne die Salzflächen zu betreten. Von den
+        Straßen nach Puerto Sandino und El Tránsito aus lässt sich vieles sehen.
+    - title: Unterwegs anhalten.
+      text: >-
+        Zwischen der Stadt und der Küste führen die Straßen durch Weiden und Buschland.
+        Wo einzelne Bäume und Hecken stehen, lohnt ein Halt für Perlaar, Fleckenwachtel,
+        Schopfkarakara und Trupiale.
+    - title: Ausrüstung.
+      text: >-
+        Fernglas, Sonnenschutz und viel Wasser; für die Salinen und die Mündung hilft ein
+        Spektiv. Als Bestimmungsbuch eignet sich etwa „Birds of Central America“ von
+        Vallely und Dyer.
+    - title: Melden hilft.
+      text: >-
+        Aus dem Hinterland und vom Ufer des Managuasees gibt es kaum Listen, und die
+        Küstenorte haben jeweils weniger als 70. Jede Meldung bei eBird oder iNaturalist
+        verbessert das Bild.
+
+more:
+  intro: >-
+    Ohne Zeichnung. Deutscher Name, soweit gebräuchlich, sonst englischer und
+    wissenschaftlicher Name.
+  groups:
+    - title: Regelmäßig gemeldet
+      note: >-
+        Arten in mindestens zehn Beobachtungslisten der Gemeinde (vor allem eBird).
+      species:
+        - name: Straßentaube
+          en: Rock Pigeon
+          sci: Columba livia
+        - name: Uferschwalbe
+          en: Bank Swallow
+          sci: Riparia riparia
+        - en: Vaux's Swift
+          sci: Chaetura vauxi
+        - name: Haussperling
+          en: House Sparrow
+          sci: Passer domesticus
+        - en: Sulphur-bellied Flycatcher
+          sci: Myiodynastes luteiventris
+        - name: Gelbgrünvireo
+          en: Yellow-green Vireo
+          sci: Vireo flavoviridis
+        - name: Kleiner Gelbschenkel
+          en: Lesser Yellowlegs
+          sci: Tringa flavipes
+        - name: Birkenschnäppertyrann
+          en: Yellow-bellied Flycatcher
+          sci: Empidonax flaviventris
+        - name: Bergstrandläufer
+          en: Western Sandpiper
+          sci: Calidris mauri
+        - name: Sandstrandläufer
+          en: Semipalmated Sandpiper
+          sci: Calidris pusilla
+        - name: Schwarzkappen-Schopftyrann
+          en: Dusky-capped Flycatcher
+          sci: Myiarchus tuberculifer
+        - name: Rotaugen-Kuhstärling
+          en: Bronzed Cowbird
+          sci: Molothrus aeneus
+        - name: Bindenstrandläufer
+          en: Stilt Sandpiper
+          sci: Calidris himantopus
+        - name: Graubrustschwalbe
+          en: Gray-breasted Martin
+          sci: Progne chalybea
+    - title: Seltener gemeldet
+      note: >-
+        Arten in drei bis neun Beobachtungslisten, die hier zu erwarten sind.
+      species:
+        - name: Präriebussard
+          en: Swainson's Hawk
+          sci: Buteo swainsoni
+        - name: Carolinataube
+          en: Mourning Dove
+          sci: Zenaida macroura
+        - name: Buschtinamu
+          en: Thicket Tinamou
+          sci: Crypturellus cinnamomeus
+        - name: Rosenbrust-Kernknacker
+          en: Rose-breasted Grosbeak
+          sci: Pheucticus ludovicianus
+        - name: Azurfink
+          en: Blue Grosbeak
+          sci: Passerina caerulea
+        - name: Kurzschwanzbussard
+          en: Short-tailed Hawk
+          sci: Buteo brachyurus
+        - name: Gartentrupial
+          en: Orchard Oriole
+          sci: Icterus spurius
+        - name: Weißbauchguan
+          en: White-bellied Chachalaca
+          sci: Ortalis leucogastra
+        - name: Brandseeschwalbe
+          en: Sandwich Tern
+          sci: Thalasseus sandvicensis
+        - name: Wanderwasserläufer
+          en: Wandering Tattler
+          sci: Tringa incana
+        - name: Sprenkelkauz
+          en: Mottled Owl
+          sci: Strix virgata
+
+sources:
+  note: >-
+    Vorkommen, Monate und Häufigkeit stützen sich auf die bei GBIF gesammelten
+    Beobachtungen, fast alle aus eBird, dazu iNaturalist: rund 4.600 Vogelnachweise aus
+    rund 600 Beobachtungslisten innerhalb der Gemeindegrenze von Nagarote. Für jeden Ort
+    wurde ausgezählt, in welchem Anteil der Listen eine Art vorkommt. Größen, Merkmale und
+    Verhalten sind Standardwissen aus der Bestimmungsliteratur.
+  caveats:
+    - >-
+      Fast die Hälfte aller Listen der Gemeinde (274 von rund 600) hat ein einzelner
+      Beobachter im Jahr 2020 in der Stadt geführt. Für die Häufigkeit in der Stadt zählen
+      nur die übrigen 116 Listen; in die Monate und den Status gehen alle Listen ein.
+    - >-
+      Die Häufigkeit ist geschätzt: Wer eine Liste meldet, notiert auffällige Arten eher
+      als heimliche. Nachtaktive Arten wie Nachtschwalben und Eulen sind häufiger, als die
+      Listen zeigen.
+    - >-
+      Die Orte sind Rechtecke um die Bereiche mit den meisten Listen. Die drei Küstenorte
+      haben nur 47 bis 68 Listen; wenige Besuche können das Bild dort deutlich
+      verschieben.
+    - >-
+      Die Monatsangaben zeigen, wann eine Art gemeldet wurde. Die meisten Listen stammen
+      aus September und Oktober, aus Juni und Juli gibt es nur wenige.
+    - >-
+      Die lokalen Namen sind gebräuchliche spanische Namen; vor Ort sind auch andere Namen
+      üblich. Wo kein verlässlicher Name bekannt ist, fehlt er.
+    - >-
+      Brutnachweise liegen nicht vor: „ganzjährig“ heißt, dass die Art in den meisten
+      Monaten gemeldet wird, nicht, dass sie hier brütet.
+  list:
+    - title: >-
+        GBIF: Vogelnachweise im Gebiet um Nagarote (eBird, iNaturalist u. a.; Abfrage vom
+        21.12.2026; ausgewertet nur innerhalb der Gemeindegrenze)
+      url: >-
+        https://www.gbif.org/occurrence/search?taxon_key=212&geometry=POLYGON((-86.96%2011.89,-86.31%2011.89,-86.31%2012.36,-86.96%2012.36,-86.96%2011.89))
+    - title: "Wikipedia (spanisch): Nagarote (Fläche, Salinen bei Puerto Sandino)"
+      url: https://es.wikipedia.org/wiki/Nagarote
+    - title: "Wikipedia: Nagarote (Lage, Länge der Küste)"
+      url: https://en.wikipedia.org/wiki/Nagarote
+    - title: "Wikipedia: Momotombo (Höhe)"
+      url: https://en.wikipedia.org/wiki/Momotombo
+    - title: >-
+        OpenStreetMap: Gemeindegrenze, Küstenlinie, Mangroven, Salinen, Managuasee,
+        Straßen und Ortsnamen der Karte (© OpenStreetMap-Mitwirkende, ODbL)
+      url: https://www.openstreetmap.org/relation/5723001
+    - title: >-
+        iNaturalist: Fotos unter CC BY 4.0 oder CC0 (Urheber und Lizenz je Foto)
+      url: https://www.inaturalist.org

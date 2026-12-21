@@ -11,7 +11,8 @@ ist **Ometepe** (Nicaraguasee) mit 72 Vogel- und 18 Schmetterlingsarten, die zwe
 die **Corn Islands** (Big Corn und Little Corn in der Karibik) mit 46 Vogelarten und 36
 Meerestieren: Fische, Haie, Rochen, Schildkröten, Krebse, Seeigel und Korallen. Die
 dritte ist **León** mit Umgebung (Pazifikküste, Mangroven von Juan Venado, Salinas
-Grandes, Cerro Negro) mit 88 Vogelarten.
+Grandes, Cerro Negro) mit 88 Vogelarten, die vierte **Nagarote** (Stadt, Salinen und
+Mangroven von Puerto Sandino, Küste bis El Tránsito) mit 84 Vogelarten.
 
 Alle Inhalte sind einfache Textdateien (YAML) und Zeichnungen (SVG). Daraus baut
 ein kleines Node.js-Skript die Seiten. Neue Arten und Regionen brauchen keinen

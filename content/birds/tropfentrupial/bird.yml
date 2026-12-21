@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Tropfentrupial
+english: Spot-breasted Oriole
+scientific: Icterus pectoralis
+length: 21-24
+colors: [orange, schwarz, weiß]
+marks:
+  - Schwarzer Kehllatz und schwarzer Zügel
+  - Schwarze Tupfen an den Brustseiten
+  - Rücken schwarz
+  - Weißer Fleck auf dem schwarzen Flügel, weiße Säume
+behavior: >-
+  Lebt in Trockenwald, Gebüsch und Gärten und hält sich oft im dichten Laub verborgen.
+  Am ehesten fällt er durch seinen Gesang auf: lange, flötende und abwechslungsreiche
+  Strophen, einer der schönsten Vogelgesänge der Pazifikseite.
+lookalikes: >-
+  Der Schwarzkehltrupial ist größer, hat keine Tupfen auf der Brust und eine orange
+  Schulter. Der Piroltrupial hat einen schwarz gestrichelten orangen Rücken.
+photo:
+  url: https://www.inaturalist.org/photos/583646006
+  source: iNaturalist
+  caption: Tropfentrupial in Nicaragua
+  author: Rancho Los Ángeles
+  license: CC0

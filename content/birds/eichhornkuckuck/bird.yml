@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Eichhornkuckuck
+english: Squirrel Cuckoo
+scientific: Piaya cayana
+length: 40-50
+colors: [rotbraun, grau, schwarz, weiß]
+marks:
+  - Kräftiger, gelbgrüner Schnabel
+  - Kopf und Oberseite zimtrotbraun
+  - Kehle und Brust hell, Bauch grau
+  - Sehr langer Schwanz, unten schwarz mit großen weißen Spitzen
+behavior: >-
+  Hüpft und klettert wie ein Eichhörnchen durch das Geäst und gleitet dann mit
+  ausgebreitetem Schwanz zum nächsten Baum. Frisst große Raupen, Zikaden und andere
+  Insekten. Ruft ein lautes, pfeifendes „kip-wiiu“ und ein trockenes „tschik“.
+lookalikes: >-
+  Kaum zu verwechseln. Der Mangrovekuckuck ist viel kleiner, oben graubraun und hat eine
+  schwarze Maske, der Drosselkuckuck lebt am Boden und hat einen kurzen Schwanz.
+photo:
+  url: https://www.inaturalist.org/photos/405214478
+  source: iNaturalist
+  caption: Eichhornkuckuck in Mato Grosso, Brasilien
+  author: Eduardo Simioni
+  license: CC0

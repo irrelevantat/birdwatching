@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Amerikanische Pfuhlschnepfe
+english: Marbled Godwit
+scientific: Limosa fedoa
+length: 42-48
+colors: [braun, rotbraun]
+marks:
+  - Sehr langer, leicht aufgebogener Schnabel, an der Basis rosa, an der Spitze schwarz
+  - Gefieder zimtbraun, oben dunkel gemustert
+  - Lange, dunkle Beine
+behavior: >-
+  Großer Watvogel, der im Schlick und im flachen Wasser steht und den langen Schnabel
+  tief in den Boden bohrt. Rastet oft zusammen mit Hudsonbrachvögeln und Schlammtretern.
+  Im Flug leuchten die Unterflügel zimtrot.
+lookalikes: >-
+  Der Hudsonbrachvogel ist etwa gleich groß, hat aber einen abwärts gebogenen Schnabel
+  und einen gestreiften Scheitel. Der Kleine Schlammläufer ist viel kleiner und grau,
+  sein Schnabel gerade.
+photo:
+  url: https://www.inaturalist.org/photos/229175279
+  source: iNaturalist
+  caption: Amerikanische Pfuhlschnepfe bei La Paz, Baja California Sur, Mexiko
+  author: Bill Levine
+  license: CC BY 4.0

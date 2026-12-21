@@ -1,0 +1,43 @@
+<svg viewBox="0 0 320 240" role="img" aria-label="Schematische Zeichnung: Amerikanische Pfuhlschnepfe" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="240" fill="#e2ebee"/>
+  <path d="M0 204 H320 V240 H0 Z" fill="#e1d3ad"/>
+  <path d="M24 218 h22 M120 228 h30 M230 216 h26 M280 232 h18" stroke="#b3a37a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M100 98 Q82 100 64 99 L64 106 Q82 107 100 107 Z" fill="#dca09a" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M64 99 Q44 96 26 88 Q44 101 64 106 Z" fill="#2a2a2a" stroke="#1d2823" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M158 160 L152 210 M174 160 L180 210 M142 210 h12 M176 210 h12" fill="none" stroke="#3a3a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202 128 L232 134 L228 146 L202 150 Z" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="166" cy="138" rx="46" ry="26" transform="rotate(6 166 138)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="120" rx="19" ry="16" transform="rotate(-15 128 120)" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="112" cy="104" r="15" fill="#1d2823" stroke="#1d2823" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M202 128 L232 134 L228 146 L202 150 Z" fill="#a07650"/>
+  <ellipse cx="166" cy="138" rx="46" ry="26" transform="rotate(6 166 138)" fill="#c9a274"/>
+  <ellipse cx="128" cy="120" rx="19" ry="16" transform="rotate(-15 128 120)" fill="#d0ab80"/>
+  <circle cx="112" cy="104" r="15" fill="#cda87c"/>
+  <clipPath id="c1"><path d="M202 128 L232 134 L228 146 L202 150 Z"/><ellipse cx="166" cy="138" rx="46" ry="26" transform="rotate(6 166 138)"/><ellipse cx="128" cy="120" rx="19" ry="16" transform="rotate(-15 128 120)"/><circle cx="112" cy="104" r="15"/></clipPath>
+  <g clip-path="url(#c1)"><ellipse cx="160" cy="158" rx="44" ry="12" transform="rotate(6 160 158)" fill="#dcc29e"/><ellipse cx="172" cy="128" rx="36" ry="13" transform="rotate(4 172 128)" fill="#9a7450"/><path d="M144 122 l6 6 l6 -6 M158 120 l6 6 l6 -6 M172 122 l6 6 l6 -6 M186 124 l6 6 l6 -6 M150 132 l6 6 l6 -6 M164 132 l6 6 l6 -6 M178 134 l6 6 l6 -6 M194 134 l6 6 l6 -6" fill="none" stroke="#4e3a26" stroke-width="2"/><path d="M100 96 Q112 92 124 96" fill="none" stroke="#e9d6b8" stroke-width="2.4"/><path d="M118 112 l3 4 M126 114 l3 4 M122 120 l3 4" fill="none" stroke="#8a6a48" stroke-width="1.4"/></g>
+  <circle cx="107" cy="102" r="2.5" fill="#2a1a12"/><circle cx="106.2" cy="101.2" r="0.85" fill="#fff"/>
+  <g class="mk">
+    <line x1="40" y1="64" x2="56" y2="99" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="40" y1="64" x2="56" y2="99" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="56" cy="99" r="3.6" fill="#ffffff"/>
+    <circle cx="56" cy="99" r="2.2" fill="#1d2823"/>
+    <circle cx="40" cy="64" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="40" y="68" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  </g>
+  <g class="mk">
+    <line x1="240" y1="72" x2="180" y2="124" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="240" y1="72" x2="180" y2="124" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="180" cy="124" r="3.6" fill="#ffffff"/>
+    <circle cx="180" cy="124" r="2.2" fill="#1d2823"/>
+    <circle cx="240" cy="72" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="240" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g class="mk">
+    <line x1="226" y1="190" x2="178" y2="196" stroke="#ffffff" stroke-width="3" stroke-opacity=".75"/>
+    <line x1="226" y1="190" x2="178" y2="196" stroke="#1d2823" stroke-width="1.1"/>
+    <circle cx="178" cy="196" r="3.6" fill="#ffffff"/>
+    <circle cx="178" cy="196" r="2.2" fill="#1d2823"/>
+    <circle cx="226" cy="190" r="9.5" fill="#1d2823" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="226" y="194" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">3</text>
+  </g>
+</svg>

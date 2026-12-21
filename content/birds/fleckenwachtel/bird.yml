@@ -1,0 +1,26 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Fleckenwachtel
+english: Spot-bellied Bobwhite
+scientific: Colinus leucopogon
+length: 20-25
+colors: [braun, rotbraun, weiß, schwarz]
+marks:
+  - Kopf des Männchens schwarz und weiß gezeichnet, Kehle weiß
+  - Brust und Bauch mit vielen weißen, dunkel gesäumten Tupfen
+  - Rundlich und kurzschwänzig, Rücken graubraun gemustert
+behavior: >-
+  Lebt in kleinen Gruppen am Boden von Buschland, Weiden und Feldrändern. Läuft lieber,
+  als dass sie fliegt, und fliegt erst knapp vor den Füßen mit schwirrenden Flügeln
+  auf. Am leichtesten zu finden ist sie am frühen Morgen, wenn sie auf Feldwegen
+  pickt, und an ihrem pfeifenden Ruf. Weibchen haben einen bräunlichen Kopf mit
+  hellem Überaugenstreif.
+lookalikes: >-
+  Andere Hühnervögel dieser Größe gibt es im Gebiet kaum. Der Buschtinamu (Thicket
+  Tinamou) ist größer, hat fast keinen Schwanz und keine weißen Tupfen.
+photo:
+  url: https://www.inaturalist.org/photos/489078290
+  source: iNaturalist
+  caption: Fleckenwachtel-Männchen in Alajuela, Costa Rica
+  author: Irene
+  license: CC0

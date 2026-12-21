@@ -1,0 +1,25 @@
+# Art-Steckbrief. Alle Felder sind in ANLEITUNG.md erklärt.
+
+name: Rosenkehlbekarde
+english: Rose-throated Becard
+scientific: Pachyramphus aglaiae
+length: 16-18
+colors: [grau, schwarz, rotbraun]
+marks:
+  - Großer Kopf mit kräftigem Schnabel und schwarzer Kappe
+  - Beim Männchen ein kleiner rosa Kehlfleck, der oft fehlt
+  - Männchen sonst dunkelgrau, unten etwas heller
+behavior: >-
+  Sitzt ruhig in Baumkronen von Trockenwald, Gärten und Waldrändern und fängt Insekten
+  mit kurzen Flügen. Baut ein großes, kugeliges Nest aus Gras und Fasern, das an einem
+  Zweigende hängt. Das Weibchen ist ganz anders gefärbt: Kappe schwarzgrau, Rücken und
+  Schwanz zimtbraun, Unterseite hell ockerfarben (siehe Foto).
+lookalikes: >-
+  Tyrannen ähnlicher Größe, etwa der Braunschopftyrann, haben einen gelben Bauch.
+  Das zimtbraune Weibchen mit der dunklen Kappe ist kaum zu verwechseln.
+photo:
+  url: https://www.inaturalist.org/photos/588182305
+  source: iNaturalist
+  caption: Rosenkehlbekarde, Weibchen, bei Mateare, Nicaragua
+  author: Zac Peterson
+  license: CC BY 4.0
